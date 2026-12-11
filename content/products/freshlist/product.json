@@ -12,53 +12,174 @@
   "summary": "A seller assistant for Vinted. See your real profit on every sale, spot listings that aren't selling and translate listings for buyers abroad.",
   "description": "FreshList is a browser extension for Vinted sellers: see your real profit after fees, packaging and bumps, spot stale listings and translate listings with on-device AI. Free, with an optional Pro plan.",
   "intro": "FreshList sits next to the Vinted page, shows what you actually earn after costs, flags listings that aren't selling and helps you write for buyers in other languages.",
-  "platforms": ["Vinted"],
+  "platforms": [
+    "Vinted"
+  ],
   "stores": [
-    { "label": "Add to Chrome", "url": "https://chromewebstore.google.com/detail/bpeeijjckcibeebbnbpdjdmenmehmfdd" },
-    { "label": "Edge Add-ons", "url": "" },
-    { "label": "Firefox Add-ons", "url": "" }
+    {
+      "label": "Add to Chrome",
+      "url": "https://chromewebstore.google.com/detail/bpeeijjckcibeebbnbpdjdmenmehmfdd"
+    },
+    {
+      "label": "Edge Add-ons",
+      "url": ""
+    },
+    {
+      "label": "Firefox Add-ons",
+      "url": ""
+    }
   ],
   "frame": "browser",
-  "hero": { "src": "img/freshlist/store-1", "alt": "The FreshList side panel showing net profit for a Vinted listing", "w": 1280, "h": 800 },
+  "hero": {
+    "src": "img/freshlist/store-1",
+    "alt": "The FreshList side panel showing net profit for a Vinted listing",
+    "w": 1280,
+    "h": 800
+  },
   "gallery": [
-    { "src": "img/freshlist/store-1", "alt": "See your real profit on every listing", "w": 1280, "h": 800 },
-    { "src": "img/freshlist/store-2", "alt": "Spot listings that aren't selling: age, favourites and profit for each item", "w": 1280, "h": 800 },
-    { "src": "img/freshlist/store-3", "alt": "Know what you really earn: revenue, costs, net profit and margin (Pro)", "w": 1280, "h": 800 },
-    { "src": "img/freshlist/store-4", "alt": "Set seller fees, packaging and bumps per country", "w": 1280, "h": 800 },
-    { "src": "img/freshlist/store-5", "alt": "Track every sale and export to CSV (Pro)", "w": 1280, "h": 800 }
+    {
+      "src": "img/freshlist/store-1",
+      "alt": "See your real profit on every listing",
+      "w": 1280,
+      "h": 800
+    },
+    {
+      "src": "img/freshlist/store-2",
+      "alt": "Spot listings that aren't selling: age, favourites and profit for each item",
+      "w": 1280,
+      "h": 800
+    },
+    {
+      "src": "img/freshlist/store-3",
+      "alt": "Know what you really earn: revenue, costs, net profit and margin (Pro)",
+      "w": 1280,
+      "h": 800
+    },
+    {
+      "src": "img/freshlist/store-4",
+      "alt": "Set seller fees, packaging and bumps per country",
+      "w": 1280,
+      "h": 800
+    },
+    {
+      "src": "img/freshlist/store-5",
+      "alt": "Track every sale and export to CSV (Pro)",
+      "w": 1280,
+      "h": 800
+    }
   ],
   "features": [
-    { "title": "Profit calculator", "text": "Enter what you paid. FreshList subtracts seller fees, packaging and bumps (you set them per country) and shows net profit and margin, plus a small badge under the price on your item pages." },
-    { "title": "Stale listing tracker", "text": "Keep a list of your wardrobe with age and favourites, and see which items have been online for long with few favourites." },
-    { "title": "Translation", "text": "Translate a listing's title and description with Chrome's on-device translator. 5 translations per day on the free plan." },
-    { "title": "AI listing suggestions (Pro)", "text": "Clearer titles and descriptions in the listing's own language. It never invents brand, size or condition." },
-    { "title": "Sales analytics (Pro)", "text": "Revenue, costs, net profit, margin and days to sell, month by month." },
-    { "title": "CSV export and backups (Pro)", "text": "Open your numbers in a spreadsheet and move your data to another computer." }
+    {
+      "title": "Profit calculator",
+      "text": "Enter what you paid. FreshList subtracts seller fees, packaging and bumps (you set them per country) and shows net profit and margin, plus a small badge under the price on your item pages."
+    },
+    {
+      "title": "Stale listing tracker",
+      "text": "Keep a list of your wardrobe with age and favourites, and see which items have been online for long with few favourites."
+    },
+    {
+      "title": "Translation",
+      "text": "Translate a listing's title and description with Chrome's on-device translator. 5 translations per day on the free plan."
+    },
+    {
+      "title": "AI listing suggestions (Pro)",
+      "text": "Clearer titles and descriptions in the listing's own language. It never invents brand, size or condition."
+    },
+    {
+      "title": "Sales analytics (Pro)",
+      "text": "Revenue, costs, net profit, margin and days to sell, month by month."
+    },
+    {
+      "title": "CSV export and backups (Pro)",
+      "text": "Open your numbers in a spreadsheet and move your data to another computer."
+    }
   ],
   "plans": {
     "title": "Free for every seller, Pro when you sell a lot",
     "intro": "No account needed. Pro is an optional monthly or yearly subscription, or a one-time lifetime licence, sold through Polar.sh. Prices are shown on the secure checkout page. Free features keep working without it.",
-    "columns": ["Free", "Pro"],
+    "columns": [
+      "Free",
+      "Pro"
+    ],
     "rows": [
-      ["Profit calculator and badges", "✓", "✓"],
-      ["Stale listing tracker", "✓", "✓"],
-      ["Translations", "5 per day", "Unlimited"],
-      ["AI listing suggestions", "—", "✓"],
-      ["Sales analytics", "—", "✓"],
-      ["CSV export and backups", "—", "✓"]
+      [
+        "Profit calculator and badges",
+        "✓",
+        "✓"
+      ],
+      [
+        "Stale listing tracker",
+        "✓",
+        "✓"
+      ],
+      [
+        "Translations",
+        "5 per day",
+        "Unlimited"
+      ],
+      [
+        "AI listing suggestions",
+        "—",
+        "✓"
+      ],
+      [
+        "Sales analytics",
+        "—",
+        "✓"
+      ],
+      [
+        "CSV export and backups",
+        "—",
+        "✓"
+      ]
     ]
   },
   "faq": [
-    { "q": "Is FreshList made by Vinted?", "a": "No. FreshList is an independent tool and is not affiliated with, endorsed by or sponsored by Vinted." },
-    { "q": "Where is my data stored?", "a": "In your browser's extension storage, on your device. The privacy policy lists the few cases where something is sent over the network." },
-    { "q": "Which browsers are supported?", "a": "Chrome and Edge on desktop, and Firefox 140 or newer. Translation and AI suggestions need Chrome's built-in AI (Chrome 138+ on a computer that meets Google's requirements) and are not available in Firefox." },
-    { "q": "Does FreshList post or message for me?", "a": "No. FreshList never posts, buys, sends messages or changes anything on Vinted for you." },
-    { "q": "How do I cancel Pro?", "a": "Subscriptions are managed in the Polar customer portal, linked from the extension. Cancelling keeps Pro until the end of the paid period." }
+    {
+      "q": "Is FreshList made by Vinted?",
+      "a": "No. FreshList is an independent tool and is not affiliated with, endorsed by or sponsored by Vinted."
+    },
+    {
+      "q": "Where is my data stored?",
+      "a": "In your browser's extension storage, on your device. The privacy policy lists the few cases where something is sent over the network."
+    },
+    {
+      "q": "Which browsers are supported?",
+      "a": "Chrome and Edge on desktop, and Firefox 140 or newer. Translation and AI suggestions need Chrome's built-in AI (Chrome 138+ on a computer that meets Google's requirements) and are not available in Firefox."
+    },
+    {
+      "q": "Does FreshList post or message for me?",
+      "a": "No. FreshList never posts, buys, sends messages or changes anything on Vinted for you."
+    },
+    {
+      "q": "How do I cancel Pro?",
+      "a": "Subscriptions are managed in the Polar customer portal, linked from the extension. Cancelling keeps Pro until the end of the paid period."
+    }
   ],
-  "legal": [{ "slug": "privacy", "title": "Privacy policy" }],
+  "legal": [
+    {
+      "slug": "privacy",
+      "title": "Privacy policy"
+    }
+  ],
   "extraPages": [
-    { "slug": "calculator", "title": "Free Vinted profit calculator", "file": "calculator.html", "description": "Work out your real profit on a Vinted sale after seller fees, packaging and bumps. Free, runs in your browser, nothing is sent anywhere." }
+    {
+      "slug": "calculator",
+      "title": "Free Vinted profit calculator",
+      "file": "calculator.html",
+      "description": "Work out your real profit on a Vinted sale after seller fees, packaging and bumps. Free, runs in your browser, nothing is sent anywhere."
+    },
+    {
+      "slug": "thanks",
+      "title": "Thank you for getting FreshList Pro",
+      "file": "thanks.md",
+      "noindex": true
+    }
   ],
-  "schema": { "@type": "SoftwareApplication", "applicationCategory": "BrowserApplication", "operatingSystem": "Chrome, Edge, Firefox" },
+  "schema": {
+    "@type": "SoftwareApplication",
+    "applicationCategory": "BrowserApplication",
+    "operatingSystem": "Chrome, Edge, Firefox"
+  },
   "disclaimer": "FreshList is an independent tool. It is not affiliated with, endorsed by or sponsored by Vinted. Vinted is a trademark of its owner."
 }
