@@ -1,0 +1,128 @@
+{
+  "type": "Jeu mobile",
+  "statusText": "Bientôt sur iPhone, iPad et Android",
+  "tagline": "Glisse de nid en nid, prends la carte, plante ton drapeau.",
+  "summary": "Un jeu de stratégie à un pouce avec des armées de fourmis. Glisse de nid en nid, prends la carte, plante ton drapeau, puis pille tes amis.",
+  "description": "AntFront: Flag Wars est un jeu de stratégie d'armées de fourmis, à un pouce, pour iPhone, iPad et Android. Glisse de nid en nid, prends la carte, affronte de vrais joueurs, rejoins un clan et plante le drapeau de ton pays.",
+  "intro": "Tu commences avec un nid et quelques fourmis. Fais glisser ton doigt de ton nid vers un autre et tes fourmis se mettent en marche. Si tu en envoies plus qu'il n'y en a en face, le nid est à toi. C'est tout pour les commandes. Le reste, c'est une question de timing et de patience.",
+  "hero": {
+    "src": "img/antfront/play-1",
+    "alt": "Gameplay d'AntFront : 220 fourmis marchent d'un nid à l'autre",
+    "w": 540,
+    "h": 1080
+  },
+  "logo": {
+    "src": "img/antfront/logo",
+    "alt": "Logo d'AntFront: Flag Wars",
+    "w": 512,
+    "h": 416
+  },
+  "gallery": [
+    {
+      "src": "img/antfront/play-1",
+      "alt": "220 fourmis. Elles arrivent.",
+      "w": 540,
+      "h": 1080
+    },
+    {
+      "src": "img/antfront/play-2",
+      "alt": "Un Bouclier, juste à temps",
+      "w": 540,
+      "h": 1080
+    },
+    {
+      "src": "img/antfront/play-3",
+      "alt": "Un geste, tous les nids attaquent",
+      "w": 540,
+      "h": 1080
+    },
+    {
+      "src": "img/antfront/play-4",
+      "alt": "L'Heure de guerre : 2v2 avec un ami",
+      "w": 540,
+      "h": 1080
+    },
+    {
+      "src": "img/antfront/play-5",
+      "alt": "Pillé pendant ton absence ? Venge-toi",
+      "w": 540,
+      "h": 1080
+    },
+    {
+      "src": "img/antfront/play-6",
+      "alt": "Guerres de clans",
+      "w": 540,
+      "h": 1080
+    },
+    {
+      "src": "img/antfront/play-7",
+      "alt": "12 espèces de fourmis",
+      "w": 540,
+      "h": 1080
+    },
+    {
+      "src": "img/antfront/play-8",
+      "alt": "Atelier : dessine une carte, partage-la avec un code",
+      "w": 540,
+      "h": 1080
+    }
+  ],
+  "features": [
+    {
+      "title": "Contrôles à un pouce",
+      "text": "Glisse de nid en nid et tes fourmis se mettent en marche. Glisse sur plusieurs nids et ils attaquent tous en même temps."
+    },
+    {
+      "title": "Un parcours à travers 14 lieux",
+      "text": "Un nouveau lieu tous les 40 niveaux, un boss tous les 10."
+    },
+    {
+      "title": "Duels en direct et Heure de guerre",
+      "text": "Des duels contre de vrais joueurs, appariés selon la force de l'armée et pas seulement le niveau. Chaque soir de 20 h à 21 h, à ton heure locale : 2v2 avec un ami, points de guerre doublés."
+    },
+    {
+      "title": "Ta base, pillée",
+      "text": "D'autres joueurs attaquent ta base pendant ton absence. À ton retour, tu peux te venger."
+    },
+    {
+      "title": "Clans et Guerre des pays",
+      "text": "Des clans avec chat et des guerres de clans de 24 heures : équipes égales, 3 attaques chacun. Choisis le drapeau de ton pays et fais-le grimper dans la Guerre des pays."
+    },
+    {
+      "title": "12 espèces, 4 capacités",
+      "text": "Chaque espèce a ses points forts, jusqu'au niveau 10. Vitesse, Bouclier, Renfort et Acide : un Bouclier sur un nid qui allait tomber peut retourner une partie."
+    },
+    {
+      "title": "Atelier",
+      "text": "Crée tes propres cartes et partage-les avec un code."
+    },
+    {
+      "title": "Jeu équitable",
+      "text": "L'avantage d'une espèce est plafonné à 15 %, le meilleur joueur gagne. Les probabilités des coffres sont affichées avant l'ouverture, et payer reste facultatif."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Quand sort AntFront ?",
+      "a": "Bientôt, sur l'App Store et Google Play. Le jour de la sortie, cette page renverra vers les deux boutiques."
+    },
+    {
+      "q": "Est-ce gratuit ?",
+      "a": "Oui. Les pièces et les gemmes s'obtiennent en jouant, avec les récompenses du jour et dans les coffres ; payer reste facultatif. L'achat « Sans pub » retire les bannières et les pubs entre les parties ; les vidéos récompensées restent facultatives."
+    },
+    {
+      "q": "Quelles langues ?",
+      "a": "Français, English, Türkçe, Deutsch et Español."
+    },
+    {
+      "q": "Comment supprimer mon compte ?",
+      "a": "Dans le jeu : Paramètres → Supprimer le compte. Toutes tes données sont définitivement effacées du serveur et de l'appareil."
+    }
+  ],
+  "legal": [
+    {
+      "slug": "privacy",
+      "title": "Politique de confidentialité"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+<p class="lede">Combien gagnes-tu vraiment sur une vente ? Entre tes chiffres. Rien n'est envoyé ; le calcul se fait dans ton navigateur.</p>
+<div class="calc">
+  <form id="calc" class="panel" novalidate>
+    <div class="fields">
+      <label class="field full"><span>Devise</span>
+        <select id="currency">
+          <option>EUR</option><option>GBP</option><option>PLN</option><option>CZK</option>
+          <option>HUF</option><option>RON</option><option>SEK</option><option>DKK</option>
+        </select>
+      </label>
+      <label class="field"><span>Prix de vente</span><input name="sale" inputmode="decimal" value="25"></label>
+      <label class="field"><span>Prix d'achat</span><input name="purchase" inputmode="decimal" value="8"></label>
+      <label class="field"><span>Frais vendeur (%)</span><input name="commission" inputmode="decimal" value="0"><small>Vérifie les frais actuels de ton pays.</small></label>
+      <label class="field"><span>Frais fixes par vente</span><input name="fixed" inputmode="decimal" value="0"></label>
+      <label class="field"><span>Emballage</span><input name="packaging" inputmode="decimal" value="0.5"></label>
+      <label class="field"><span>Dépenses de remontée</span><input name="bump" inputmode="decimal" value="0"></label>
+    </div>
+    <p id="calc-error" class="error" role="alert" hidden>Utilise des nombres positifs et des frais vendeur entre 0 et 100 %.</p>
+  </form>
+  <div class="result panel" aria-live="polite">
+    <div class="muted">Bénéfice net</div>
+    <div id="out-net" class="net">–</div>
+    <dl>
+      <dt>Frais vendeur</dt><dd id="out-fees">–</dd>
+      <dt>Coûts totaux</dt><dd id="out-costs">–</dd>
+      <dt>Marge</dt><dd id="out-margin">–</dd>
+      <dt>Rendement sur le coût</dt><dd id="out-roi">–</dd>
+    </dl>
+  </div>
+</div>
+<script type="module" src="{{base}}js/freshlist/calculator.js"></script>
+<div class="panel tool-cta">
+  <div><h2>Ce calcul sur chaque annonce</h2><p>L'extension FreshList affiche ton bénéfice directement sur tes pages d'articles Vinted et suit tes coûts et tes ventes.</p></div>
+  <div class="actions"><a class="btn btn-accent" href="https://chromewebstore.google.com/detail/bpeeijjckcibeebbnbpdjdmenmehmfdd" rel="noopener">Ajouter à Chrome</a><a class="btn btn-ghost" href="{{base}}{{lang}}freshlist/">À propos de FreshList</a></div>
+</div>

@@ -1,0 +1,189 @@
+{
+  "type": "Browser-Erweiterung",
+  "statusText": "Bald für Chrome, Edge und Firefox",
+  "tagline": "Alle KI-Chats, an einem Ort organisiert.",
+  "summary": "Ein Seitenbereich für all deine KI-Chats: gemeinsame Ordner, Sofortsuche, eine //-Prompt-Bibliothek und Export für ChatGPT, Claude, Gemini, Perplexity, Grok, DeepSeek und Google AI Studio.",
+  "description": "Cubby ist eine Browser-Erweiterung, die ChatGPT-, Claude-, Gemini- und weitere KI-Chats in gemeinsamen Ordnern organisiert – mit Sofortsuche, Prompt-Bibliothek und Export nach Markdown, PDF und Word. Datenschutz von Anfang an.",
+  "intro": "Cubby bringt jedes KI-Gespräch in einen Seitenbereich. Ordner funktionieren über alle sieben Plattformen, die Suche findet einen Chat schon beim Tippen, und deine besten Prompts sind in jedem Chatfeld nur ein // entfernt. Alles bleibt in deinem Browser.",
+  "stores": [
+    {
+      "label": "Zu Chrome hinzufügen",
+      "url": ""
+    },
+    {
+      "label": "Edge Add-ons",
+      "url": ""
+    },
+    {
+      "label": "Firefox Add-ons",
+      "url": ""
+    }
+  ],
+  "hero": {
+    "src": "img/cubby/1-folders",
+    "alt": "Der Cubby-Seitenbereich neben einem KI-Chat, mit verschachtelten Ordnern",
+    "w": 1280,
+    "h": 800
+  },
+  "gallery": [
+    {
+      "src": "img/cubby/1-folders",
+      "alt": "Ordner, die mit jeder KI funktionieren",
+      "w": 1280,
+      "h": 800
+    },
+    {
+      "src": "img/cubby/2-search",
+      "alt": "Titel und Volltext beim Tippen durchsuchen",
+      "w": 1280,
+      "h": 800
+    },
+    {
+      "src": "img/cubby/3-prompts",
+      "alt": "// in ein Chatfeld tippen und einen gespeicherten Prompt einfügen",
+      "w": 1280,
+      "h": 800
+    },
+    {
+      "src": "img/cubby/4-export",
+      "alt": "Exportieren, private Notizen anlegen oder einen Chat an eine andere KI übergeben",
+      "w": 1280,
+      "h": 800
+    },
+    {
+      "src": "img/cubby/5-usage",
+      "alt": "Ein privater Zähler deiner gesendeten Nachrichten, mit 30-Tage-Verlauf",
+      "w": 1280,
+      "h": 800
+    },
+    {
+      "src": "img/cubby/7-languages-dark",
+      "alt": "Helles und dunkles Design, 11 Sprachen mit Pro",
+      "w": 1280,
+      "h": 800
+    }
+  ],
+  "features": [
+    {
+      "title": "Gemeinsame Ordner",
+      "text": "Eine Ordnerstruktur für alle sieben KI-Plattformen, mit Unterordnern, Emoji, Sternen und Tags. Einen Chat mit einem Klick aus der Chatliste der Seite hinzufügen."
+    },
+    {
+      "title": "Sofortsuche",
+      "text": "Finde jeden geöffneten Chat schon beim Tippen, plattformübergreifend. Pro durchsucht den Volltext, mit Filtern nach Plattform, Ordner, Tag und Datum."
+    },
+    {
+      "title": "Prompt-Bibliothek",
+      "text": "Prompts einmal speichern und mit // in jedes Chatfeld einfügen. Pro ergänzt {{Variablen}}, die du beim Einfügen ausfüllst."
+    },
+    {
+      "title": "Export",
+      "text": "Gespräche als Markdown oder TXT speichern. Pro ergänzt PDF, Word, JSON, ganze Ordner als ZIP und Claude-Artefakte als echte Dateien."
+    },
+    {
+      "title": "Übergeben und zusammenfassen",
+      "text": "Setze einen Chat mit einer kurzen Kontextnotiz bei einer anderen KI fort und fasse lange Chats mit der integrierten KI von Chrome zusammen. Senden drückst immer du."
+    },
+    {
+      "title": "Datenschutz von Anfang an",
+      "text": "Kein Konto, keine Server, keine Analysen. Chats, Ordner und Notizen bleiben in deinem Browser."
+    }
+  ],
+  "plans": {
+    "title": "Kostenlos – und Pro, wenn KI zu deiner Arbeit gehört",
+    "intro": "Jede Installation startet mit einer 7-tägigen Pro-Testphase, ohne Karte. Pro kostet 4,99 $ im Monat, 29 $ im Jahr oder einmalig 49 $ für immer, verkauft über Polar.sh, das Zahlung und Steuern abwickelt. Die kostenlosen Funktionen bleiben ohne Pro erhalten.",
+    "columns": [
+      "Kostenlos",
+      "Pro"
+    ],
+    "rows": [
+      [
+        "Ordner",
+        "10",
+        "Unbegrenzt, verschachtelt"
+      ],
+      [
+        "Prompt-Bibliothek",
+        "15 Prompts",
+        "Unbegrenzt, mit {{Variablen}}"
+      ],
+      [
+        "Suche",
+        "Titel",
+        "Volltext, mit Filtern"
+      ],
+      [
+        "Export",
+        "Markdown, TXT",
+        "+ PDF, Word, JSON, Ordner-ZIP, Claude-Artefakte"
+      ],
+      [
+        "An andere KI übergeben",
+        "—",
+        "✓"
+      ],
+      [
+        "Zusammenfassungen und Tag-Vorschläge auf dem Gerät",
+        "—",
+        "✓"
+      ],
+      [
+        "Private Notizen zu Chats",
+        "—",
+        "✓"
+      ],
+      [
+        "Nutzungszähler",
+        "Heute",
+        "Heute + 30-Tage-Verlauf"
+      ],
+      [
+        "Sprache der Oberfläche",
+        "Englisch",
+        "11 Sprachen"
+      ],
+      [
+        "Backup und Sync",
+        "JSON-Export",
+        "Import und Sync zwischen deinen Browsern"
+      ]
+    ]
+  },
+  "faq": [
+    {
+      "q": "Ist Cubby von OpenAI, Anthropic oder Google?",
+      "a": "Nein. Cubby ist eine unabhängige Erweiterung von Tiny Legion Studio und mit keinem KI-Dienst verbunden."
+    },
+    {
+      "q": "Wo werden meine Chats gespeichert?",
+      "a": "In deinem Browser, auf deinem Gerät. Cubby speichert Titel, Link und (wenn die Einstellung an ist) den sichtbaren Text der Chats, die du öffnest, damit du sie suchen und exportieren kannst."
+    },
+    {
+      "q": "Sendet Cubby Nachrichten für mich?",
+      "a": "Nie. Cubby kann einen Prompt oder eine Übergabenotiz ins Eingabefeld setzen, aber Senden drückst immer du."
+    },
+    {
+      "q": "Welche Browser werden unterstützt?",
+      "a": "Chrome und Edge auf dem Desktop sowie Firefox. Zusammenfassungen auf dem Gerät brauchen die integrierte KI von Chrome."
+    },
+    {
+      "q": "Was passiert nach der Testphase?",
+      "a": "Cubby wechselt zum kostenlosen Tarif. Nichts wird gelöscht; Pro-Funktionen pausieren, bis du upgradest."
+    },
+    {
+      "q": "Wie kündige ich Pro?",
+      "a": "Abos verwaltest du im Polar-Kundenportal, das in den Cubby-Einstellungen verlinkt ist. Nach der Kündigung bleibt Pro bis zum Ende des bezahlten Zeitraums aktiv."
+    }
+  ],
+  "legal": [
+    {
+      "slug": "privacy",
+      "title": "Datenschutzerklärung"
+    },
+    {
+      "slug": "terms",
+      "title": "Nutzungsbedingungen"
+    }
+  ],
+  "disclaimer": "Cubby ist eine unabhängige Erweiterung und nicht mit OpenAI, Anthropic, Google, Perplexity, xAI oder DeepSeek verbunden. Produktnamen dienen nur zur Angabe der Kompatibilität."
+}

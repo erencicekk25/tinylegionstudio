@@ -1,0 +1,128 @@
+{
+  "type": "Mobil oyun",
+  "statusText": "iPhone, iPad ve Android için çok yakında",
+  "tagline": "Yuvadan yuvaya sürükle, haritayı al, bayrağını dik.",
+  "summary": "Karınca ordularıyla tek parmakla oynanan bir strateji oyunu. Yuvadan yuvaya sürükle, haritayı al, bayrağını dik, sonra arkadaşlarını bas.",
+  "description": "AntFront: Flag Wars, iPhone, iPad ve Android için tek parmakla oynanan bir karınca ordusu strateji oyunu. Yuvadan yuvaya sürükle, haritayı al, gerçek oyuncularla düello yap, klanlara katıl ve ülkenin bayrağını dik.",
+  "intro": "Elinde bir yuva ve bir avuç karınca var. Parmağını yuvandan başka bir yuvaya sürükle, karıncaların yürümeye başlasın. Oradakilerden fazlasını gönderirsen yuva senin. Kontrolün hepsi bu. Gerisi zamanlama ve ne zaman bekleyeceğini bilmek.",
+  "hero": {
+    "src": "img/antfront/play-1",
+    "alt": "AntFront oynanışı: 220 karınca bir yuvadan diğerine yürüyor",
+    "w": 540,
+    "h": 1080
+  },
+  "logo": {
+    "src": "img/antfront/logo",
+    "alt": "AntFront: Flag Wars logosu",
+    "w": 512,
+    "h": 416
+  },
+  "gallery": [
+    {
+      "src": "img/antfront/play-1",
+      "alt": "220 karınca. Sana geliyor.",
+      "w": 540,
+      "h": 1080
+    },
+    {
+      "src": "img/antfront/play-2",
+      "alt": "Kalkan, tam zamanında",
+      "w": 540,
+      "h": 1080
+    },
+    {
+      "src": "img/antfront/play-3",
+      "alt": "Tek kaydırma, tüm yuvalar saldırır",
+      "w": 540,
+      "h": 1080
+    },
+    {
+      "src": "img/antfront/play-4",
+      "alt": "Savaş Saati: arkadaşınla 2v2",
+      "w": 540,
+      "h": 1080
+    },
+    {
+      "src": "img/antfront/play-5",
+      "alt": "Sen yokken baskın mı? Karşılık ver",
+      "w": 540,
+      "h": 1080
+    },
+    {
+      "src": "img/antfront/play-6",
+      "alt": "Klan savaşları",
+      "w": 540,
+      "h": 1080
+    },
+    {
+      "src": "img/antfront/play-7",
+      "alt": "12 karınca türü",
+      "w": 540,
+      "h": 1080
+    },
+    {
+      "src": "img/antfront/play-8",
+      "alt": "Atölye: harita çiz, kodla paylaş",
+      "w": 540,
+      "h": 1080
+    }
+  ],
+  "features": [
+    {
+      "title": "Tek parmakla kontrol",
+      "text": "Yuvadan yuvaya sürükle, karıncaların yürüsün. Birkaç yuvanın üzerinden kaydır, hepsi aynı anda saldırsın."
+    },
+    {
+      "title": "14 mekândan geçen bölüm yolu",
+      "text": "Her 40 bölümde yeni bir mekân, her 10 bölümde bir patron."
+    },
+    {
+      "title": "Canlı düellolar ve Savaş Saati",
+      "text": "Gerçek oyunculara karşı düello; eşleşme sadece seviyeye değil ordu gücüne bakar. Her akşam kendi saatinle 20:00-21:00 arası arkadaşınla 2v2, çift savaş puanı."
+    },
+    {
+      "title": "Üssüne baskın",
+      "text": "Sen yokken başkaları üssüne baskın yapar. Dönünce sen de onlara karşılık verirsin."
+    },
+    {
+      "title": "Klanlar ve Ülke Savaşı",
+      "text": "Sohbetli klanlar ve 24 saatlik klan savaşları: eşit kadro, herkese 3 saldırı. Ülkenin bayrağını seç, Ülke Savaşı sıralamasında yukarı taşı."
+    },
+    {
+      "title": "12 tür, 4 yetenek",
+      "text": "Her birinin kendi güçlü yanı olan 12 karınca türü, 10. seviyeye kadar gelişir. Hız, Kalkan, Takviye ve Asit: düşmek üzere olan bir yuvaya atılan Kalkan maçın kaderini değiştirebilir."
+    },
+    {
+      "title": "Atölye",
+      "text": "Kendi haritanı yap ve kodla paylaş."
+    },
+    {
+      "title": "Adil oyun",
+      "text": "Tür avantajı en fazla %15, yani iyi oynayan kazanır. Sandık olasılıkları açmadan önce yazar; para harcamak isteğe bağlı."
+    }
+  ],
+  "faq": [
+    {
+      "q": "AntFront ne zaman çıkıyor?",
+      "a": "Çok yakında, App Store ve Google Play'de. Çıktığı gün bu sayfa iki mağazaya da bağlantı verecek."
+    },
+    {
+      "q": "Ücretsiz mi?",
+      "a": "Evet. Altın ve elmas maçlardan, günlük ödüllerden ve sandıklardan gelir; para harcamak isteğe bağlı. Reklamsız paketi banner ve maç arası reklamları kaldırır; ödüllü videolar isteğe bağlı kalır."
+    },
+    {
+      "q": "Hangi dilleri destekliyor?",
+      "a": "Türkçe, English, Deutsch, Français ve Español."
+    },
+    {
+      "q": "Hesabımı nasıl silerim?",
+      "a": "Oyunda Ayarlar → Hesabı sil. Sunucudaki ve cihazdaki tüm verilerin kalıcı olarak silinir."
+    }
+  ],
+  "legal": [
+    {
+      "slug": "privacy",
+      "title": "Gizlilik politikası"
+    }
+  ]
+}

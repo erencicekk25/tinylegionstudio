@@ -1,0 +1,169 @@
+{
+  "type": "Extension de navigateur",
+  "statusText": "Disponible sur Chrome",
+  "tagline": "Connais ton vrai bénéfice sur chaque vente Vinted.",
+  "summary": "Un assistant vendeur pour Vinted. Vois ton vrai bénéfice sur chaque vente, repère les annonces qui ne se vendent pas et traduis tes annonces pour les acheteurs à l'étranger.",
+  "description": "FreshList est une extension de navigateur pour les vendeurs Vinted : vois ton vrai bénéfice après frais, emballage et remontées, repère les annonces qui ne se vendent pas et traduis-les avec l'IA intégrée. Gratuit, avec une offre Pro facultative.",
+  "intro": "FreshList se place à côté de la page Vinted, montre ce que tu gagnes vraiment après les frais, signale les annonces qui ne se vendent pas et t'aide à écrire pour des acheteurs dans d'autres langues.",
+  "stores": [
+    {
+      "label": "Ajouter à Chrome",
+      "url": "https://chromewebstore.google.com/detail/bpeeijjckcibeebbnbpdjdmenmehmfdd"
+    },
+    {
+      "label": "Edge Add-ons",
+      "url": ""
+    },
+    {
+      "label": "Firefox Add-ons",
+      "url": ""
+    }
+  ],
+  "hero": {
+    "src": "img/freshlist/store-1",
+    "alt": "Le panneau FreshList affiche le bénéfice net d'une annonce Vinted",
+    "w": 1280,
+    "h": 800
+  },
+  "gallery": [
+    {
+      "src": "img/freshlist/store-1",
+      "alt": "Vois ton vrai bénéfice sur chaque annonce",
+      "w": 1280,
+      "h": 800
+    },
+    {
+      "src": "img/freshlist/store-2",
+      "alt": "Repère les annonces qui ne se vendent pas : âge, favoris et bénéfice par article",
+      "w": 1280,
+      "h": 800
+    },
+    {
+      "src": "img/freshlist/store-3",
+      "alt": "Sache ce que tu gagnes vraiment : revenus, coûts, bénéfice net et marge (Pro)",
+      "w": 1280,
+      "h": 800
+    },
+    {
+      "src": "img/freshlist/store-4",
+      "alt": "Règle frais, emballage et remontées par pays",
+      "w": 1280,
+      "h": 800
+    },
+    {
+      "src": "img/freshlist/store-5",
+      "alt": "Suis chaque vente et exporte en CSV (Pro)",
+      "w": 1280,
+      "h": 800
+    }
+  ],
+  "features": [
+    {
+      "title": "Calculateur de bénéfice",
+      "text": "Indique ce que tu as payé. FreshList déduit les frais vendeur, l'emballage et les remontées (réglés par pays) et affiche le bénéfice net et la marge, avec un petit badge sous le prix sur tes pages d'articles."
+    },
+    {
+      "title": "Suivi des annonces qui dorment",
+      "text": "Garde la liste de ton dressing avec l'âge et les favoris, et vois quels articles sont en ligne depuis longtemps avec peu de favoris."
+    },
+    {
+      "title": "Traduction",
+      "text": "Traduis le titre et la description d'une annonce avec le traducteur intégré de Chrome, sur ton appareil. 5 traductions par jour avec l'offre gratuite."
+    },
+    {
+      "title": "Suggestions d'annonces par IA (Pro)",
+      "text": "Des titres et descriptions plus clairs dans la langue de l'annonce. Elle n'invente jamais la marque, la taille ni l'état."
+    },
+    {
+      "title": "Analyse des ventes (Pro)",
+      "text": "Revenus, coûts, bénéfice net, marge et délai de vente, mois par mois."
+    },
+    {
+      "title": "Export CSV et sauvegardes (Pro)",
+      "text": "Ouvre tes chiffres dans un tableur et transfère tes données sur un autre ordinateur."
+    }
+  ],
+  "plans": {
+    "title": "Gratuit pour tous les vendeurs, Pro quand tu vends beaucoup",
+    "intro": "Pas de compte nécessaire. Pro est un abonnement mensuel ou annuel facultatif, ou une licence à vie en paiement unique, vendu via Polar.sh. Les prix sont affichés sur la page de paiement sécurisée. Les fonctions gratuites restent disponibles sans Pro.",
+    "columns": [
+      "Gratuit",
+      "Pro"
+    ],
+    "rows": [
+      [
+        "Calculateur de bénéfice et badges",
+        "✓",
+        "✓"
+      ],
+      [
+        "Suivi des annonces qui dorment",
+        "✓",
+        "✓"
+      ],
+      [
+        "Traductions",
+        "5 par jour",
+        "Illimitées"
+      ],
+      [
+        "Suggestions d'annonces par IA",
+        "—",
+        "✓"
+      ],
+      [
+        "Analyse des ventes",
+        "—",
+        "✓"
+      ],
+      [
+        "Export CSV et sauvegardes",
+        "—",
+        "✓"
+      ]
+    ]
+  },
+  "faq": [
+    {
+      "q": "FreshList est-il fait par Vinted ?",
+      "a": "Non. FreshList est un outil indépendant, ni affilié, ni approuvé, ni sponsorisé par Vinted."
+    },
+    {
+      "q": "Où sont stockées mes données ?",
+      "a": "Dans le stockage de l'extension de ton navigateur, sur ton appareil. La politique de confidentialité liste les rares cas où quelque chose est envoyé sur le réseau."
+    },
+    {
+      "q": "Quels navigateurs sont pris en charge ?",
+      "a": "Chrome et Edge sur ordinateur, ainsi que Firefox 140 ou plus récent. La traduction et les suggestions IA nécessitent l'IA intégrée de Chrome (Chrome 138+ sur un ordinateur compatible avec les exigences de Google) et ne sont pas disponibles dans Firefox."
+    },
+    {
+      "q": "FreshList publie-t-il ou écrit-il à ma place ?",
+      "a": "Non. FreshList ne publie, n'achète, n'envoie de messages ni ne modifie jamais rien sur Vinted à ta place."
+    },
+    {
+      "q": "Comment résilier Pro ?",
+      "a": "Les abonnements se gèrent dans le portail client Polar, accessible depuis l'extension. Après résiliation, Pro reste actif jusqu'à la fin de la période payée."
+    }
+  ],
+  "legal": [
+    {
+      "slug": "privacy",
+      "title": "Politique de confidentialité"
+    }
+  ],
+  "extraPages": [
+    {
+      "slug": "calculator",
+      "title": "Calculateur de bénéfice Vinted gratuit",
+      "file": "calculator.html",
+      "description": "Calcule ton vrai bénéfice sur une vente Vinted après frais, emballage et remontées. Gratuit, fonctionne dans ton navigateur, rien n'est envoyé."
+    },
+    {
+      "slug": "thanks",
+      "title": "Thank you for getting FreshList Pro",
+      "file": "thanks.md",
+      "noindex": true
+    }
+  ],
+  "disclaimer": "FreshList est un outil indépendant. Il n'est ni affilié, ni approuvé, ni sponsorisé par Vinted. Vinted est une marque de son propriétaire."
+}

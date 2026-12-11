@@ -1,0 +1,35 @@
+<p class="lede">Wie viel verdienst du wirklich an einem Verkauf? Gib deine Zahlen ein. Nichts wird gesendet; die Berechnung läuft in deinem Browser.</p>
+<div class="calc">
+  <form id="calc" class="panel" novalidate>
+    <div class="fields">
+      <label class="field full"><span>Währung</span>
+        <select id="currency">
+          <option>EUR</option><option>GBP</option><option>PLN</option><option>CZK</option>
+          <option>HUF</option><option>RON</option><option>SEK</option><option>DKK</option>
+        </select>
+      </label>
+      <label class="field"><span>Verkaufspreis</span><input name="sale" inputmode="decimal" value="25"></label>
+      <label class="field"><span>Einkaufspreis</span><input name="purchase" inputmode="decimal" value="8"></label>
+      <label class="field"><span>Verkaufsgebühr (%)</span><input name="commission" inputmode="decimal" value="0"><small>Prüfe die aktuellen Gebühren für dein Land.</small></label>
+      <label class="field"><span>Feste Gebühr pro Verkauf</span><input name="fixed" inputmode="decimal" value="0"></label>
+      <label class="field"><span>Verpackung</span><input name="packaging" inputmode="decimal" value="0.5"></label>
+      <label class="field"><span>Kosten fürs Hochschieben</span><input name="bump" inputmode="decimal" value="0"></label>
+    </div>
+    <p id="calc-error" class="error" role="alert" hidden>Nutze positive Zahlen und eine Verkaufsgebühr zwischen 0 und 100 %.</p>
+  </form>
+  <div class="result panel" aria-live="polite">
+    <div class="muted">Nettogewinn</div>
+    <div id="out-net" class="net">–</div>
+    <dl>
+      <dt>Verkaufsgebühren</dt><dd id="out-fees">–</dd>
+      <dt>Gesamtkosten</dt><dd id="out-costs">–</dd>
+      <dt>Marge</dt><dd id="out-margin">–</dd>
+      <dt>Rendite auf Einkauf</dt><dd id="out-roi">–</dd>
+    </dl>
+  </div>
+</div>
+<script type="module" src="{{base}}js/freshlist/calculator.js"></script>
+<div class="panel tool-cta">
+  <div><h2>Das bei jeder Anzeige sehen</h2><p>Die FreshList-Erweiterung zeigt deinen Gewinn direkt auf deinen Vinted-Artikelseiten und behält Kosten und Verkäufe im Blick.</p></div>
+  <div class="actions"><a class="btn btn-accent" href="https://chromewebstore.google.com/detail/bpeeijjckcibeebbnbpdjdmenmehmfdd" rel="noopener">Zu Chrome hinzufügen</a><a class="btn btn-ghost" href="{{base}}{{lang}}freshlist/">Über FreshList</a></div>
+</div>

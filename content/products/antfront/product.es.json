@@ -1,0 +1,128 @@
+{
+  "type": "Juego para móvil",
+  "statusText": "Próximamente en iPhone, iPad y Android",
+  "tagline": "De nido en nido: conquista el mapa y planta tu bandera.",
+  "summary": "Un juego de estrategia con ejércitos de hormigas que se juega con un pulgar. Arrastra de nido en nido, conquista el mapa, planta tu bandera y luego asalta a tus amigos.",
+  "description": "AntFront: Flag Wars es un juego de estrategia con ejércitos de hormigas para iPhone, iPad y Android, que se juega con un pulgar. Arrastra de nido en nido, conquista el mapa, enfréntate a jugadores reales, únete a un clan y planta la bandera de tu país.",
+  "intro": "Empiezas con un nido y un puñado de hormigas. Arrastra el dedo de tu nido a otro y tus hormigas se ponen en marcha. Si mandas más de las que hay allí, el nido es tuyo. Esos son todos los controles. Lo demás es saber elegir el momento y cuándo esperar.",
+  "hero": {
+    "src": "img/antfront/play-1",
+    "alt": "Partida de AntFront: 220 hormigas marchan de un nido a otro",
+    "w": 540,
+    "h": 1080
+  },
+  "logo": {
+    "src": "img/antfront/logo",
+    "alt": "Logo de AntFront: Flag Wars",
+    "w": 512,
+    "h": 416
+  },
+  "gallery": [
+    {
+      "src": "img/antfront/play-1",
+      "alt": "220 hormigas. Van a por ti.",
+      "w": 540,
+      "h": 1080
+    },
+    {
+      "src": "img/antfront/play-2",
+      "alt": "Un Escudo, justo a tiempo",
+      "w": 540,
+      "h": 1080
+    },
+    {
+      "src": "img/antfront/play-3",
+      "alt": "Un gesto, todos los nidos atacan",
+      "w": 540,
+      "h": 1080
+    },
+    {
+      "src": "img/antfront/play-4",
+      "alt": "Hora de guerra: 2v2 con un amigo",
+      "w": 540,
+      "h": 1080
+    },
+    {
+      "src": "img/antfront/play-5",
+      "alt": "¿Te asaltaron mientras no estabas? Devuelve el golpe",
+      "w": 540,
+      "h": 1080
+    },
+    {
+      "src": "img/antfront/play-6",
+      "alt": "Guerras de clanes",
+      "w": 540,
+      "h": 1080
+    },
+    {
+      "src": "img/antfront/play-7",
+      "alt": "12 especies de hormigas",
+      "w": 540,
+      "h": 1080
+    },
+    {
+      "src": "img/antfront/play-8",
+      "alt": "Taller: dibuja un mapa y compártelo con un código",
+      "w": 540,
+      "h": 1080
+    }
+  ],
+  "features": [
+    {
+      "title": "Controles con un pulgar",
+      "text": "Arrastra de nido en nido y tus hormigas marchan. Desliza por varios nidos y todos atacan a la vez."
+    },
+    {
+      "title": "Un camino de 14 lugares",
+      "text": "Un lugar nuevo cada 40 niveles y un jefe cada 10."
+    },
+    {
+      "title": "Duelos en directo y Hora de guerra",
+      "text": "Duelos contra jugadores reales, emparejados por la fuerza del ejército y no solo por el nivel. Cada tarde de 20:00 a 21:00 en tu hora local: 2v2 con un amigo y puntos de guerra dobles."
+    },
+    {
+      "title": "Tu base, asaltada",
+      "text": "Otros jugadores asaltan tu base mientras no estás. Al volver, puedes devolverles el golpe."
+    },
+    {
+      "title": "Clanes y Guerra de países",
+      "text": "Clanes con chat y guerras de clanes de 24 horas: equipos iguales, 3 ataques cada uno. Elige la bandera de tu país y súbela en la Guerra de países."
+    },
+    {
+      "title": "12 especies, 4 habilidades",
+      "text": "Cada especie tiene sus puntos fuertes, hasta el nivel 10. Velocidad, Escudo, Refuerzo y Ácido: un Escudo en un nido a punto de caer puede darle la vuelta a la partida."
+    },
+    {
+      "title": "Taller",
+      "text": "Crea tus propios mapas y compártelos con un código."
+    },
+    {
+      "title": "Juego limpio",
+      "text": "La ventaja de una especie tiene un límite del 15 %, así que gana quien juega mejor. Las probabilidades de los cofres aparecen antes de abrirlos, y pagar es opcional."
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Cuándo sale AntFront?",
+      "a": "Pronto, en App Store y Google Play. El día del lanzamiento esta página enlazará a las dos tiendas."
+    },
+    {
+      "q": "¿Es gratis?",
+      "a": "Sí. Las monedas y gemas salen de las partidas, las recompensas diarias y los cofres; pagar es opcional. La compra «Sin anuncios» quita los banners y los anuncios entre partidas; los vídeos con recompensa siguen siendo opcionales."
+    },
+    {
+      "q": "¿En qué idiomas está?",
+      "a": "Español, English, Türkçe, Deutsch y Français."
+    },
+    {
+      "q": "¿Cómo borro mi cuenta?",
+      "a": "En el juego: Ajustes → Eliminar cuenta. Se borran para siempre todos tus datos del servidor y del dispositivo."
+    }
+  ],
+  "legal": [
+    {
+      "slug": "privacy",
+      "title": "Política de privacidad"
+    }
+  ]
+}

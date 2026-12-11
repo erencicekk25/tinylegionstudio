@@ -1,0 +1,169 @@
+{
+  "type": "Browser-Erweiterung",
+  "statusText": "Für Chrome verfügbar",
+  "tagline": "Kenne deinen echten Gewinn bei jedem Vinted-Verkauf.",
+  "summary": "Ein Verkaufsassistent für Vinted. Sieh deinen echten Gewinn bei jedem Verkauf, erkenne Anzeigen, die sich nicht verkaufen, und übersetze Anzeigen für Käufer im Ausland.",
+  "description": "FreshList ist eine Browser-Erweiterung für Vinted-Verkäufer: echter Gewinn nach Gebühren, Verpackung und Hochschieben, Anzeigen erkennen, die sich nicht verkaufen, und Anzeigen mit KI direkt auf dem Gerät übersetzen. Kostenlos, mit optionalem Pro-Tarif.",
+  "intro": "FreshList sitzt neben der Vinted-Seite, zeigt, was du nach Kosten wirklich verdienst, markiert Anzeigen, die sich nicht verkaufen, und hilft dir, für Käufer in anderen Sprachen zu schreiben.",
+  "stores": [
+    {
+      "label": "Zu Chrome hinzufügen",
+      "url": "https://chromewebstore.google.com/detail/bpeeijjckcibeebbnbpdjdmenmehmfdd"
+    },
+    {
+      "label": "Edge Add-ons",
+      "url": ""
+    },
+    {
+      "label": "Firefox Add-ons",
+      "url": ""
+    }
+  ],
+  "hero": {
+    "src": "img/freshlist/store-1",
+    "alt": "Der FreshList-Seitenbereich zeigt den Nettogewinn einer Vinted-Anzeige",
+    "w": 1280,
+    "h": 800
+  },
+  "gallery": [
+    {
+      "src": "img/freshlist/store-1",
+      "alt": "Sieh deinen echten Gewinn bei jeder Anzeige",
+      "w": 1280,
+      "h": 800
+    },
+    {
+      "src": "img/freshlist/store-2",
+      "alt": "Erkenne Ladenhüter: Alter, Favoriten und Gewinn pro Artikel",
+      "w": 1280,
+      "h": 800
+    },
+    {
+      "src": "img/freshlist/store-3",
+      "alt": "Wisse, was du wirklich verdienst: Umsatz, Kosten, Nettogewinn und Marge (Pro)",
+      "w": 1280,
+      "h": 800
+    },
+    {
+      "src": "img/freshlist/store-4",
+      "alt": "Gebühren, Verpackung und Hochschieben pro Land festlegen",
+      "w": 1280,
+      "h": 800
+    },
+    {
+      "src": "img/freshlist/store-5",
+      "alt": "Jeden Verkauf verfolgen und als CSV exportieren (Pro)",
+      "w": 1280,
+      "h": 800
+    }
+  ],
+  "features": [
+    {
+      "title": "Gewinnrechner",
+      "text": "Gib ein, was du bezahlt hast. FreshList zieht Verkaufsgebühren, Verpackung und Hochschieben ab (pro Land einstellbar) und zeigt Nettogewinn und Marge, dazu ein kleines Abzeichen unter dem Preis auf deinen Artikelseiten."
+    },
+    {
+      "title": "Ladenhüter-Tracker",
+      "text": "Führe eine Liste deines Kleiderschranks mit Alter und Favoriten und sieh, welche Artikel lange online sind und kaum Favoriten haben."
+    },
+    {
+      "title": "Übersetzung",
+      "text": "Übersetze Titel und Beschreibung einer Anzeige mit dem Übersetzer von Chrome direkt auf dem Gerät. 5 Übersetzungen pro Tag im kostenlosen Tarif."
+    },
+    {
+      "title": "KI-Vorschläge für Anzeigen (Pro)",
+      "text": "Klarere Titel und Beschreibungen in der Sprache der Anzeige. Marke, Größe oder Zustand werden nie erfunden."
+    },
+    {
+      "title": "Verkaufsanalyse (Pro)",
+      "text": "Umsatz, Kosten, Nettogewinn, Marge und Verkaufsdauer, Monat für Monat."
+    },
+    {
+      "title": "CSV-Export und Backups (Pro)",
+      "text": "Öffne deine Zahlen in einer Tabelle und nimm deine Daten auf einen anderen Computer mit."
+    }
+  ],
+  "plans": {
+    "title": "Kostenlos für alle, Pro für Vielverkäufer",
+    "intro": "Kein Konto nötig. Pro ist ein optionales Monats- oder Jahresabo oder eine einmalige Lebenszeit-Lizenz, verkauft über Polar.sh. Die Preise stehen auf der sicheren Bezahlseite. Die kostenlosen Funktionen bleiben ohne Pro erhalten.",
+    "columns": [
+      "Kostenlos",
+      "Pro"
+    ],
+    "rows": [
+      [
+        "Gewinnrechner und Abzeichen",
+        "✓",
+        "✓"
+      ],
+      [
+        "Ladenhüter-Tracker",
+        "✓",
+        "✓"
+      ],
+      [
+        "Übersetzungen",
+        "5 pro Tag",
+        "Unbegrenzt"
+      ],
+      [
+        "KI-Vorschläge für Anzeigen",
+        "—",
+        "✓"
+      ],
+      [
+        "Verkaufsanalyse",
+        "—",
+        "✓"
+      ],
+      [
+        "CSV-Export und Backups",
+        "—",
+        "✓"
+      ]
+    ]
+  },
+  "faq": [
+    {
+      "q": "Ist FreshList von Vinted?",
+      "a": "Nein. FreshList ist ein unabhängiges Tool und weder mit Vinted verbunden noch von Vinted unterstützt oder gesponsert."
+    },
+    {
+      "q": "Wo werden meine Daten gespeichert?",
+      "a": "Im Erweiterungsspeicher deines Browsers, auf deinem Gerät. Die Datenschutzerklärung nennt die wenigen Fälle, in denen etwas über das Netz gesendet wird."
+    },
+    {
+      "q": "Welche Browser werden unterstützt?",
+      "a": "Chrome und Edge auf dem Desktop sowie Firefox ab Version 140. Übersetzung und KI-Vorschläge brauchen die integrierte KI von Chrome (Chrome 138+ auf einem Computer, der Googles Anforderungen erfüllt) und sind in Firefox nicht verfügbar."
+    },
+    {
+      "q": "Postet oder schreibt FreshList für mich?",
+      "a": "Nein. FreshList postet, kauft, schreibt und ändert auf Vinted nie etwas für dich."
+    },
+    {
+      "q": "Wie kündige ich Pro?",
+      "a": "Abos verwaltest du im Polar-Kundenportal, das in der Erweiterung verlinkt ist. Nach der Kündigung bleibt Pro bis zum Ende des bezahlten Zeitraums aktiv."
+    }
+  ],
+  "legal": [
+    {
+      "slug": "privacy",
+      "title": "Datenschutzerklärung"
+    }
+  ],
+  "extraPages": [
+    {
+      "slug": "calculator",
+      "title": "Kostenloser Vinted-Gewinnrechner",
+      "file": "calculator.html",
+      "description": "Berechne deinen echten Gewinn bei einem Vinted-Verkauf nach Gebühren, Verpackung und Hochschieben. Kostenlos, läuft in deinem Browser, nichts wird gesendet."
+    },
+    {
+      "slug": "thanks",
+      "title": "Thank you for getting FreshList Pro",
+      "file": "thanks.md",
+      "noindex": true
+    }
+  ],
+  "disclaimer": "FreshList ist ein unabhängiges Tool. Es ist weder mit Vinted verbunden noch von Vinted unterstützt oder gesponsert. Vinted ist eine Marke ihres Inhabers."
+}

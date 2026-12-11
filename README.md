@@ -26,6 +26,19 @@ npm run dev     # build, then preview at http://localhost:4700/tinylegionstudio/
 
 Links inside content are written without the base path (`cubby/privacy/`); the build adds it.
 
+## Languages
+
+English is served at the root, other languages under a prefix (`tr/`, `de/`, `fr/`, `es/`); the list is in `content/site.json`.
+
+- Interface text and home page copy: `content/i18n/<lang>.json`
+- Product pages: `content/products/<slug>/product.<lang>.json` holds only the translated fields; everything else comes from `product.json`
+- Documents: `<doc>.<lang>.md` (or `.html`) next to the English file. Without one, links go to the English page.
+- Blog posts are English only for now.
+
+## Product themes
+
+Each product has its own look (`.theme-<slug>` in `static/css/site.css`), used on its pages and on its band on the home page.
+
 ## Store links
 
 When a store approves a product, put the URL into that product's `stores` list in `product.json`.

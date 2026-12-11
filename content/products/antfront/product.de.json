@@ -1,0 +1,128 @@
+{
+  "type": "Handyspiel",
+  "statusText": "Bald für iPhone, iPad und Android",
+  "tagline": "Von Nest zu Nest ziehen, Karte erobern, Flagge hissen.",
+  "summary": "Ein Strategiespiel mit Ameisenarmeen, gespielt mit einem Daumen. Von Nest zu Nest ziehen, Karte erobern, Flagge hissen und dann Freunde überfallen.",
+  "description": "AntFront: Flag Wars ist ein Ameisen-Strategiespiel für iPhone, iPad und Android, gespielt mit einem Daumen. Von Nest zu Nest ziehen, die Karte erobern, gegen echte Spieler antreten, Clans beitreten und die Flagge deines Landes hissen.",
+  "intro": "Du startest mit einem Nest und ein paar Ameisen. Zieh den Finger von deinem Nest zu einem anderen und deine Ameisen marschieren los. Schickst du mehr, als dort sitzen, gehört das Nest dir. Mehr Steuerung brauchst du nicht. Der Rest ist Timing und das Gefühl dafür, wann man lieber wartet.",
+  "hero": {
+    "src": "img/antfront/play-1",
+    "alt": "AntFront-Gameplay: 220 Ameisen marschieren von Nest zu Nest",
+    "w": 540,
+    "h": 1080
+  },
+  "logo": {
+    "src": "img/antfront/logo",
+    "alt": "AntFront: Flag Wars Logo",
+    "w": 512,
+    "h": 416
+  },
+  "gallery": [
+    {
+      "src": "img/antfront/play-1",
+      "alt": "220 Ameisen. Sie kommen.",
+      "w": 540,
+      "h": 1080
+    },
+    {
+      "src": "img/antfront/play-2",
+      "alt": "Ein Schild, genau rechtzeitig",
+      "w": 540,
+      "h": 1080
+    },
+    {
+      "src": "img/antfront/play-3",
+      "alt": "Ein Wisch, jedes Nest greift an",
+      "w": 540,
+      "h": 1080
+    },
+    {
+      "src": "img/antfront/play-4",
+      "alt": "Kriegsstunde: 2v2 mit einem Freund",
+      "w": 540,
+      "h": 1080
+    },
+    {
+      "src": "img/antfront/play-5",
+      "alt": "Überfallen, während du weg warst? Schlag zurück",
+      "w": 540,
+      "h": 1080
+    },
+    {
+      "src": "img/antfront/play-6",
+      "alt": "Clankriege",
+      "w": 540,
+      "h": 1080
+    },
+    {
+      "src": "img/antfront/play-7",
+      "alt": "12 Ameisenarten",
+      "w": 540,
+      "h": 1080
+    },
+    {
+      "src": "img/antfront/play-8",
+      "alt": "Werkstatt: Karte zeichnen, per Code teilen",
+      "w": 540,
+      "h": 1080
+    }
+  ],
+  "features": [
+    {
+      "title": "Steuerung mit einem Daumen",
+      "text": "Zieh von Nest zu Nest und deine Ameisen marschieren. Wisch über mehrere Nester und alle greifen gleichzeitig an."
+    },
+    {
+      "title": "Ein Levelweg durch 14 Orte",
+      "text": "Alle 40 Level ein neuer Ort, alle 10 Level ein Boss."
+    },
+    {
+      "title": "Live-Duelle und Kriegsstunde",
+      "text": "Duelle gegen echte Spieler, eingeteilt nach Armeestärke und nicht nur nach Level. Jeden Abend von 20 bis 21 Uhr nach deiner Ortszeit: 2v2 mit einem Freund, doppelte Kriegspunkte."
+    },
+    {
+      "title": "Deine Basis, überfallen",
+      "text": "Während du weg bist, greifen andere deine Basis an. Wenn du zurück bist, schlägst du zurück."
+    },
+    {
+      "title": "Clans und Länderkrieg",
+      "text": "Clans mit Chat und 24-Stunden-Clankriege: gleich große Teams, 3 Angriffe pro Spieler. Wähle die Flagge deines Landes und bring sie im Länderkrieg nach oben."
+    },
+    {
+      "title": "12 Arten, 4 Fähigkeiten",
+      "text": "Jede Ameisenart hat eigene Stärken, jede bis Stufe 10. Tempo, Schild, Verstärkung und Säure: Ein Schild auf einem Nest kurz vor dem Fall kann das ganze Match drehen."
+    },
+    {
+      "title": "Werkstatt",
+      "text": "Baue eigene Karten und teile sie per Code."
+    },
+    {
+      "title": "Faires Spiel",
+      "text": "Der Vorteil einer Art ist auf 15 % begrenzt, am Ende gewinnt der bessere Spieler. Truhen-Wahrscheinlichkeiten stehen vor dem Öffnen da, und Bezahlen ist freiwillig."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Wann erscheint AntFront?",
+      "a": "Bald, im App Store und bei Google Play. Am Starttag verlinkt diese Seite beide Stores."
+    },
+    {
+      "q": "Ist es kostenlos?",
+      "a": "Ja. Münzen und Edelsteine gibt es in Matches, als Tagesbelohnung und in Truhen; Bezahlen ist freiwillig. Der Kauf „Keine Werbung\" entfernt Banner und Werbung zwischen den Matches; Belohnungsvideos bleiben freiwillig."
+    },
+    {
+      "q": "Welche Sprachen gibt es?",
+      "a": "Deutsch, English, Türkçe, Français und Español."
+    },
+    {
+      "q": "Wie lösche ich mein Konto?",
+      "a": "Im Spiel unter Einstellungen → Konto löschen. Damit werden alle deine Daten auf dem Server und dem Gerät dauerhaft gelöscht."
+    }
+  ],
+  "legal": [
+    {
+      "slug": "privacy",
+      "title": "Datenschutzerklärung"
+    }
+  ]
+}

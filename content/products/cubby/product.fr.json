@@ -1,0 +1,189 @@
+{
+  "type": "Extension de navigateur",
+  "statusText": "Bientôt sur Chrome, Edge et Firefox",
+  "tagline": "Toutes tes conversations IA, rangées au même endroit.",
+  "summary": "Un panneau latéral pour toutes tes conversations IA : dossiers partagés, recherche instantanée, une bibliothèque de prompts avec // et l'export pour ChatGPT, Claude, Gemini, Perplexity, Grok, DeepSeek et Google AI Studio.",
+  "description": "Cubby est une extension de navigateur qui range tes conversations ChatGPT, Claude, Gemini et autres dans des dossiers partagés, avec recherche instantanée, bibliothèque de prompts et export en Markdown, PDF et Word. Respect de la vie privée dès la conception.",
+  "intro": "Cubby réunit toutes tes conversations IA dans un seul panneau latéral. Les dossiers fonctionnent sur les sept plateformes, la recherche trouve un chat pendant que tu tapes, et tes meilleurs prompts sont à un // de distance dans n'importe quelle zone de saisie. Tout reste dans ton navigateur.",
+  "stores": [
+    {
+      "label": "Ajouter à Chrome",
+      "url": ""
+    },
+    {
+      "label": "Edge Add-ons",
+      "url": ""
+    },
+    {
+      "label": "Firefox Add-ons",
+      "url": ""
+    }
+  ],
+  "hero": {
+    "src": "img/cubby/1-folders",
+    "alt": "Le panneau latéral de Cubby à côté d'une conversation IA, avec des dossiers imbriqués",
+    "w": 1280,
+    "h": 800
+  },
+  "gallery": [
+    {
+      "src": "img/cubby/1-folders",
+      "alt": "Des dossiers qui fonctionnent avec toutes tes IA",
+      "w": 1280,
+      "h": 800
+    },
+    {
+      "src": "img/cubby/2-search",
+      "alt": "Recherche dans les titres et le texte pendant la saisie",
+      "w": 1280,
+      "h": 800
+    },
+    {
+      "src": "img/cubby/3-prompts",
+      "alt": "Tape // dans une zone de saisie pour insérer un prompt enregistré",
+      "w": 1280,
+      "h": 800
+    },
+    {
+      "src": "img/cubby/4-export",
+      "alt": "Exporte, ajoute des notes privées ou passe une conversation à une autre IA",
+      "w": 1280,
+      "h": 800
+    },
+    {
+      "src": "img/cubby/5-usage",
+      "alt": "Un compteur privé de tes messages envoyés, avec 30 jours d'historique",
+      "w": 1280,
+      "h": 800
+    },
+    {
+      "src": "img/cubby/7-languages-dark",
+      "alt": "Thèmes clair et sombre, 11 langues avec Pro",
+      "w": 1280,
+      "h": 800
+    }
+  ],
+  "features": [
+    {
+      "title": "Dossiers partagés",
+      "text": "Une seule organisation pour les sept plateformes, avec sous-dossiers, emoji, étoiles et tags. Ajoute un chat en un clic depuis la liste du site."
+    },
+    {
+      "title": "Recherche instantanée",
+      "text": "Retrouve chaque conversation ouverte pendant que tu tapes, sur toutes les plateformes. Pro cherche dans le texte complet, avec filtres par plateforme, dossier, tag et date."
+    },
+    {
+      "title": "Bibliothèque de prompts",
+      "text": "Enregistre tes prompts une fois et insère-les en tapant // dans n'importe quelle zone de saisie. Pro ajoute des {{variables}} à remplir au moment de l'insertion."
+    },
+    {
+      "title": "Export",
+      "text": "Enregistre tes conversations en Markdown ou TXT. Pro ajoute PDF, Word, JSON, des dossiers entiers en ZIP et les artefacts Claude en vrais fichiers."
+    },
+    {
+      "title": "Passer la main et résumer",
+      "text": "Continue une conversation sur une autre IA avec une courte note de contexte, et résume les longs échanges avec l'IA intégrée de Chrome. C'est toujours toi qui envoies."
+    },
+    {
+      "title": "Vie privée avant tout",
+      "text": "Pas de compte, pas de serveur, pas d'analytics. Tes conversations, dossiers et notes restent dans ton navigateur."
+    }
+  ],
+  "plans": {
+    "title": "Gratuit, et Pro quand l'IA fait partie de ton travail",
+    "intro": "Chaque installation commence par un essai Pro de 7 jours, sans carte. Pro coûte 4,99 $ par mois, 29 $ par an ou 49 $ une fois pour toujours, vendu via Polar.sh, qui gère le paiement et les taxes. Les fonctions gratuites restent disponibles sans Pro.",
+    "columns": [
+      "Gratuit",
+      "Pro"
+    ],
+    "rows": [
+      [
+        "Dossiers",
+        "10",
+        "Illimités, imbriqués"
+      ],
+      [
+        "Bibliothèque de prompts",
+        "15 prompts",
+        "Illimitée, avec {{variables}}"
+      ],
+      [
+        "Recherche",
+        "Titres",
+        "Texte complet, avec filtres"
+      ],
+      [
+        "Export",
+        "Markdown, TXT",
+        "+ PDF, Word, JSON, ZIP de dossiers, artefacts Claude"
+      ],
+      [
+        "Passer à une autre IA",
+        "—",
+        "✓"
+      ],
+      [
+        "Résumés et suggestions de tags sur l'appareil",
+        "—",
+        "✓"
+      ],
+      [
+        "Notes privées sur les conversations",
+        "—",
+        "✓"
+      ],
+      [
+        "Compteur d'utilisation",
+        "Aujourd'hui",
+        "Aujourd'hui + 30 jours d'historique"
+      ],
+      [
+        "Langue de l'interface",
+        "Anglais",
+        "11 langues"
+      ],
+      [
+        "Sauvegarde et synchro",
+        "Export JSON",
+        "Import et synchro entre tes navigateurs"
+      ]
+    ]
+  },
+  "faq": [
+    {
+      "q": "Cubby est-il fait par OpenAI, Anthropic ou Google ?",
+      "a": "Non. Cubby est une extension indépendante de Tiny Legion Studio, sans lien avec aucun service d'IA."
+    },
+    {
+      "q": "Où sont stockées mes conversations ?",
+      "a": "Dans ton navigateur, sur ton appareil. Cubby garde le titre, le lien et (si le réglage est activé) le texte visible des conversations que tu ouvres, pour que tu puisses les rechercher et les exporter."
+    },
+    {
+      "q": "Cubby envoie-t-il des messages à ma place ?",
+      "a": "Jamais. Cubby peut placer un prompt ou une note de passage dans la zone de saisie, mais c'est toujours toi qui envoies."
+    },
+    {
+      "q": "Quels navigateurs sont pris en charge ?",
+      "a": "Chrome et Edge sur ordinateur, ainsi que Firefox. Les résumés sur l'appareil nécessitent l'IA intégrée de Chrome."
+    },
+    {
+      "q": "Que se passe-t-il à la fin de l'essai ?",
+      "a": "Cubby passe à l'offre gratuite. Rien n'est supprimé ; les fonctions Pro sont simplement en pause jusqu'à ce que tu passes à Pro."
+    },
+    {
+      "q": "Comment résilier Pro ?",
+      "a": "Les abonnements se gèrent dans le portail client Polar, accessible depuis les réglages de Cubby. Après résiliation, Pro reste actif jusqu'à la fin de la période payée."
+    }
+  ],
+  "legal": [
+    {
+      "slug": "privacy",
+      "title": "Politique de confidentialité"
+    },
+    {
+      "slug": "terms",
+      "title": "Conditions d'utilisation"
+    }
+  ],
+  "disclaimer": "Cubby est une extension indépendante, sans lien avec OpenAI, Anthropic, Google, Perplexity, xAI ou DeepSeek. Les noms de produits servent uniquement à indiquer la compatibilité."
+}

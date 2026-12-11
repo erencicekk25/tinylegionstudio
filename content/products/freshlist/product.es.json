@@ -1,0 +1,169 @@
+{
+  "type": "Extensión de navegador",
+  "statusText": "Disponible en Chrome",
+  "tagline": "Conoce tu beneficio real en cada venta de Vinted.",
+  "summary": "Un asistente para vendedores de Vinted. Mira tu beneficio real en cada venta, detecta los anuncios que no se venden y traduce tus anuncios para compradores de otros países.",
+  "description": "FreshList es una extensión de navegador para vendedores de Vinted: mira tu beneficio real tras comisiones, embalaje y destacados, detecta anuncios que no se venden y tradúcelos con IA en tu dispositivo. Gratis, con un plan Pro opcional.",
+  "intro": "FreshList se coloca junto a la página de Vinted, muestra lo que de verdad ganas después de los costes, señala los anuncios que no se venden y te ayuda a escribir para compradores en otros idiomas.",
+  "stores": [
+    {
+      "label": "Añadir a Chrome",
+      "url": "https://chromewebstore.google.com/detail/bpeeijjckcibeebbnbpdjdmenmehmfdd"
+    },
+    {
+      "label": "Edge Add-ons",
+      "url": ""
+    },
+    {
+      "label": "Firefox Add-ons",
+      "url": ""
+    }
+  ],
+  "hero": {
+    "src": "img/freshlist/store-1",
+    "alt": "El panel de FreshList muestra el beneficio neto de un anuncio de Vinted",
+    "w": 1280,
+    "h": 800
+  },
+  "gallery": [
+    {
+      "src": "img/freshlist/store-1",
+      "alt": "Mira tu beneficio real en cada anuncio",
+      "w": 1280,
+      "h": 800
+    },
+    {
+      "src": "img/freshlist/store-2",
+      "alt": "Detecta los anuncios que no se venden: antigüedad, favoritos y beneficio por artículo",
+      "w": 1280,
+      "h": 800
+    },
+    {
+      "src": "img/freshlist/store-3",
+      "alt": "Sabe lo que de verdad ganas: ingresos, costes, beneficio neto y margen (Pro)",
+      "w": 1280,
+      "h": 800
+    },
+    {
+      "src": "img/freshlist/store-4",
+      "alt": "Configura comisiones, embalaje y destacados por país",
+      "w": 1280,
+      "h": 800
+    },
+    {
+      "src": "img/freshlist/store-5",
+      "alt": "Sigue cada venta y exporta a CSV (Pro)",
+      "w": 1280,
+      "h": 800
+    }
+  ],
+  "features": [
+    {
+      "title": "Calculadora de beneficio",
+      "text": "Introduce lo que pagaste. FreshList resta comisiones, embalaje y destacados (los configuras por país) y muestra el beneficio neto y el margen, con una pequeña insignia bajo el precio en tus páginas de artículo."
+    },
+    {
+      "title": "Seguimiento de anuncios estancados",
+      "text": "Lleva una lista de tu armario con antigüedad y favoritos, y mira qué artículos llevan mucho tiempo publicados con pocos favoritos."
+    },
+    {
+      "title": "Traducción",
+      "text": "Traduce el título y la descripción de un anuncio con el traductor integrado de Chrome, en tu dispositivo. 5 traducciones al día en el plan gratuito."
+    },
+    {
+      "title": "Sugerencias de anuncios con IA (Pro)",
+      "text": "Títulos y descripciones más claros en el idioma del anuncio. Nunca inventa marca, talla ni estado."
+    },
+    {
+      "title": "Análisis de ventas (Pro)",
+      "text": "Ingresos, costes, beneficio neto, margen y días hasta la venta, mes a mes."
+    },
+    {
+      "title": "Exportación CSV y copias (Pro)",
+      "text": "Abre tus cifras en una hoja de cálculo y lleva tus datos a otro ordenador."
+    }
+  ],
+  "plans": {
+    "title": "Gratis para todos los vendedores, Pro si vendes mucho",
+    "intro": "No hace falta cuenta. Pro es una suscripción mensual o anual opcional, o una licencia vitalicia de pago único, vendida a través de Polar.sh. Los precios aparecen en la página de pago segura. Las funciones gratuitas siguen funcionando sin Pro.",
+    "columns": [
+      "Gratis",
+      "Pro"
+    ],
+    "rows": [
+      [
+        "Calculadora de beneficio e insignias",
+        "✓",
+        "✓"
+      ],
+      [
+        "Seguimiento de anuncios estancados",
+        "✓",
+        "✓"
+      ],
+      [
+        "Traducciones",
+        "5 al día",
+        "Ilimitadas"
+      ],
+      [
+        "Sugerencias de anuncios con IA",
+        "—",
+        "✓"
+      ],
+      [
+        "Análisis de ventas",
+        "—",
+        "✓"
+      ],
+      [
+        "Exportación CSV y copias",
+        "—",
+        "✓"
+      ]
+    ]
+  },
+  "faq": [
+    {
+      "q": "¿FreshList lo hace Vinted?",
+      "a": "No. FreshList es una herramienta independiente y no está afiliada, respaldada ni patrocinada por Vinted."
+    },
+    {
+      "q": "¿Dónde se guardan mis datos?",
+      "a": "En el almacenamiento de la extensión de tu navegador, en tu dispositivo. La política de privacidad enumera los pocos casos en que algo se envía por la red."
+    },
+    {
+      "q": "¿Qué navegadores son compatibles?",
+      "a": "Chrome y Edge en escritorio, y Firefox 140 o posterior. La traducción y las sugerencias con IA necesitan la IA integrada de Chrome (Chrome 138+ en un ordenador que cumpla los requisitos de Google) y no están disponibles en Firefox."
+    },
+    {
+      "q": "¿FreshList publica o escribe por mí?",
+      "a": "No. FreshList nunca publica, compra, envía mensajes ni cambia nada en Vinted por ti."
+    },
+    {
+      "q": "¿Cómo cancelo Pro?",
+      "a": "Las suscripciones se gestionan en el portal de clientes de Polar, enlazado desde la extensión. Al cancelar, Pro sigue activo hasta el final del periodo pagado."
+    }
+  ],
+  "legal": [
+    {
+      "slug": "privacy",
+      "title": "Política de privacidad"
+    }
+  ],
+  "extraPages": [
+    {
+      "slug": "calculator",
+      "title": "Calculadora gratuita de beneficios de Vinted",
+      "file": "calculator.html",
+      "description": "Calcula tu beneficio real en una venta de Vinted tras comisiones, embalaje y destacados. Gratis, funciona en tu navegador y no se envía nada."
+    },
+    {
+      "slug": "thanks",
+      "title": "Thank you for getting FreshList Pro",
+      "file": "thanks.md",
+      "noindex": true
+    }
+  ],
+  "disclaimer": "FreshList es una herramienta independiente. No está afiliada, respaldada ni patrocinada por Vinted. Vinted es una marca de su propietario."
+}

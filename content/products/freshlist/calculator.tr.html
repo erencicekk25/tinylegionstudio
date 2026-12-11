@@ -1,0 +1,35 @@
+<p class="lede">Bir satıştan gerçekte ne kazanıyorsun? Rakamlarını gir. Hiçbir şey bir yere gönderilmez; hesaplama tarayıcında yapılır.</p>
+<div class="calc">
+  <form id="calc" class="panel" novalidate>
+    <div class="fields">
+      <label class="field full"><span>Para birimi</span>
+        <select id="currency">
+          <option>EUR</option><option>GBP</option><option>PLN</option><option>CZK</option>
+          <option>HUF</option><option>RON</option><option>SEK</option><option>DKK</option>
+        </select>
+      </label>
+      <label class="field"><span>Satış fiyatı</span><input name="sale" inputmode="decimal" value="25"></label>
+      <label class="field"><span>Alış maliyeti</span><input name="purchase" inputmode="decimal" value="8"></label>
+      <label class="field"><span>Satıcı komisyonu (%)</span><input name="commission" inputmode="decimal" value="0"><small>Ülkendeki güncel komisyonları kontrol et.</small></label>
+      <label class="field"><span>Satış başına sabit ücret</span><input name="fixed" inputmode="decimal" value="0"></label>
+      <label class="field"><span>Paketleme</span><input name="packaging" inputmode="decimal" value="0.5"></label>
+      <label class="field"><span>Öne çıkarma harcaması</span><input name="bump" inputmode="decimal" value="0"></label>
+    </div>
+    <p id="calc-error" class="error" role="alert" hidden>Pozitif sayılar ve 0 ile %100 arasında bir komisyon gir.</p>
+  </form>
+  <div class="result panel" aria-live="polite">
+    <div class="muted">Net kâr</div>
+    <div id="out-net" class="net">–</div>
+    <dl>
+      <dt>Satıcı ücretleri</dt><dd id="out-fees">–</dd>
+      <dt>Toplam masraf</dt><dd id="out-costs">–</dd>
+      <dt>Marj</dt><dd id="out-margin">–</dd>
+      <dt>Maliyete göre getiri</dt><dd id="out-roi">–</dd>
+    </dl>
+  </div>
+</div>
+<script type="module" src="{{base}}js/freshlist/calculator.js"></script>
+<div class="panel tool-cta">
+  <div><h2>Bunu her ilanda gör</h2><p>FreshList eklentisi kârını doğrudan Vinted ürün sayfalarında gösterir, masraflarını ve satışlarını takip eder.</p></div>
+  <div class="actions"><a class="btn btn-accent" href="https://chromewebstore.google.com/detail/bpeeijjckcibeebbnbpdjdmenmehmfdd" rel="noopener">Chrome'a ekle</a><a class="btn btn-ghost" href="{{base}}{{lang}}freshlist/">FreshList hakkında</a></div>
+</div>

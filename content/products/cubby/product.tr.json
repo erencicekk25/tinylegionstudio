@@ -1,0 +1,189 @@
+{
+  "type": "Tarayıcı eklentisi",
+  "statusText": "Chrome, Edge ve Firefox için çok yakında",
+  "tagline": "Tüm yapay zekâ sohbetlerin tek yerde, düzenli.",
+  "summary": "Tüm yapay zekâ sohbetlerin için tek bir yan panel: ortak klasörler, anında arama, // prompt kütüphanesi ve dışa aktarma. ChatGPT, Claude, Gemini, Perplexity, Grok, DeepSeek ve Google AI Studio ile çalışır.",
+  "description": "Cubby; ChatGPT, Claude, Gemini ve diğer yapay zekâ sohbetlerini ortak klasörlerde düzenleyen, anında arama, prompt kütüphanesi ve Markdown, PDF, Word dışa aktarma sunan bir tarayıcı eklentisi. Gizlilik öncelikli.",
+  "intro": "Cubby, yaptığın her yapay zekâ sohbetini tek bir yan panelde toplar. Klasörler yedi platformun hepsinde ortak çalışır, arama sen yazarken sohbeti bulur ve en iyi promptların her sohbet kutusunda // kadar uzağında. Her şey tarayıcında kalır.",
+  "stores": [
+    {
+      "label": "Chrome'a ekle",
+      "url": ""
+    },
+    {
+      "label": "Edge Add-ons",
+      "url": ""
+    },
+    {
+      "label": "Firefox Add-ons",
+      "url": ""
+    }
+  ],
+  "hero": {
+    "src": "img/cubby/1-folders",
+    "alt": "Bir yapay zekâ sohbetinin yanında iç içe klasörlerle Cubby yan paneli",
+    "w": 1280,
+    "h": 800
+  },
+  "gallery": [
+    {
+      "src": "img/cubby/1-folders",
+      "alt": "Kullandığın her yapay zekâda çalışan klasörler",
+      "w": 1280,
+      "h": 800
+    },
+    {
+      "src": "img/cubby/2-search",
+      "alt": "Yazarken başlıklarda ve tam metinde ara",
+      "w": 1280,
+      "h": 800
+    },
+    {
+      "src": "img/cubby/3-prompts",
+      "alt": "Herhangi bir sohbet kutusuna // yazıp kayıtlı prompt ekle",
+      "w": 1280,
+      "h": 800
+    },
+    {
+      "src": "img/cubby/4-export",
+      "alt": "Dışa aktar, özel not ekle ya da sohbeti başka bir yapay zekâya devret",
+      "w": 1280,
+      "h": 800
+    },
+    {
+      "src": "img/cubby/5-usage",
+      "alt": "Gönderdiğin mesajların gizli sayacı, 30 günlük geçmişiyle",
+      "w": 1280,
+      "h": 800
+    },
+    {
+      "src": "img/cubby/7-languages-dark",
+      "alt": "Açık ve koyu tema; Pro ile 11 dil",
+      "w": 1280,
+      "h": 800
+    }
+  ],
+  "features": [
+    {
+      "title": "Ortak klasörler",
+      "text": "Yedi platformun hepsi için tek bir klasör düzeni: alt klasörler, emoji, yıldız ve etiketler. Sitenin kendi sohbet listesinden tek tıkla sohbet ekle."
+    },
+    {
+      "title": "Anında arama",
+      "text": "Açtığın her sohbeti, tüm platformlarda yazarken bul. Pro tam metinde arar; platform, klasör, etiket ve tarih filtreleriyle."
+    },
+    {
+      "title": "Prompt kütüphanesi",
+      "text": "Promptlarını bir kez kaydet, herhangi bir sohbet kutusuna // yazarak ekle. Pro, kullanırken doldurduğun {{değişkenler}} ekler."
+    },
+    {
+      "title": "Dışa aktarma",
+      "text": "Sohbetleri Markdown veya TXT olarak kaydet. Pro; PDF, Word, JSON, ZIP olarak tüm klasörler ve gerçek dosya olarak Claude artifact'ları ekler."
+    },
+    {
+      "title": "Devret ve özetle",
+      "text": "Bir sohbete kısa bir bağlam notuyla başka bir yapay zekâda devam et, uzun sohbetleri Chrome'un cihaz içi yapay zekâsıyla özetle. Gönder butonuna her zaman sen basarsın."
+    },
+    {
+      "title": "Gizlilik öncelikli",
+      "text": "Hesap yok, sunucu yok, analitik yok. Sohbetlerin, klasörlerin ve notların tarayıcında kalır."
+    }
+  ],
+  "plans": {
+    "title": "Ücretsiz; yapay zekâ işinin parçasıysa Pro",
+    "intro": "Her kurulum kart gerektirmeyen 7 günlük Pro denemesiyle başlar. Pro aylık 4,99 $, yıllık 29 $ ya da ömür boyu tek seferlik 49 $; ödemeyi ve vergileri Polar.sh yönetir. Ücretsiz özellikler Pro olmadan da çalışmaya devam eder.",
+    "columns": [
+      "Ücretsiz",
+      "Pro"
+    ],
+    "rows": [
+      [
+        "Klasörler",
+        "10",
+        "Sınırsız, iç içe"
+      ],
+      [
+        "Prompt kütüphanesi",
+        "15 prompt",
+        "Sınırsız, {{değişkenler}} ile"
+      ],
+      [
+        "Arama",
+        "Başlıklar",
+        "Tam metin, filtrelerle"
+      ],
+      [
+        "Dışa aktarma",
+        "Markdown, TXT",
+        "+ PDF, Word, JSON, klasör ZIP, Claude artifact'ları"
+      ],
+      [
+        "Başka yapay zekâya devret",
+        "—",
+        "✓"
+      ],
+      [
+        "Cihaz içi özet ve etiket önerileri",
+        "—",
+        "✓"
+      ],
+      [
+        "Sohbetlere özel notlar",
+        "—",
+        "✓"
+      ],
+      [
+        "Kullanım sayacı",
+        "Bugün",
+        "Bugün + 30 günlük geçmiş"
+      ],
+      [
+        "Arayüz dili",
+        "İngilizce",
+        "11 dil"
+      ],
+      [
+        "Yedekleme ve senkron",
+        "JSON dışa aktarma",
+        "İçe aktarma ve tarayıcılar arası senkron"
+      ]
+    ]
+  },
+  "faq": [
+    {
+      "q": "Cubby OpenAI, Anthropic ya da Google tarafından mı yapıldı?",
+      "a": "Hayır. Cubby, Tiny Legion Studio'nun bağımsız bir eklentisidir ve hiçbir yapay zekâ hizmetiyle bağlantılı değildir."
+    },
+    {
+      "q": "Sohbetlerim nerede saklanıyor?",
+      "a": "Tarayıcında, kendi cihazında. Cubby açtığın sohbetlerin başlığını, linkini ve (ayarı açık tutarsan) görünen metnini saklar; böylece arayıp dışa aktarabilirsin."
+    },
+    {
+      "q": "Cubby benim yerime mesaj gönderir mi?",
+      "a": "Asla. Cubby mesaj kutusuna bir prompt ya da devir notu koyabilir ama gönder butonuna her zaman sen basarsın."
+    },
+    {
+      "q": "Hangi tarayıcılar destekleniyor?",
+      "a": "Masaüstünde Chrome ve Edge, ayrıca Firefox. Cihaz içi özetler Chrome'un yerleşik yapay zekâsını gerektirir."
+    },
+    {
+      "q": "Deneme bitince ne olur?",
+      "a": "Cubby ücretsiz plana geçer. Hiçbir şey silinmez; Pro özellikleri yükseltene kadar duraklar."
+    },
+    {
+      "q": "Pro'yu nasıl iptal ederim?",
+      "a": "Abonelikler, Cubby ayarlarından ulaşılan Polar müşteri portalından yönetilir. İptal edince Pro, ödenen dönemin sonuna kadar devam eder."
+    }
+  ],
+  "legal": [
+    {
+      "slug": "privacy",
+      "title": "Gizlilik politikası"
+    },
+    {
+      "slug": "terms",
+      "title": "Kullanım koşulları"
+    }
+  ],
+  "disclaimer": "Cubby bağımsız bir eklentidir; OpenAI, Anthropic, Google, Perplexity, xAI veya DeepSeek ile bağlantılı değildir. Ürün adları yalnızca uyumluluğu belirtmek için kullanılır."
+}

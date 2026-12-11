@@ -1,0 +1,35 @@
+<p class="lede">¿Cuánto ganas de verdad con una venta? Introduce tus cifras. No se envía nada; el cálculo se hace en tu navegador.</p>
+<div class="calc">
+  <form id="calc" class="panel" novalidate>
+    <div class="fields">
+      <label class="field full"><span>Moneda</span>
+        <select id="currency">
+          <option>EUR</option><option>GBP</option><option>PLN</option><option>CZK</option>
+          <option>HUF</option><option>RON</option><option>SEK</option><option>DKK</option>
+        </select>
+      </label>
+      <label class="field"><span>Precio de venta</span><input name="sale" inputmode="decimal" value="25"></label>
+      <label class="field"><span>Coste de compra</span><input name="purchase" inputmode="decimal" value="8"></label>
+      <label class="field"><span>Comisión de venta (%)</span><input name="commission" inputmode="decimal" value="0"><small>Consulta las comisiones actuales de tu país.</small></label>
+      <label class="field"><span>Tarifa fija por venta</span><input name="fixed" inputmode="decimal" value="0"></label>
+      <label class="field"><span>Embalaje</span><input name="packaging" inputmode="decimal" value="0.5"></label>
+      <label class="field"><span>Gasto en destacados</span><input name="bump" inputmode="decimal" value="0"></label>
+    </div>
+    <p id="calc-error" class="error" role="alert" hidden>Usa números positivos y una comisión entre 0 y 100 %.</p>
+  </form>
+  <div class="result panel" aria-live="polite">
+    <div class="muted">Beneficio neto</div>
+    <div id="out-net" class="net">–</div>
+    <dl>
+      <dt>Comisiones</dt><dd id="out-fees">–</dd>
+      <dt>Costes totales</dt><dd id="out-costs">–</dd>
+      <dt>Margen</dt><dd id="out-margin">–</dd>
+      <dt>Rentabilidad sobre el coste</dt><dd id="out-roi">–</dd>
+    </dl>
+  </div>
+</div>
+<script type="module" src="{{base}}js/freshlist/calculator.js"></script>
+<div class="panel tool-cta">
+  <div><h2>Tenlo en cada anuncio</h2><p>La extensión FreshList muestra tu beneficio directamente en tus páginas de artículos de Vinted y lleva el control de tus costes y ventas.</p></div>
+  <div class="actions"><a class="btn btn-accent" href="https://chromewebstore.google.com/detail/bpeeijjckcibeebbnbpdjdmenmehmfdd" rel="noopener">Añadir a Chrome</a><a class="btn btn-ghost" href="{{base}}{{lang}}freshlist/">Sobre FreshList</a></div>
+</div>

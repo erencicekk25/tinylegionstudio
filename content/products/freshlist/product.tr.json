@@ -1,0 +1,169 @@
+{
+  "type": "Tarayıcı eklentisi",
+  "statusText": "Chrome'da mevcut",
+  "tagline": "Her Vinted satışında gerçek kârını gör.",
+  "summary": "Vinted için bir satıcı asistanı. Her satıştaki gerçek kârını gör, satılmayan ilanları fark et ve ilanlarını yurt dışındaki alıcılar için çevir.",
+  "description": "FreshList, Vinted satıcıları için bir tarayıcı eklentisi: komisyon, paketleme ve öne çıkarma sonrası gerçek kârını gör, satılmayan ilanları fark et ve ilanları cihaz içi yapay zekâyla çevir. Ücretsiz, isteğe bağlı Pro planıyla.",
+  "intro": "FreshList Vinted sayfasının yanında durur, masraflardan sonra gerçekte ne kazandığını gösterir, satılmayan ilanları işaretler ve başka dillerdeki alıcılar için yazmana yardım eder.",
+  "stores": [
+    {
+      "label": "Chrome'a ekle",
+      "url": "https://chromewebstore.google.com/detail/bpeeijjckcibeebbnbpdjdmenmehmfdd"
+    },
+    {
+      "label": "Edge Add-ons",
+      "url": ""
+    },
+    {
+      "label": "Firefox Add-ons",
+      "url": ""
+    }
+  ],
+  "hero": {
+    "src": "img/freshlist/store-1",
+    "alt": "Bir Vinted ilanının net kârını gösteren FreshList yan paneli",
+    "w": 1280,
+    "h": 800
+  },
+  "gallery": [
+    {
+      "src": "img/freshlist/store-1",
+      "alt": "Her ilandaki gerçek kârını gör",
+      "w": 1280,
+      "h": 800
+    },
+    {
+      "src": "img/freshlist/store-2",
+      "alt": "Satılmayan ilanları fark et: her ürün için yaş, favori ve kâr",
+      "w": 1280,
+      "h": 800
+    },
+    {
+      "src": "img/freshlist/store-3",
+      "alt": "Gerçekte ne kazandığını bil: gelir, masraf, net kâr ve marj (Pro)",
+      "w": 1280,
+      "h": 800
+    },
+    {
+      "src": "img/freshlist/store-4",
+      "alt": "Komisyonu, paketlemeyi ve öne çıkarmayı ülkeye göre ayarla",
+      "w": 1280,
+      "h": 800
+    },
+    {
+      "src": "img/freshlist/store-5",
+      "alt": "Her satışı takip et ve CSV olarak dışa aktar (Pro)",
+      "w": 1280,
+      "h": 800
+    }
+  ],
+  "features": [
+    {
+      "title": "Kâr hesaplayıcı",
+      "text": "Ne ödediğini gir. FreshList komisyonu, paketlemeyi ve öne çıkarmaları (ülkeye göre sen ayarlarsın) düşer; net kârı ve marjı, ürün sayfalarında fiyatın altında küçük bir rozetle gösterir."
+    },
+    {
+      "title": "Satılmayan ilan takibi",
+      "text": "Gardırobunu yaşı ve favorileriyle listele; uzun süredir yayında olup az favori alan ürünleri gör."
+    },
+    {
+      "title": "Çeviri",
+      "text": "Bir ilanın başlığını ve açıklamasını Chrome'un cihaz içi çevirmeniyle çevir. Ücretsiz planda günde 5 çeviri."
+    },
+    {
+      "title": "Yapay zekâ ilan önerileri (Pro)",
+      "text": "İlanın kendi dilinde daha net başlık ve açıklamalar. Marka, beden ya da durum asla uydurulmaz."
+    },
+    {
+      "title": "Satış analizi (Pro)",
+      "text": "Ay ay gelir, masraf, net kâr, marj ve satış süresi."
+    },
+    {
+      "title": "CSV dışa aktarma ve yedek (Pro)",
+      "text": "Rakamlarını bir tabloda aç, verilerini başka bir bilgisayara taşı."
+    }
+  ],
+  "plans": {
+    "title": "Her satıcıya ücretsiz, çok satanlara Pro",
+    "intro": "Hesap gerekmez. Pro; aylık ya da yıllık abonelik veya tek seferlik ömür boyu lisans olarak Polar.sh üzerinden satılır. Fiyatlar güvenli ödeme sayfasında gösterilir. Ücretsiz özellikler Pro olmadan da çalışır.",
+    "columns": [
+      "Ücretsiz",
+      "Pro"
+    ],
+    "rows": [
+      [
+        "Kâr hesaplayıcı ve rozetler",
+        "✓",
+        "✓"
+      ],
+      [
+        "Satılmayan ilan takibi",
+        "✓",
+        "✓"
+      ],
+      [
+        "Çeviriler",
+        "Günde 5",
+        "Sınırsız"
+      ],
+      [
+        "Yapay zekâ ilan önerileri",
+        "—",
+        "✓"
+      ],
+      [
+        "Satış analizi",
+        "—",
+        "✓"
+      ],
+      [
+        "CSV dışa aktarma ve yedek",
+        "—",
+        "✓"
+      ]
+    ]
+  },
+  "faq": [
+    {
+      "q": "FreshList Vinted tarafından mı yapıldı?",
+      "a": "Hayır. FreshList bağımsız bir araçtır; Vinted ile bağlantılı değildir, Vinted tarafından onaylanmaz veya desteklenmez."
+    },
+    {
+      "q": "Verilerim nerede saklanıyor?",
+      "a": "Tarayıcının eklenti depolamasında, kendi cihazında. Ağ üzerinden bir şeyin gönderildiği birkaç durumu gizlilik politikası listeler."
+    },
+    {
+      "q": "Hangi tarayıcılar destekleniyor?",
+      "a": "Masaüstünde Chrome ve Edge, ayrıca Firefox 140 veya üstü. Çeviri ve yapay zekâ önerileri Chrome'un yerleşik yapay zekâsını gerektirir (Google'ın gereksinimlerini karşılayan bir bilgisayarda Chrome 138+) ve Firefox'ta yoktur."
+    },
+    {
+      "q": "FreshList benim yerime ilan verir ya da mesaj atar mı?",
+      "a": "Hayır. FreshList Vinted'de senin yerine asla paylaşım yapmaz, satın almaz, mesaj göndermez veya bir şey değiştirmez."
+    },
+    {
+      "q": "Pro'yu nasıl iptal ederim?",
+      "a": "Abonelikler, eklentiden ulaşılan Polar müşteri portalından yönetilir. İptal edince Pro, ödenen dönemin sonuna kadar devam eder."
+    }
+  ],
+  "legal": [
+    {
+      "slug": "privacy",
+      "title": "Gizlilik politikası"
+    }
+  ],
+  "extraPages": [
+    {
+      "slug": "calculator",
+      "title": "Ücretsiz Vinted kâr hesaplayıcı",
+      "file": "calculator.html",
+      "description": "Bir Vinted satışında komisyon, paketleme ve öne çıkarma sonrası gerçek kârını hesapla. Ücretsiz, tarayıcında çalışır, hiçbir şey gönderilmez."
+    },
+    {
+      "slug": "thanks",
+      "title": "Thank you for getting FreshList Pro",
+      "file": "thanks.md",
+      "noindex": true
+    }
+  ],
+  "disclaimer": "FreshList bağımsız bir araçtır. Vinted ile bağlantılı değildir, Vinted tarafından onaylanmaz veya desteklenmez. Vinted, sahibinin ticari markasıdır."
+}
