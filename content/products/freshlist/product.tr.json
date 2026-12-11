@@ -20,38 +20,38 @@
     }
   ],
   "hero": {
-    "src": "img/freshlist/store-1",
+    "src": "img/freshlist/tr/store-1",
     "alt": "Bir Vinted ilanının net kârını gösteren FreshList yan paneli",
     "w": 1280,
     "h": 800
   },
   "gallery": [
     {
-      "src": "img/freshlist/store-1",
+      "src": "img/freshlist/tr/store-1",
       "alt": "Her ilandaki gerçek kârını gör",
       "w": 1280,
       "h": 800
     },
     {
-      "src": "img/freshlist/store-2",
+      "src": "img/freshlist/tr/store-2",
       "alt": "Satılmayan ilanları fark et: her ürün için yaş, favori ve kâr",
       "w": 1280,
       "h": 800
     },
     {
-      "src": "img/freshlist/store-3",
+      "src": "img/freshlist/tr/store-3",
       "alt": "Gerçekte ne kazandığını bil: gelir, masraf, net kâr ve marj (Pro)",
       "w": 1280,
       "h": 800
     },
     {
-      "src": "img/freshlist/store-4",
+      "src": "img/freshlist/tr/store-4",
       "alt": "Komisyonu, paketlemeyi ve öne çıkarmayı ülkeye göre ayarla",
       "w": 1280,
       "h": 800
     },
     {
-      "src": "img/freshlist/store-5",
+      "src": "img/freshlist/tr/store-5",
       "alt": "Her satışı takip et ve CSV olarak dışa aktar (Pro)",
       "w": 1280,
       "h": 800

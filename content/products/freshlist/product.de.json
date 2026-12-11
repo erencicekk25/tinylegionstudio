@@ -20,38 +20,38 @@
     }
   ],
   "hero": {
-    "src": "img/freshlist/store-1",
+    "src": "img/freshlist/de/store-1",
     "alt": "Der FreshList-Seitenbereich zeigt den Nettogewinn einer Vinted-Anzeige",
     "w": 1280,
     "h": 800
   },
   "gallery": [
     {
-      "src": "img/freshlist/store-1",
+      "src": "img/freshlist/de/store-1",
       "alt": "Sieh deinen echten Gewinn bei jeder Anzeige",
       "w": 1280,
       "h": 800
     },
     {
-      "src": "img/freshlist/store-2",
+      "src": "img/freshlist/de/store-2",
       "alt": "Erkenne Ladenhüter: Alter, Favoriten und Gewinn pro Artikel",
       "w": 1280,
       "h": 800
     },
     {
-      "src": "img/freshlist/store-3",
+      "src": "img/freshlist/de/store-3",
       "alt": "Wisse, was du wirklich verdienst: Umsatz, Kosten, Nettogewinn und Marge (Pro)",
       "w": 1280,
       "h": 800
     },
     {
-      "src": "img/freshlist/store-4",
+      "src": "img/freshlist/de/store-4",
       "alt": "Gebühren, Verpackung und Hochschieben pro Land festlegen",
       "w": 1280,
       "h": 800
     },
     {
-      "src": "img/freshlist/store-5",
+      "src": "img/freshlist/de/store-5",
       "alt": "Jeden Verkauf verfolgen und als CSV exportieren (Pro)",
       "w": 1280,
       "h": 800

@@ -20,38 +20,38 @@
     }
   ],
   "hero": {
-    "src": "img/freshlist/store-1",
+    "src": "img/freshlist/fr/store-1",
     "alt": "Le panneau FreshList affiche le bénéfice net d'une annonce Vinted",
     "w": 1280,
     "h": 800
   },
   "gallery": [
     {
-      "src": "img/freshlist/store-1",
+      "src": "img/freshlist/fr/store-1",
       "alt": "Vois ton vrai bénéfice sur chaque annonce",
       "w": 1280,
       "h": 800
     },
     {
-      "src": "img/freshlist/store-2",
+      "src": "img/freshlist/fr/store-2",
       "alt": "Repère les annonces qui ne se vendent pas : âge, favoris et bénéfice par article",
       "w": 1280,
       "h": 800
     },
     {
-      "src": "img/freshlist/store-3",
+      "src": "img/freshlist/fr/store-3",
       "alt": "Sache ce que tu gagnes vraiment : revenus, coûts, bénéfice net et marge (Pro)",
       "w": 1280,
       "h": 800
     },
     {
-      "src": "img/freshlist/store-4",
+      "src": "img/freshlist/fr/store-4",
       "alt": "Règle frais, emballage et remontées par pays",
       "w": 1280,
       "h": 800
     },
     {
-      "src": "img/freshlist/store-5",
+      "src": "img/freshlist/fr/store-5",
       "alt": "Suis chaque vente et exporte en CSV (Pro)",
       "w": 1280,
       "h": 800

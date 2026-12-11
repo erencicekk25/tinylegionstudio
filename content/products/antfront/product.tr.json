@@ -6,7 +6,7 @@
   "description": "AntFront: Flag Wars, iPhone, iPad ve Android için tek parmakla oynanan bir karınca ordusu strateji oyunu. Yuvadan yuvaya sürükle, haritayı al, gerçek oyuncularla düello yap, klanlara katıl ve ülkenin bayrağını dik.",
   "intro": "Elinde bir yuva ve bir avuç karınca var. Parmağını yuvandan başka bir yuvaya sürükle, karıncaların yürümeye başlasın. Oradakilerden fazlasını gönderirsen yuva senin. Kontrolün hepsi bu. Gerisi zamanlama ve ne zaman bekleyeceğini bilmek.",
   "hero": {
-    "src": "img/antfront/play-1",
+    "src": "img/antfront/tr/play-1",
     "alt": "AntFront oynanışı: 220 karınca bir yuvadan diğerine yürüyor",
     "w": 540,
     "h": 1080
@@ -19,49 +19,49 @@
   },
   "gallery": [
     {
-      "src": "img/antfront/play-1",
+      "src": "img/antfront/tr/play-1",
       "alt": "220 karınca. Sana geliyor.",
       "w": 540,
       "h": 1080
     },
     {
-      "src": "img/antfront/play-2",
+      "src": "img/antfront/tr/play-2",
       "alt": "Kalkan, tam zamanında",
       "w": 540,
       "h": 1080
     },
     {
-      "src": "img/antfront/play-3",
+      "src": "img/antfront/tr/play-3",
       "alt": "Tek kaydırma, tüm yuvalar saldırır",
       "w": 540,
       "h": 1080
     },
     {
-      "src": "img/antfront/play-4",
+      "src": "img/antfront/tr/play-4",
       "alt": "Savaş Saati: arkadaşınla 2v2",
       "w": 540,
       "h": 1080
     },
     {
-      "src": "img/antfront/play-5",
+      "src": "img/antfront/tr/play-5",
       "alt": "Sen yokken baskın mı? Karşılık ver",
       "w": 540,
       "h": 1080
     },
     {
-      "src": "img/antfront/play-6",
+      "src": "img/antfront/tr/play-6",
       "alt": "Klan savaşları",
       "w": 540,
       "h": 1080
     },
     {
-      "src": "img/antfront/play-7",
+      "src": "img/antfront/tr/play-7",
       "alt": "12 karınca türü",
       "w": 540,
       "h": 1080
     },
     {
-      "src": "img/antfront/play-8",
+      "src": "img/antfront/tr/play-8",
       "alt": "Atölye: harita çiz, kodla paylaş",
       "w": 540,
       "h": 1080

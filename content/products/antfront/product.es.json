@@ -6,7 +6,7 @@
   "description": "AntFront: Flag Wars es un juego de estrategia con ejércitos de hormigas para iPhone, iPad y Android, que se juega con un pulgar. Arrastra de nido en nido, conquista el mapa, enfréntate a jugadores reales, únete a un clan y planta la bandera de tu país.",
   "intro": "Empiezas con un nido y un puñado de hormigas. Arrastra el dedo de tu nido a otro y tus hormigas se ponen en marcha. Si mandas más de las que hay allí, el nido es tuyo. Esos son todos los controles. Lo demás es saber elegir el momento y cuándo esperar.",
   "hero": {
-    "src": "img/antfront/play-1",
+    "src": "img/antfront/es/play-1",
     "alt": "Partida de AntFront: 220 hormigas marchan de un nido a otro",
     "w": 540,
     "h": 1080
@@ -19,49 +19,49 @@
   },
   "gallery": [
     {
-      "src": "img/antfront/play-1",
+      "src": "img/antfront/es/play-1",
       "alt": "220 hormigas. Van a por ti.",
       "w": 540,
       "h": 1080
     },
     {
-      "src": "img/antfront/play-2",
+      "src": "img/antfront/es/play-2",
       "alt": "Un Escudo, justo a tiempo",
       "w": 540,
       "h": 1080
     },
     {
-      "src": "img/antfront/play-3",
+      "src": "img/antfront/es/play-3",
       "alt": "Un gesto, todos los nidos atacan",
       "w": 540,
       "h": 1080
     },
     {
-      "src": "img/antfront/play-4",
+      "src": "img/antfront/es/play-4",
       "alt": "Hora de guerra: 2v2 con un amigo",
       "w": 540,
       "h": 1080
     },
     {
-      "src": "img/antfront/play-5",
+      "src": "img/antfront/es/play-5",
       "alt": "¿Te asaltaron mientras no estabas? Devuelve el golpe",
       "w": 540,
       "h": 1080
     },
     {
-      "src": "img/antfront/play-6",
+      "src": "img/antfront/es/play-6",
       "alt": "Guerras de clanes",
       "w": 540,
       "h": 1080
     },
     {
-      "src": "img/antfront/play-7",
+      "src": "img/antfront/es/play-7",
       "alt": "12 especies de hormigas",
       "w": 540,
       "h": 1080
     },
     {
-      "src": "img/antfront/play-8",
+      "src": "img/antfront/es/play-8",
       "alt": "Taller: dibuja un mapa y compártelo con un código",
       "w": 540,
       "h": 1080

@@ -6,7 +6,7 @@
   "description": "AntFront: Flag Wars ist ein Ameisen-Strategiespiel für iPhone, iPad und Android, gespielt mit einem Daumen. Von Nest zu Nest ziehen, die Karte erobern, gegen echte Spieler antreten, Clans beitreten und die Flagge deines Landes hissen.",
   "intro": "Du startest mit einem Nest und ein paar Ameisen. Zieh den Finger von deinem Nest zu einem anderen und deine Ameisen marschieren los. Schickst du mehr, als dort sitzen, gehört das Nest dir. Mehr Steuerung brauchst du nicht. Der Rest ist Timing und das Gefühl dafür, wann man lieber wartet.",
   "hero": {
-    "src": "img/antfront/play-1",
+    "src": "img/antfront/de/play-1",
     "alt": "AntFront-Gameplay: 220 Ameisen marschieren von Nest zu Nest",
     "w": 540,
     "h": 1080
@@ -19,49 +19,49 @@
   },
   "gallery": [
     {
-      "src": "img/antfront/play-1",
+      "src": "img/antfront/de/play-1",
       "alt": "220 Ameisen. Sie kommen.",
       "w": 540,
       "h": 1080
     },
     {
-      "src": "img/antfront/play-2",
+      "src": "img/antfront/de/play-2",
       "alt": "Ein Schild, genau rechtzeitig",
       "w": 540,
       "h": 1080
     },
     {
-      "src": "img/antfront/play-3",
+      "src": "img/antfront/de/play-3",
       "alt": "Ein Wisch, jedes Nest greift an",
       "w": 540,
       "h": 1080
     },
     {
-      "src": "img/antfront/play-4",
+      "src": "img/antfront/de/play-4",
       "alt": "Kriegsstunde: 2v2 mit einem Freund",
       "w": 540,
       "h": 1080
     },
     {
-      "src": "img/antfront/play-5",
+      "src": "img/antfront/de/play-5",
       "alt": "Überfallen, während du weg warst? Schlag zurück",
       "w": 540,
       "h": 1080
     },
     {
-      "src": "img/antfront/play-6",
+      "src": "img/antfront/de/play-6",
       "alt": "Clankriege",
       "w": 540,
       "h": 1080
     },
     {
-      "src": "img/antfront/play-7",
+      "src": "img/antfront/de/play-7",
       "alt": "12 Ameisenarten",
       "w": 540,
       "h": 1080
     },
     {
-      "src": "img/antfront/play-8",
+      "src": "img/antfront/de/play-8",
       "alt": "Werkstatt: Karte zeichnen, per Code teilen",
       "w": 540,
       "h": 1080

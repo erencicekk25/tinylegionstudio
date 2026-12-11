@@ -20,44 +20,44 @@
     }
   ],
   "hero": {
-    "src": "img/cubby/1-folders",
+    "src": "img/cubby/de/1-folders",
     "alt": "Der Cubby-Seitenbereich neben einem KI-Chat, mit verschachtelten Ordnern",
     "w": 1280,
     "h": 800
   },
   "gallery": [
     {
-      "src": "img/cubby/1-folders",
+      "src": "img/cubby/de/1-folders",
       "alt": "Ordner, die mit jeder KI funktionieren",
       "w": 1280,
       "h": 800
     },
     {
-      "src": "img/cubby/2-search",
+      "src": "img/cubby/de/2-search",
       "alt": "Titel und Volltext beim Tippen durchsuchen",
       "w": 1280,
       "h": 800
     },
     {
-      "src": "img/cubby/3-prompts",
+      "src": "img/cubby/de/3-prompts",
       "alt": "// in ein Chatfeld tippen und einen gespeicherten Prompt einfügen",
       "w": 1280,
       "h": 800
     },
     {
-      "src": "img/cubby/4-export",
+      "src": "img/cubby/de/4-export",
       "alt": "Exportieren, private Notizen anlegen oder einen Chat an eine andere KI übergeben",
       "w": 1280,
       "h": 800
     },
     {
-      "src": "img/cubby/5-usage",
+      "src": "img/cubby/de/5-usage",
       "alt": "Ein privater Zähler deiner gesendeten Nachrichten, mit 30-Tage-Verlauf",
       "w": 1280,
       "h": 800
     },
     {
-      "src": "img/cubby/7-languages-dark",
+      "src": "img/cubby/de/7-languages-dark",
       "alt": "Helles und dunkles Design, 11 Sprachen mit Pro",
       "w": 1280,
       "h": 800

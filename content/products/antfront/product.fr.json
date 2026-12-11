@@ -6,7 +6,7 @@
   "description": "AntFront: Flag Wars est un jeu de stratégie d'armées de fourmis, à un pouce, pour iPhone, iPad et Android. Glisse de nid en nid, prends la carte, affronte de vrais joueurs, rejoins un clan et plante le drapeau de ton pays.",
   "intro": "Tu commences avec un nid et quelques fourmis. Fais glisser ton doigt de ton nid vers un autre et tes fourmis se mettent en marche. Si tu en envoies plus qu'il n'y en a en face, le nid est à toi. C'est tout pour les commandes. Le reste, c'est une question de timing et de patience.",
   "hero": {
-    "src": "img/antfront/play-1",
+    "src": "img/antfront/fr/play-1",
     "alt": "Gameplay d'AntFront : 220 fourmis marchent d'un nid à l'autre",
     "w": 540,
     "h": 1080
@@ -19,49 +19,49 @@
   },
   "gallery": [
     {
-      "src": "img/antfront/play-1",
+      "src": "img/antfront/fr/play-1",
       "alt": "220 fourmis. Elles arrivent.",
       "w": 540,
       "h": 1080
     },
     {
-      "src": "img/antfront/play-2",
+      "src": "img/antfront/fr/play-2",
       "alt": "Un Bouclier, juste à temps",
       "w": 540,
       "h": 1080
     },
     {
-      "src": "img/antfront/play-3",
+      "src": "img/antfront/fr/play-3",
       "alt": "Un geste, tous les nids attaquent",
       "w": 540,
       "h": 1080
     },
     {
-      "src": "img/antfront/play-4",
+      "src": "img/antfront/fr/play-4",
       "alt": "L'Heure de guerre : 2v2 avec un ami",
       "w": 540,
       "h": 1080
     },
     {
-      "src": "img/antfront/play-5",
+      "src": "img/antfront/fr/play-5",
       "alt": "Pillé pendant ton absence ? Venge-toi",
       "w": 540,
       "h": 1080
     },
     {
-      "src": "img/antfront/play-6",
+      "src": "img/antfront/fr/play-6",
       "alt": "Guerres de clans",
       "w": 540,
       "h": 1080
     },
     {
-      "src": "img/antfront/play-7",
+      "src": "img/antfront/fr/play-7",
       "alt": "12 espèces de fourmis",
       "w": 540,
       "h": 1080
     },
     {
-      "src": "img/antfront/play-8",
+      "src": "img/antfront/fr/play-8",
       "alt": "Atelier : dessine une carte, partage-la avec un code",
       "w": 540,
       "h": 1080

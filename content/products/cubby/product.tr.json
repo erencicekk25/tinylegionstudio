@@ -20,44 +20,44 @@
     }
   ],
   "hero": {
-    "src": "img/cubby/1-folders",
+    "src": "img/cubby/tr/1-folders",
     "alt": "Bir yapay zekâ sohbetinin yanında iç içe klasörlerle Cubby yan paneli",
     "w": 1280,
     "h": 800
   },
   "gallery": [
     {
-      "src": "img/cubby/1-folders",
+      "src": "img/cubby/tr/1-folders",
       "alt": "Kullandığın her yapay zekâda çalışan klasörler",
       "w": 1280,
       "h": 800
     },
     {
-      "src": "img/cubby/2-search",
+      "src": "img/cubby/tr/2-search",
       "alt": "Yazarken başlıklarda ve tam metinde ara",
       "w": 1280,
       "h": 800
     },
     {
-      "src": "img/cubby/3-prompts",
+      "src": "img/cubby/tr/3-prompts",
       "alt": "Herhangi bir sohbet kutusuna // yazıp kayıtlı prompt ekle",
       "w": 1280,
       "h": 800
     },
     {
-      "src": "img/cubby/4-export",
+      "src": "img/cubby/tr/4-export",
       "alt": "Dışa aktar, özel not ekle ya da sohbeti başka bir yapay zekâya devret",
       "w": 1280,
       "h": 800
     },
     {
-      "src": "img/cubby/5-usage",
+      "src": "img/cubby/tr/5-usage",
       "alt": "Gönderdiğin mesajların gizli sayacı, 30 günlük geçmişiyle",
       "w": 1280,
       "h": 800
     },
     {
-      "src": "img/cubby/7-languages-dark",
+      "src": "img/cubby/tr/7-languages-dark",
       "alt": "Açık ve koyu tema; Pro ile 11 dil",
       "w": 1280,
       "h": 800

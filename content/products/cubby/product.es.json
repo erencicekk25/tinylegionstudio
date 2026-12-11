@@ -20,44 +20,44 @@
     }
   ],
   "hero": {
-    "src": "img/cubby/1-folders",
+    "src": "img/cubby/es/1-folders",
     "alt": "El panel lateral de Cubby junto a un chat de IA, con carpetas anidadas",
     "w": 1280,
     "h": 800
   },
   "gallery": [
     {
-      "src": "img/cubby/1-folders",
+      "src": "img/cubby/es/1-folders",
       "alt": "Carpetas que funcionan con todas tus IA",
       "w": 1280,
       "h": 800
     },
     {
-      "src": "img/cubby/2-search",
+      "src": "img/cubby/es/2-search",
       "alt": "Busca en títulos y texto completo mientras escribes",
       "w": 1280,
       "h": 800
     },
     {
-      "src": "img/cubby/3-prompts",
+      "src": "img/cubby/es/3-prompts",
       "alt": "Escribe // en un cuadro de chat para insertar un prompt guardado",
       "w": 1280,
       "h": 800
     },
     {
-      "src": "img/cubby/4-export",
+      "src": "img/cubby/es/4-export",
       "alt": "Exporta, añade notas privadas o pasa un chat a otra IA",
       "w": 1280,
       "h": 800
     },
     {
-      "src": "img/cubby/5-usage",
+      "src": "img/cubby/es/5-usage",
       "alt": "Un contador privado de tus mensajes enviados, con historial de 30 días",
       "w": 1280,
       "h": 800
     },
     {
-      "src": "img/cubby/7-languages-dark",
+      "src": "img/cubby/es/7-languages-dark",
       "alt": "Temas claro y oscuro, 11 idiomas con Pro",
       "w": 1280,
       "h": 800

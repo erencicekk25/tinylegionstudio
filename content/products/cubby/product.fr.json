@@ -20,44 +20,44 @@
     }
   ],
   "hero": {
-    "src": "img/cubby/1-folders",
+    "src": "img/cubby/fr/1-folders",
     "alt": "Le panneau latéral de Cubby à côté d'une conversation IA, avec des dossiers imbriqués",
     "w": 1280,
     "h": 800
   },
   "gallery": [
     {
-      "src": "img/cubby/1-folders",
+      "src": "img/cubby/fr/1-folders",
       "alt": "Des dossiers qui fonctionnent avec toutes tes IA",
       "w": 1280,
       "h": 800
     },
     {
-      "src": "img/cubby/2-search",
+      "src": "img/cubby/fr/2-search",
       "alt": "Recherche dans les titres et le texte pendant la saisie",
       "w": 1280,
       "h": 800
     },
     {
-      "src": "img/cubby/3-prompts",
+      "src": "img/cubby/fr/3-prompts",
       "alt": "Tape // dans une zone de saisie pour insérer un prompt enregistré",
       "w": 1280,
       "h": 800
     },
     {
-      "src": "img/cubby/4-export",
+      "src": "img/cubby/fr/4-export",
       "alt": "Exporte, ajoute des notes privées ou passe une conversation à une autre IA",
       "w": 1280,
       "h": 800
     },
     {
-      "src": "img/cubby/5-usage",
+      "src": "img/cubby/fr/5-usage",
       "alt": "Un compteur privé de tes messages envoyés, avec 30 jours d'historique",
       "w": 1280,
       "h": 800
     },
     {
-      "src": "img/cubby/7-languages-dark",
+      "src": "img/cubby/fr/7-languages-dark",
       "alt": "Thèmes clair et sombre, 11 langues avec Pro",
       "w": 1280,
       "h": 800
