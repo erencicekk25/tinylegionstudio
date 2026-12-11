@@ -1,0 +1,15 @@
+{
+  "name": "Tiny Legion Studio",
+  "tagline": "A tiny legion of useful things.",
+  "description": "Tiny Legion Studio is an independent studio making focused browser extensions and games: Cubby, FreshList and AntFront: Flag Wars.",
+  "url": "https://erencicekk25.github.io/tinylegionstudio",
+  "basePath": "/tinylegionstudio/",
+  "email": "support.tinylegionstudio@gmail.com",
+  "locale": "en",
+  "nav": [
+    { "label": "Products", "href": "products/" },
+    { "label": "Blog", "href": "blog/" },
+    { "label": "About", "href": "about/" }
+  ],
+  "productOrder": ["cubby", "antfront", "freshlist"]
+}

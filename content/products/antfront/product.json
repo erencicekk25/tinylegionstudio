@@ -1,0 +1,54 @@
+{
+  "slug": "antfront",
+  "name": "AntFront: Flag Wars",
+  "shortName": "AntFront",
+  "fullName": "AntFront: Flag Wars – ant army strategy game",
+  "type": "Mobile game",
+  "color": "#F97316",
+  "colorSoft": "#FFEEDD",
+  "icon": "img/antfront/badge-128.webp",
+  "status": "soon",
+  "statusText": "Coming soon to iPhone, iPad and Android",
+  "tagline": "Drag from nest to nest, take the map, raise your flag.",
+  "summary": "A one-thumb strategy game about ant armies. Drag from nest to nest, take the map and raise your flag, then raid your friends.",
+  "description": "AntFront: Flag Wars is a one-thumb ant army strategy game for iPhone, iPad and Android. Drag from nest to nest, take the map, duel real players, join clans and raise your country's flag.",
+  "intro": "You start with one nest and a handful of ants. Drag from your nest to another one and your ants march over. Send more than they have and the nest is yours. That's all the controls you need. The rest is timing, and knowing when to hold back.",
+  "platforms": ["iPhone", "iPad", "Android"],
+  "stores": [
+    { "label": "App Store", "url": "" },
+    { "label": "Google Play", "url": "" }
+  ],
+  "frame": "phone",
+  "hero": { "src": "img/antfront/play-1", "alt": "AntFront gameplay: 220 ants marching from one nest to another", "w": 540, "h": 1080 },
+  "logo": { "src": "img/antfront/logo", "alt": "AntFront: Flag Wars logo", "w": 720, "h": 582 },
+  "gallery": [
+    { "src": "img/antfront/play-1", "alt": "220 ants. Coming for you.", "w": 540, "h": 1080 },
+    { "src": "img/antfront/play-2", "alt": "A Shield, just in time", "w": 540, "h": 1080 },
+    { "src": "img/antfront/play-3", "alt": "One swipe, every nest attacks", "w": 540, "h": 1080 },
+    { "src": "img/antfront/play-4", "alt": "War Hour: 2v2 with a friend", "w": 540, "h": 1080 },
+    { "src": "img/antfront/play-5", "alt": "Raided while you were away? Hit back", "w": 540, "h": 1080 },
+    { "src": "img/antfront/play-6", "alt": "Clan wars", "w": 540, "h": 1080 },
+    { "src": "img/antfront/play-7", "alt": "12 ant species", "w": 540, "h": 1080 },
+    { "src": "img/antfront/play-8", "alt": "Workshop: draw a map, share it with a code", "w": 540, "h": 1080 }
+  ],
+  "features": [
+    { "title": "One-thumb controls", "text": "Drag from nest to nest and your ants march. Swipe across several nests and they all attack at once." },
+    { "title": "A level road through 14 places", "text": "A new place every 40 levels, and a boss every 10." },
+    { "title": "Live duels and War Hour", "text": "Duel real players matched by army strength, not just level. Every evening from 8 to 9 PM your local time, team up 2v2 with a friend for double war points." },
+    { "title": "Your base, raided", "text": "Other players raid your base while you're away. When you come back, you can hit them back." },
+    { "title": "Clans and Country War", "text": "Clan chat and 24-hour clan wars with equal rosters and 3 attacks each. Pick your country's flag and push it up the Country War ranking." },
+    { "title": "12 species, 4 abilities", "text": "Each ant species has its own strengths, levelling up to 10. Speed, Shield, Boost and Acid: a Shield on a nest that's about to fall can turn a whole match." },
+    { "title": "Workshop", "text": "Build your own maps and share them with a code." },
+    { "title": "Fair play", "text": "Species bonuses are capped at 15%, so the better player still wins. Chest odds are shown before you open anything, and paying is optional." }
+  ],
+  "faq": [
+    { "q": "When does AntFront come out?", "a": "Soon, on the App Store and Google Play. This page will link to both stores the day it launches." },
+    { "q": "Is it free to play?", "a": "Yes. Coins and gems drop from matches, daily rewards and chests, and paying is optional. A No Ads purchase removes banners and between-match ads; rewarded videos stay optional." },
+    { "q": "Which languages does it support?", "a": "English, Türkçe, Deutsch, Français and Español." },
+    { "q": "How do I delete my account?", "a": "In the game, go to Settings → Delete account. It permanently deletes your data on the server and on your device." }
+  ],
+  "legal": [{ "slug": "privacy", "title": "Privacy policy" }],
+  "extraPages": [],
+  "schema": { "@type": "VideoGame", "applicationCategory": "GameApplication", "operatingSystem": "iOS, iPadOS, Android", "genre": "Strategy" },
+  "disclaimer": ""
+}

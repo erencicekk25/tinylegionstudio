@@ -1,0 +1,35 @@
+<p class="lede">How much do you really earn on a sale? Fill in your numbers. Nothing is sent anywhere; the calculation runs in your browser.</p>
+<div class="calc">
+  <form id="calc" class="panel" novalidate>
+    <div class="fields">
+      <label class="field full"><span>Currency</span>
+        <select id="currency">
+          <option>EUR</option><option>GBP</option><option>PLN</option><option>CZK</option>
+          <option>HUF</option><option>RON</option><option>SEK</option><option>DKK</option>
+        </select>
+      </label>
+      <label class="field"><span>Sale price</span><input name="sale" inputmode="decimal" value="25"></label>
+      <label class="field"><span>Purchase cost</span><input name="purchase" inputmode="decimal" value="8"></label>
+      <label class="field"><span>Seller fee (%)</span><input name="commission" inputmode="decimal" value="0"><small>Check the current fees for your country.</small></label>
+      <label class="field"><span>Fixed fee per sale</span><input name="fixed" inputmode="decimal" value="0"></label>
+      <label class="field"><span>Packaging</span><input name="packaging" inputmode="decimal" value="0.5"></label>
+      <label class="field"><span>Bump spend</span><input name="bump" inputmode="decimal" value="0"></label>
+    </div>
+    <p id="calc-error" class="error" role="alert" hidden>Use positive numbers, and a seller fee between 0 and 100%.</p>
+  </form>
+  <div class="result panel" aria-live="polite">
+    <div class="muted">Net profit</div>
+    <div id="out-net" class="net">–</div>
+    <dl>
+      <dt>Seller fees</dt><dd id="out-fees">–</dd>
+      <dt>Total costs</dt><dd id="out-costs">–</dd>
+      <dt>Margin</dt><dd id="out-margin">–</dd>
+      <dt>Return on cost</dt><dd id="out-roi">–</dd>
+    </dl>
+  </div>
+</div>
+<script type="module" src="{{base}}js/freshlist/calculator.js"></script>
+<div class="panel tool-cta">
+  <div><h2>Get this on every listing</h2><p>The FreshList extension shows your profit right on your Vinted item pages and keeps track of your costs and sales.</p></div>
+  <div class="actions"><a class="btn btn-accent" href="https://chromewebstore.google.com/detail/bpeeijjckcibeebbnbpdjdmenmehmfdd" rel="noopener">Add to Chrome</a><a class="btn btn-ghost" href="{{base}}freshlist/">About FreshList</a></div>
+</div>

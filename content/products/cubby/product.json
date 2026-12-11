@@ -1,0 +1,73 @@
+{
+  "slug": "cubby",
+  "name": "Cubby",
+  "fullName": "Cubby – AI chat folders, search and export",
+  "type": "Browser extension",
+  "color": "#5B5BD6",
+  "colorSoft": "#ECEBFF",
+  "icon": "img/cubby/logo.svg",
+  "status": "soon",
+  "statusText": "Coming soon to Chrome, Edge and Firefox",
+  "tagline": "Every AI chat, organized in one place.",
+  "summary": "One side panel for all your AI chats: shared folders, instant search, a // prompt library and export for ChatGPT, Claude, Gemini, Perplexity, Grok, DeepSeek and Google AI Studio.",
+  "description": "Cubby is a browser extension that organizes ChatGPT, Claude, Gemini, Perplexity, Grok, DeepSeek and Google AI Studio chats in shared folders, with instant search, a prompt library and export to Markdown, PDF and Word. Private by design.",
+  "intro": "Cubby puts every AI conversation you have in one side panel. Folders work across all seven platforms, search finds a chat as you type, and your best prompts are one // away in any chat box. Everything stays in your browser.",
+  "platforms": ["ChatGPT", "Claude", "Gemini", "Perplexity", "Grok", "DeepSeek", "Google AI Studio"],
+  "stores": [
+    { "label": "Add to Chrome", "url": "" },
+    { "label": "Edge Add-ons", "url": "" },
+    { "label": "Firefox Add-ons", "url": "" }
+  ],
+  "frame": "browser",
+  "hero": { "src": "img/cubby/1-folders", "alt": "The Cubby side panel next to an AI chat, with nested folders", "w": 1280, "h": 800 },
+  "gallery": [
+    { "src": "img/cubby/1-folders", "alt": "Folders that work across every AI you use", "w": 1280, "h": 800 },
+    { "src": "img/cubby/2-search", "alt": "Search titles and full text as you type", "w": 1280, "h": 800 },
+    { "src": "img/cubby/3-prompts", "alt": "Type // in any chat box to insert a saved prompt", "w": 1280, "h": 800 },
+    { "src": "img/cubby/4-export", "alt": "Export, add private notes or hand a chat off to another AI", "w": 1280, "h": 800 },
+    { "src": "img/cubby/5-usage", "alt": "A private counter of the messages you send, with a 30-day history", "w": 1280, "h": 800 },
+    { "src": "img/cubby/7-languages-dark", "alt": "Light and dark themes, and 11 languages with Pro", "w": 1280, "h": 800 }
+  ],
+  "features": [
+    { "title": "Shared folders", "text": "One set of folders for all seven AI platforms, with subfolders, emoji, stars and tags. Add a chat from the site's own chat list in one click." },
+    { "title": "Instant search", "text": "Find any chat you opened as you type, across every platform. Pro searches the full text, with platform, folder, tag and date filters." },
+    { "title": "Prompt library", "text": "Save prompts once and insert them by typing // in any chat box. Pro adds {{variables}} you fill in as you go." },
+    { "title": "Export", "text": "Save conversations as Markdown or TXT. Pro adds PDF, Word, JSON, whole folders as ZIP and Claude artifacts as real files." },
+    { "title": "Hand off and summarize", "text": "Continue a chat on another AI with a short context note, and summarize long chats with Chrome's on-device AI. You always press send." },
+    { "title": "Private by design", "text": "No account, no servers, no analytics. Your chats, folders and notes stay in your browser." }
+  ],
+  "plans": {
+    "title": "Free, and Pro when AI is part of your work",
+    "intro": "Every install starts with a 7-day Pro trial, no card needed. Pro is $4.99 a month, $29 a year or $49 once for life, sold through Polar.sh, which handles payment and taxes. Free features keep working without it.",
+    "columns": ["Free", "Pro"],
+    "rows": [
+      ["Folders", "10", "Unlimited, nested"],
+      ["Prompt library", "15 prompts", "Unlimited, with {{variables}}"],
+      ["Search", "Titles", "Full text, with filters"],
+      ["Export", "Markdown, TXT", "+ PDF, Word, JSON, folder ZIP, Claude artifacts"],
+      ["Hand off to another AI", "—", "✓"],
+      ["On-device summaries and tag suggestions", "—", "✓"],
+      ["Private notes on chats", "—", "✓"],
+      ["Usage counter", "Today", "Today + 30-day history"],
+      ["Interface language", "English", "11 languages"],
+      ["Backup and sync", "JSON export", "Import, and sync between your browsers"]
+    ]
+  },
+  "faq": [
+    { "q": "Is Cubby made by OpenAI, Anthropic or Google?", "a": "No. Cubby is an independent extension by Tiny Legion Studio and is not affiliated with any AI service." },
+    { "q": "Where are my chats stored?", "a": "In your browser, on your device. Cubby saves the title, link and (if you keep the setting on) the visible text of chats you open, so you can search and export them." },
+    { "q": "Does Cubby send messages for me?", "a": "Never. Cubby can put a prompt or a hand-off note into the message box, but you always press send yourself." },
+    { "q": "Which browsers are supported?", "a": "Chrome and Edge on desktop, and Firefox. On-device summaries need Chrome's built-in AI." },
+    { "q": "What happens when the trial ends?", "a": "Cubby switches to the free plan. Nothing is deleted; Pro features simply pause until you upgrade." },
+    { "q": "How do I cancel Pro?", "a": "Subscriptions are managed in the Polar customer portal, linked from Cubby's settings. Cancelling keeps Pro until the end of the paid period." }
+  ],
+  "legal": [
+    { "slug": "privacy", "title": "Privacy policy" },
+    { "slug": "terms", "title": "Terms of use" }
+  ],
+  "extraPages": [
+    { "slug": "thanks", "title": "Thank you for getting Cubby Pro", "file": "thanks.md", "noindex": true }
+  ],
+  "schema": { "@type": "SoftwareApplication", "applicationCategory": "BrowserApplication", "operatingSystem": "Chrome, Edge, Firefox" },
+  "disclaimer": "Cubby is an independent extension, not affiliated with OpenAI, Anthropic, Google, Perplexity, xAI or DeepSeek. Product names are used only to describe compatibility."
+}
