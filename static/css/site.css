@@ -110,6 +110,14 @@ p { margin: 0 0 1em; }
 .btn-outline-light:hover { background: rgba(255, 255, 255, 0.08); }
 .btn-soon { border: 1.5px dashed color-mix(in srgb, var(--accent) 45%, var(--line)); color: var(--muted); cursor: default; background: color-mix(in srgb, var(--surface) 60%, transparent); }
 .btn-soon:hover { transform: none; }
+
+/* official store badges */
+.store-badges { align-items: flex-start; gap: 14px; }
+.store-badge { display: inline-flex; flex-direction: column; align-items: center; gap: 6px; text-decoration: none; }
+.store-badge img { display: block; height: 52px; width: auto; border-radius: 9px; }
+.store-badge.is-soon img { box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.14); }
+.store-badge small { font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; color: var(--hero-accent, var(--accent)); }
+.band .store-badges { margin-top: 18px; }
 .store-ico { width: 1.25em; height: 1.25em; flex: none; margin-right: 2px; vertical-align: -0.2em; }
 .btn-soon small { font-weight: 700; font-size: 11px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--accent); }
 .soon-note { font-size: 14px; color: var(--muted); }

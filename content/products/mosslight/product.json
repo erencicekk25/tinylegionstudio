@@ -28,6 +28,7 @@
       "url": ""
     }
   ],
+  "storeBadges": true,
   "frame": "phone",
   "hero": {
     "src": "img/mosslight/play-1",
