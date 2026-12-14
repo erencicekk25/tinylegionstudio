@@ -1,6 +1,6 @@
 {
   "type": "Extension de navigateur",
-  "statusText": "Bientôt sur Chrome, Edge et Firefox",
+  "statusText": "Disponible sur Chrome · Edge et Firefox bientôt",
   "tagline": "Toutes tes conversations IA, rangées au même endroit.",
   "summary": "Un panneau latéral pour toutes tes conversations IA : dossiers partagés, recherche instantanée, une bibliothèque de prompts avec // et l'export pour ChatGPT, Claude, Gemini, Perplexity, Grok, DeepSeek et Google AI Studio.",
   "description": "Cubby est une extension de navigateur qui range tes conversations ChatGPT, Claude, Gemini et autres dans des dossiers partagés, avec recherche instantanée, bibliothèque de prompts et export en Markdown, PDF et Word. Respect de la vie privée dès la conception.",
@@ -8,7 +8,7 @@
   "stores": [
     {
       "label": "Ajouter à Chrome",
-      "url": ""
+      "url": "https://chromewebstore.google.com/detail/mpngboajoeipdodnogohmncclcjnikl"
     },
     {
       "label": "Edge Add-ons",
@@ -185,5 +185,6 @@
       "title": "Conditions d'utilisation"
     }
   ],
-  "disclaimer": "Cubby est une extension indépendante, sans lien avec OpenAI, Anthropic, Google, Perplexity, xAI ou DeepSeek. Les noms de produits servent uniquement à indiquer la compatibilité."
+  "disclaimer": "Cubby est une extension indépendante, sans lien avec OpenAI, Anthropic, Google, Perplexity, xAI ou DeepSeek. Les noms de produits servent uniquement à indiquer la compatibilité.",
+  "status": "live"
 }

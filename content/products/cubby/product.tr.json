@@ -1,6 +1,6 @@
 {
   "type": "Tarayıcı eklentisi",
-  "statusText": "Chrome, Edge ve Firefox için çok yakında",
+  "statusText": "Chrome'da mevcut · Edge ve Firefox çok yakında",
   "tagline": "Tüm yapay zekâ sohbetlerin tek yerde, düzenli.",
   "summary": "Tüm yapay zekâ sohbetlerin için tek bir yan panel: ortak klasörler, anında arama, // prompt kütüphanesi ve dışa aktarma. ChatGPT, Claude, Gemini, Perplexity, Grok, DeepSeek ve Google AI Studio ile çalışır.",
   "description": "Cubby; ChatGPT, Claude, Gemini ve diğer yapay zekâ sohbetlerini ortak klasörlerde düzenleyen, anında arama, prompt kütüphanesi ve Markdown, PDF, Word dışa aktarma sunan bir tarayıcı eklentisi. Gizlilik öncelikli.",
@@ -8,7 +8,7 @@
   "stores": [
     {
       "label": "Chrome'a ekle",
-      "url": ""
+      "url": "https://chromewebstore.google.com/detail/mpngboajoeipdodnogohmncclcjnikl"
     },
     {
       "label": "Edge Add-ons",
@@ -185,5 +185,6 @@
       "title": "Kullanım koşulları"
     }
   ],
-  "disclaimer": "Cubby bağımsız bir eklentidir; OpenAI, Anthropic, Google, Perplexity, xAI veya DeepSeek ile bağlantılı değildir. Ürün adları yalnızca uyumluluğu belirtmek için kullanılır."
+  "disclaimer": "Cubby bağımsız bir eklentidir; OpenAI, Anthropic, Google, Perplexity, xAI veya DeepSeek ile bağlantılı değildir. Ürün adları yalnızca uyumluluğu belirtmek için kullanılır.",
+  "status": "live"
 }
