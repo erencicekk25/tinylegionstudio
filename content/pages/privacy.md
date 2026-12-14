@@ -13,5 +13,6 @@ Each of our products has its own privacy policy:
 - [Cubby privacy policy](cubby/privacy/)
 - [FreshList privacy policy](freshlist/privacy/)
 - [AntFront: Flag Wars privacy policy](antfront/privacy/)
+- [Mosslight privacy policy](mosslight/privacy/)
 
 Questions: [support.tinylegionstudio@gmail.com](mailto:support.tinylegionstudio@gmail.com)

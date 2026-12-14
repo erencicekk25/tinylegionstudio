@@ -1,0 +1,102 @@
+{
+  "type": "Handyspiel",
+  "statusText": "Bald für Android",
+  "tagline": "Bring das Licht nach Hollowmere zurück.",
+  "summary": "Ein gemütliches Merge-Abenteuer. Kombiniere Moos, Holz und Laternen in der alten Werkstatt und erwecke ein schlafendes Dorf wieder zum Leben.",
+  "description": "Mosslight ist ein gemütliches Fantasy-Merge-Spiel für Android. Kombiniere Gegenstände in der alten Werkstatt, erfülle Aufträge, baue das Dorf Hollowmere wieder auf und folge der Geschichte mit Wisp, einer kleinen Motte. Offline, ohne Werbung, ohne Käufe.",
+  "intro": "Die Laternen von Hollowmere sind längst erloschen, und Moos wächst über jedes Dach. Du kommst mit einem Messingschlüssel und einem Brief. Wisp, eine kleine Motte, zeigt dir die alte Werkstatt: Kombiniere zwei gleiche Dinge und du bekommst etwas Besseres. Erfülle die Aufträge der Dorfbewohner, baue den Ort Stück für Stück wieder auf und bring das Licht zurück, in deinem eigenen Tempo.",
+  "hero": {
+    "src": "img/mosslight/play-1",
+    "alt": "Mosslight-Titelbild: das Dorf Hollowmere im Morgengrauen",
+    "w": 540,
+    "h": 1080
+  },
+  "logo": {
+    "src": "img/mosslight/logo",
+    "alt": "Mosslight-Logo",
+    "w": 512,
+    "h": 193
+  },
+  "gallery": [
+    {
+      "src": "img/mosslight/play-1",
+      "alt": "Mosslight-Titelbild: das Dorf Hollowmere im Morgengrauen",
+      "w": 540,
+      "h": 1080
+    },
+    {
+      "src": "img/mosslight/play-2",
+      "alt": "Titelbildschirm: die alte Leuchtturmlaterne",
+      "w": 540,
+      "h": 1080
+    },
+    {
+      "src": "img/mosslight/play-3",
+      "alt": "Das Werkstattbrett: zwei gleiche kombinieren",
+      "w": 540,
+      "h": 1080
+    },
+    {
+      "src": "img/mosslight/play-4",
+      "alt": "Hollowmere wartet auf den Wiederaufbau",
+      "w": 540,
+      "h": 1080
+    },
+    {
+      "src": "img/mosslight/play-5",
+      "alt": "Die Motte Wisp erzählt die Geschichte",
+      "w": 540,
+      "h": 1080
+    }
+  ],
+  "features": [
+    {
+      "title": "Kombinieren in der Werkstatt",
+      "text": "Zieh zwei gleiche Gegenstände zusammen und sie werden zu einem besseren: Zweige zu Holzscheiten, Moos zu Körben, Funken zu Laternen."
+    },
+    {
+      "title": "Hollowmere wieder aufbauen",
+      "text": "Erfülle die Aufträge der Dorfbewohner und repariere mit deinem Verdienst das Dorf, Haus für Haus und Laterne für Laterne."
+    },
+    {
+      "title": "Eine Geschichte zum Verfolgen",
+      "text": "Wisp und die Dorfbewohner erzählen Kapitel für Kapitel, was mit den Lichtern geschah."
+    },
+    {
+      "title": "Von Hand gemalt",
+      "text": "Jede Szene und jeder Gegenstand ist in einem warmen Bilderbuchstil gemalt."
+    },
+    {
+      "title": "Ruhige Musik und Klänge",
+      "text": "Eigene entspannende Musik, sanfte Atmosphäre und ein eigener Klang für jede Aktion."
+    },
+    {
+      "title": "Überall spielen",
+      "text": "Komplett offline. Keine Werbung, keine Käufe, kein Konto, keine Datenerhebung."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Wann erscheint Mosslight?",
+      "a": "Bald bei Google Play. Diese Seite verlinkt am Starttag auf den Store."
+    },
+    {
+      "q": "Ist es kostenlos?",
+      "a": "Ja. Es gibt keine Werbung und keine In-App-Käufe."
+    },
+    {
+      "q": "Brauche ich eine Internetverbindung?",
+      "a": "Nein. Mosslight funktioniert komplett offline, dein Fortschritt wird auf deinem Gerät gespeichert."
+    },
+    {
+      "q": "Welche Sprachen werden unterstützt?",
+      "a": "English, Türkçe, Deutsch, Français, Español und Italiano."
+    }
+  ],
+  "legal": [
+    {
+      "slug": "privacy",
+      "title": "Datenschutzerklärung"
+    }
+  ]
+}

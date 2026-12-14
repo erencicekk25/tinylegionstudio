@@ -349,10 +349,10 @@ function homePage(lang) {
     <div class="wrap band-grid ${i % 2 ? 'flip' : ''}">
       <div class="band-media">${media(p)}</div>
       <div class="band-copy">
-        ${p.slug === 'antfront' ? `<div class="band-logo">${picture(p.logo.src, p.logo.alt, { w: p.logo.w, h: p.logo.h, sizes: '300px' })}</div>` : `<p class="kicker">${productIcon(p, 'kicker-icon lg')}<span>${esc(p.type)}</span>${statusPill(p, lang)}</p>`}
-        ${p.slug === 'antfront' ? `<p class="kicker"><span>${esc(p.type)}</span>${statusPill(p, lang)}</p>` : ''}
-        <h3 id="band-${p.slug}">${esc(p.slug === 'antfront' ? p.tagline : p.name)}</h3>
-        ${p.slug === 'antfront' ? '' : `<p class="band-tagline">${esc(p.tagline)}</p>`}
+        ${p.logo ? `<div class="band-logo">${picture(p.logo.src, p.logo.alt, { w: p.logo.w, h: p.logo.h, sizes: '300px' })}</div>` : `<p class="kicker">${productIcon(p, 'kicker-icon lg')}<span>${esc(p.type)}</span>${statusPill(p, lang)}</p>`}
+        ${p.logo ? `<p class="kicker"><span>${esc(p.type)}</span>${statusPill(p, lang)}</p>` : ''}
+        <h3 id="band-${p.slug}">${esc(p.logo ? p.tagline : p.name)}</h3>
+        ${p.logo ? '' : `<p class="band-tagline">${esc(p.tagline)}</p>`}
         <p class="band-summary">${esc(p.summary)}</p>
         <ul class="ticks">${p.features.slice(0, 3).map((f) => `<li>${esc(f.title)}</li>`).join('')}</ul>
         <div class="actions"><a class="btn btn-accent btn-lg" href="${url(pathFor(`product:${p.slug}`, lang))}">${esc(tr(lang, 'explore', { name: p.short }))}</a>${
@@ -424,7 +424,7 @@ function productsPage(lang) {
   ${products
     .map(
       (p) => `<a class="product-card tint-${p.slug}" href="${url(pathFor(`product:${p.slug}`, lang))}">
-      <div class="product-card-media">${picture(p.slug === 'antfront' ? p.gallery[0].src : p.hero.src, p.hero.alt, { sizes: '(min-width: 900px) 380px, 92vw' })}</div>
+      <div class="product-card-media">${picture(p.frame === 'phone' ? p.gallery[0].src : p.hero.src, p.hero.alt, { sizes: '(min-width: 900px) 380px, 92vw' })}</div>
       <div class="product-card-body">
         <p class="kicker">${productIcon(p, 'kicker-icon')}<span>${esc(p.type)}</span>${statusPill(p, lang)}</p>
         <h2>${esc(p.name)}</h2>

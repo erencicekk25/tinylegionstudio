@@ -1,0 +1,102 @@
+{
+  "type": "Jeu mobile",
+  "statusText": "Bientôt sur Android",
+  "tagline": "Ramène la lumière à Hollowmere.",
+  "summary": "Une aventure de fusion douillette. Fusionne mousse, bois et lanternes dans le vieil atelier, puis redonne vie à un village endormi.",
+  "description": "Mosslight est un jeu de fusion fantastique et chaleureux pour Android. Fusionne des objets dans le vieil atelier, remplis les commandes, restaure le village de Hollowmere et suis l'histoire avec Wisp, une petite phalène. Hors ligne, sans publicité, sans achats.",
+  "intro": "Les lanternes de Hollowmere se sont éteintes depuis longtemps et la mousse a recouvert tous les toits. Tu arrives avec une clé en laiton et une lettre. Wisp, une petite phalène, te montre le vieil atelier : fusionne deux objets identiques et tu obtiens mieux. Remplis les commandes des villageois, reconstruis le village pas à pas et rallume ses lumières, à ton rythme.",
+  "hero": {
+    "src": "img/mosslight/play-1",
+    "alt": "Illustration de Mosslight : le village de Hollowmere à l'aube",
+    "w": 540,
+    "h": 1080
+  },
+  "logo": {
+    "src": "img/mosslight/logo",
+    "alt": "Logo de Mosslight",
+    "w": 512,
+    "h": 193
+  },
+  "gallery": [
+    {
+      "src": "img/mosslight/play-1",
+      "alt": "Illustration de Mosslight : le village de Hollowmere à l'aube",
+      "w": 540,
+      "h": 1080
+    },
+    {
+      "src": "img/mosslight/play-2",
+      "alt": "Écran titre : la lanterne du vieux phare",
+      "w": 540,
+      "h": 1080
+    },
+    {
+      "src": "img/mosslight/play-3",
+      "alt": "Le plateau de l'atelier : fusionne deux objets identiques",
+      "w": 540,
+      "h": 1080
+    },
+    {
+      "src": "img/mosslight/play-4",
+      "alt": "Hollowmere attend d'être restauré",
+      "w": 540,
+      "h": 1080
+    },
+    {
+      "src": "img/mosslight/play-5",
+      "alt": "Wisp la phalène raconte l'histoire",
+      "w": 540,
+      "h": 1080
+    }
+  ],
+  "features": [
+    {
+      "title": "Fusionne dans l'atelier",
+      "text": "Fais glisser deux objets identiques l'un sur l'autre pour obtenir mieux : brindilles en bûches, mousse en paniers, étincelles en lanternes."
+    },
+    {
+      "title": "Restaure Hollowmere",
+      "text": "Remplis les commandes des villageois et répare le village avec tes gains, maison après maison, lanterne après lanterne."
+    },
+    {
+      "title": "Une histoire à suivre",
+      "text": "Wisp et les villageois racontent, chapitre après chapitre, ce qui est arrivé aux lumières."
+    },
+    {
+      "title": "Peint à la main",
+      "text": "Chaque scène et chaque objet sont peints dans un style chaleureux de livre d'images."
+    },
+    {
+      "title": "Musique et sons apaisants",
+      "text": "Une musique originale relaxante, une ambiance douce et un son distinct pour chaque action."
+    },
+    {
+      "title": "Joue partout",
+      "text": "Entièrement hors ligne. Pas de pub, pas d'achats, pas de compte, aucune donnée collectée."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Quand sort Mosslight ?",
+      "a": "Bientôt sur Google Play. Cette page renverra vers le store le jour du lancement."
+    },
+    {
+      "q": "Est-ce gratuit ?",
+      "a": "Oui. Il n'y a ni publicité ni achats intégrés."
+    },
+    {
+      "q": "Faut-il une connexion Internet ?",
+      "a": "Non. Mosslight fonctionne entièrement hors ligne et ta progression est enregistrée sur ton appareil."
+    },
+    {
+      "q": "Quelles langues sont disponibles ?",
+      "a": "English, Türkçe, Deutsch, Français, Español et Italiano."
+    }
+  ],
+  "legal": [
+    {
+      "slug": "privacy",
+      "title": "Politique de confidentialité"
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "type": "Mobil oyun",
+  "statusText": "Android için çok yakında",
+  "tagline": "Hollowmere'in ışıklarını yeniden yak.",
+  "summary": "Sıcak, huzurlu bir birleştirme macerası. Eski atölyede yosun, odun ve fenerleri birleştir, uyuyan bir köyü yeniden hayata döndür.",
+  "description": "Mosslight, Android için sıcak bir fantastik birleştirme oyunu. Eski atölyede eşyaları birleştir, siparişleri tamamla, Hollowmere köyünü onar ve küçük güve Wisp ile hikâyeyi takip et. Çevrimdışı, reklamsız, satın alma yok.",
+  "intro": "Hollowmere'in fenerleri çoktan söndü, çatıları yosun bastı. Elinde pirinç bir anahtar ve bir mektupla geliyorsun. Küçük güve Wisp sana eski atölyeyi gösteriyor: aynı iki şeyi birleştir, daha iyisi olsun. Köylülerin siparişlerini tamamla, kasabayı köşe köşe onar ve ışıklarını yeniden yak, kendi hızında.",
+  "hero": {
+    "src": "img/mosslight/play-1",
+    "alt": "Mosslight ana görseli: şafakta Hollowmere köyü",
+    "w": 540,
+    "h": 1080
+  },
+  "logo": {
+    "src": "img/mosslight/logo",
+    "alt": "Mosslight logosu",
+    "w": 512,
+    "h": 193
+  },
+  "gallery": [
+    {
+      "src": "img/mosslight/play-1",
+      "alt": "Mosslight ana görseli: şafakta Hollowmere köyü",
+      "w": 540,
+      "h": 1080
+    },
+    {
+      "src": "img/mosslight/play-2",
+      "alt": "Başlık ekranı: eski deniz feneri",
+      "w": 540,
+      "h": 1080
+    },
+    {
+      "src": "img/mosslight/play-3",
+      "alt": "Atölye tahtası: aynı iki eşyayı birleştir",
+      "w": 540,
+      "h": 1080
+    },
+    {
+      "src": "img/mosslight/play-4",
+      "alt": "Onarılmayı bekleyen Hollowmere",
+      "w": 540,
+      "h": 1080
+    },
+    {
+      "src": "img/mosslight/play-5",
+      "alt": "Güve Wisp hikâyeyi anlatıyor",
+      "w": 540,
+      "h": 1080
+    }
+  ],
+  "features": [
+    {
+      "title": "Atölyede birleştir",
+      "text": "Aynı iki eşyayı üst üste sürükle, daha iyi bir eşya olsun: dallar oduna, yosun sepete, kıvılcım fenere dönüşür."
+    },
+    {
+      "title": "Hollowmere'i onar",
+      "text": "Köylülerin siparişlerini tamamla, kazandıklarınla köyü bina bina, fener fener onar."
+    },
+    {
+      "title": "Takip edilecek bir hikâye",
+      "text": "Küçük güve Wisp ve köylüler ışıklara ne olduğunu bölüm bölüm anlatır."
+    },
+    {
+      "title": "Elle boyanmış",
+      "text": "Her sahne ve eşya sıcak, masal kitabı tarzında boyandı."
+    },
+    {
+      "title": "Huzurlu müzik ve ses",
+      "text": "Özgün, rahatlatıcı müzik, yumuşak ortam sesleri ve her hareket için ayrı bir ses."
+    },
+    {
+      "title": "Her yerde oyna",
+      "text": "Tamamen çevrimdışı. Reklam, satın alma ve hesap yok, hiçbir veri toplanmaz."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Mosslight ne zaman çıkıyor?",
+      "a": "Yakında Google Play'de. Çıktığı gün bu sayfa mağazaya bağlantı verecek."
+    },
+    {
+      "q": "Ücretsiz mi?",
+      "a": "Evet. Reklam ve uygulama içi satın alma yok."
+    },
+    {
+      "q": "İnternet bağlantısı gerekiyor mu?",
+      "a": "Hayır. Mosslight tamamen çevrimdışı çalışır, ilerlemen cihazında saklanır."
+    },
+    {
+      "q": "Hangi dilleri destekliyor?",
+      "a": "English, Türkçe, Deutsch, Français, Español ve Italiano."
+    }
+  ],
+  "legal": [
+    {
+      "slug": "privacy",
+      "title": "Gizlilik politikası"
+    }
+  ]
+}

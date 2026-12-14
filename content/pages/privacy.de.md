@@ -13,5 +13,6 @@ Jedes unserer Produkte hat eine eigene Datenschutzerklärung:
 - [Cubby Datenschutzerklärung](cubby/privacy/)
 - [FreshList Datenschutzerklärung](freshlist/privacy/)
 - [AntFront: Flag Wars Datenschutzerklärung](antfront/privacy/)
+- [Mosslight Datenschutzerklärung](mosslight/privacy/)
 
 Fragen: [support.tinylegionstudio@gmail.com](mailto:support.tinylegionstudio@gmail.com)

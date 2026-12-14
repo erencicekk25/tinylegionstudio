@@ -5,7 +5,7 @@ heading: Küçük ekip. Küçük araçlar. Büyük özen.
 ---
 Tiny Legion Studio bağımsız bir stüdyo. Tek bir işi iyi yapan yazılımlar geliştiriyoruz: zaten kullandığın web'i biraz daha sakin hale getiren tarayıcı eklentileri ve tek parmakla oynanabilen oyunlar.
 
-İsmin anlamı da bu. Her ürün bilerek küçük, ama hepsi birlikte bir ordu oluşturuyor: [Cubby](cubby/) yapay zekâ sohbetlerini düzenli tutar, [FreshList](freshlist/) Vinted satıcılarına gerçekte ne kazandıklarını gösterir, [AntFront: Flag Wars](antfront/) ise bir karınca ordusunu parmağının ucuna getirir.
+İsmin anlamı da bu. Her ürün bilerek küçük, ama hepsi birlikte bir ordu oluşturuyor: [Cubby](cubby/) yapay zekâ sohbetlerini düzenli tutar, [FreshList](freshlist/) Vinted satıcılarına gerçekte ne kazandıklarını gösterir, [AntFront: Flag Wars](antfront/) ise bir karınca ordusunu parmağının ucuna getirir. [Mosslight](mosslight/) ise uyuyan bir köyün ışıklarını yeniden yaktığın huzurlu bir birleştirme oyunu.
 
 ## Nasıl çalışıyoruz
 

@@ -1,0 +1,102 @@
+{
+  "type": "Juego para móviles",
+  "statusText": "Muy pronto en Android",
+  "tagline": "Devuelve la luz a Hollowmere.",
+  "summary": "Una acogedora aventura de combinar. Combina musgo, madera y faroles en el viejo taller y devuelve la vida a un pueblo dormido.",
+  "description": "Mosslight es un acogedor juego de fantasía de combinar para Android. Combina objetos en el viejo taller, completa pedidos, restaura el pueblo de Hollowmere y sigue la historia con Wisp, una pequeña polilla. Sin conexión, sin anuncios y sin compras.",
+  "intro": "Los faroles de Hollowmere se apagaron hace mucho y el musgo cubre todos los tejados. Llegas con una llave de latón y una carta. Wisp, una pequeña polilla, te enseña el viejo taller: combina dos cosas iguales y obtendrás algo mejor. Completa los pedidos de los vecinos, reconstruye el pueblo poco a poco y vuelve a encender sus luces, a tu ritmo.",
+  "hero": {
+    "src": "img/mosslight/play-1",
+    "alt": "Arte principal de Mosslight: el pueblo de Hollowmere al amanecer",
+    "w": 540,
+    "h": 1080
+  },
+  "logo": {
+    "src": "img/mosslight/logo",
+    "alt": "Logotipo de Mosslight",
+    "w": 512,
+    "h": 193
+  },
+  "gallery": [
+    {
+      "src": "img/mosslight/play-1",
+      "alt": "Arte principal de Mosslight: el pueblo de Hollowmere al amanecer",
+      "w": 540,
+      "h": 1080
+    },
+    {
+      "src": "img/mosslight/play-2",
+      "alt": "Pantalla de título: el farol del viejo faro",
+      "w": 540,
+      "h": 1080
+    },
+    {
+      "src": "img/mosslight/play-3",
+      "alt": "El tablero del taller: combina dos iguales",
+      "w": 540,
+      "h": 1080
+    },
+    {
+      "src": "img/mosslight/play-4",
+      "alt": "Hollowmere, esperando a ser restaurado",
+      "w": 540,
+      "h": 1080
+    },
+    {
+      "src": "img/mosslight/play-5",
+      "alt": "Wisp la polilla cuenta la historia",
+      "w": 540,
+      "h": 1080
+    }
+  ],
+  "features": [
+    {
+      "title": "Combina en el taller",
+      "text": "Arrastra dos objetos iguales juntos y se convierten en uno mejor: ramitas en troncos, musgo en cestas, chispas en faroles."
+    },
+    {
+      "title": "Restaura Hollowmere",
+      "text": "Completa los pedidos de los vecinos y repara el pueblo con lo que ganes, casa a casa y farola a farola."
+    },
+    {
+      "title": "Una historia que seguir",
+      "text": "Wisp y los vecinos te cuentan, capítulo a capítulo, qué pasó con las luces."
+    },
+    {
+      "title": "Pintado a mano",
+      "text": "Cada escena y cada objeto están pintados en un cálido estilo de libro de cuentos."
+    },
+    {
+      "title": "Música y sonido relajantes",
+      "text": "Música original relajante, ambiente suave y un sonido propio para cada acción."
+    },
+    {
+      "title": "Juega donde quieras",
+      "text": "Totalmente sin conexión. Sin anuncios, sin compras, sin cuenta y sin recopilar datos."
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Cuándo sale Mosslight?",
+      "a": "Pronto, en Google Play. Esta página enlazará a la tienda el día del lanzamiento."
+    },
+    {
+      "q": "¿Es gratis?",
+      "a": "Sí. No hay anuncios ni compras dentro de la app."
+    },
+    {
+      "q": "¿Necesita conexión a Internet?",
+      "a": "No. Mosslight funciona totalmente sin conexión y tu progreso se guarda en tu dispositivo."
+    },
+    {
+      "q": "¿Qué idiomas admite?",
+      "a": "English, Türkçe, Deutsch, Français, Español e Italiano."
+    }
+  ],
+  "legal": [
+    {
+      "slug": "privacy",
+      "title": "Política de privacidad"
+    }
+  ]
+}
