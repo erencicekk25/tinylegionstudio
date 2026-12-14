@@ -1,9 +1,9 @@
 {
   "type": "Jeu mobile",
-  "statusText": "Bientôt sur Android",
+  "statusText": "Bientôt sur iPhone, iPad et Android",
   "tagline": "Ramène la lumière à Hollowmere.",
   "summary": "Une aventure de fusion douillette. Fusionne mousse, bois et lanternes dans le vieil atelier, puis redonne vie à un village endormi.",
-  "description": "Mosslight est un jeu de fusion fantastique et chaleureux pour Android. Fusionne des objets dans le vieil atelier, remplis les commandes, restaure le village de Hollowmere et suis l'histoire avec Wisp, une petite phalène. Hors ligne, sans publicité, sans achats.",
+  "description": "Mosslight est un jeu de fusion fantastique et chaleureux pour Android. Fusionne des objets dans le vieil atelier, remplis les commandes, restaure le village de Hollowmere et suis l'histoire avec Wisp, une petite phalène. Gratuit.",
   "intro": "Les lanternes de Hollowmere se sont éteintes depuis longtemps et la mousse a recouvert tous les toits. Tu arrives avec une clé en laiton et une lettre. Wisp, une petite phalène, te montre le vieil atelier : fusionne deux objets identiques et tu obtiens mieux. Remplis les commandes des villageois, reconstruis le village pas à pas et rallume ses lumières, à ton rythme.",
   "hero": {
     "src": "img/mosslight/play-1",
@@ -71,22 +71,22 @@
       "text": "Une musique originale relaxante, une ambiance douce et un son distinct pour chaque action."
     },
     {
-      "title": "Joue partout",
-      "text": "Entièrement hors ligne. Pas de pub, pas d'achats, pas de compte, aucune donnée collectée."
+      "title": "Gratuit",
+      "text": "Gratuit à télécharger et à jouer. La publicité et des achats intégrés facultatifs font briller les lumières de Hollowmere."
     }
   ],
   "faq": [
     {
       "q": "Quand sort Mosslight ?",
-      "a": "Bientôt sur Google Play. Cette page renverra vers le store le jour du lancement."
+      "a": "Bientôt sur l'App Store et Google Play. Cette page renverra vers les deux stores le jour du lancement."
     },
     {
       "q": "Est-ce gratuit ?",
-      "a": "Oui. Il n'y a ni publicité ni achats intégrés."
+      "a": "Oui, Mosslight est gratuit à télécharger et à jouer. Il affiche des publicités et propose des achats intégrés facultatifs."
     },
     {
       "q": "Faut-il une connexion Internet ?",
-      "a": "Non. Mosslight fonctionne entièrement hors ligne et ta progression est enregistrée sur ton appareil."
+      "a": "Oui. Une connexion Internet est nécessaire pour jouer à Mosslight."
     },
     {
       "q": "Quelles langues sont disponibles ?",

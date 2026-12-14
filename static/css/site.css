@@ -110,6 +110,7 @@ p { margin: 0 0 1em; }
 .btn-outline-light:hover { background: rgba(255, 255, 255, 0.08); }
 .btn-soon { border: 1.5px dashed color-mix(in srgb, var(--accent) 45%, var(--line)); color: var(--muted); cursor: default; background: color-mix(in srgb, var(--surface) 60%, transparent); }
 .btn-soon:hover { transform: none; }
+.store-ico { width: 1.25em; height: 1.25em; flex: none; margin-right: 2px; vertical-align: -0.2em; }
 .btn-soon small { font-weight: 700; font-size: 11px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--accent); }
 .soon-note { font-size: 14px; color: var(--muted); }
 .link-arrow { font-weight: 700; text-decoration: none; color: var(--accent); white-space: nowrap; }
@@ -445,6 +446,7 @@ table { border-collapse: collapse; width: 100%; }
 .theme-mosslight .btn-ghost { background: rgba(255, 255, 255, 0.06); color: var(--text); border-color: rgba(244, 234, 212, 0.3); }
 .theme-mosslight .btn-soon { border-color: rgba(244, 234, 212, 0.35); color: rgba(244, 234, 212, 0.9); background: rgba(10, 24, 21, 0.55); }
 .theme-mosslight .btn-soon small { color: #f2c063; }
+.theme-mosslight .p-hero .btn-soon { padding-inline: 18px; gap: 6px; }
 .theme-mosslight .chips li { background: rgba(10, 24, 21, 0.6); border-color: rgba(244, 234, 212, 0.2); color: rgba(244, 234, 212, 0.88); }
 .theme-mosslight .pill-soon { background: #f2c063; color: #2b1a06; }
 .theme-mosslight .phone { border-color: #3b2a1a; background: #3b2a1a; box-shadow: 0 24px 60px -24px rgba(0, 0, 0, 0.8), 0 0 0 2px rgba(233, 168, 59, 0.35); }

@@ -1,34 +1,44 @@
 ---
 title: "Política de privacidad de Mosslight"
-description: "Mosslight es un juego sin conexión y no recopila datos personales. Versión 1.0."
+description: "Cómo trata Mosslight tus datos. Versión 1.1."
 updated: 2026-12-14
 ---
-**Mosslight — Política de privacidad (Versión 1.0)**
+**Mosslight — Política de privacidad (Versión 1.1)**
 
 Desarrollador: Eren Cicek, Tiny Legion Studio. Contacto: [support.tinylegionstudio@gmail.com](mailto:support.tinylegionstudio@gmail.com)
 
-Mosslight es un juego sin conexión. No recopila, almacena, comparte ni vende ningún dato personal.
-
 ## 1. Datos que recopilamos
 
-Ninguno. No hay cuenta ni inicio de sesión, y el juego nunca te pide tu nombre, tu correo ni ningún otro dato personal.
+- No hay cuenta ni inicio de sesión. El juego nunca te pide tu nombre, tu correo ni tu número de teléfono.
+- Tu progreso y tus ajustes (nivel, objetos, pueblo, idioma, volumen) se guardan en tu dispositivo.
+- Si lo permites: nuestro socio publicitario Google AdMob puede usar el identificador de publicidad de tu dispositivo para mostrar anuncios personalizados. En iPhone y iPad se te pregunta antes (App Tracking Transparency).
 
-## 2. Internet, anuncios y seguimiento
+No accedemos a tu ubicación, contactos, fotos ni micrófono.
 
-El juego no se conecta a Internet y no solicita permiso de red. No contiene bibliotecas de publicidad, analítica ni seguimiento, ni compras dentro de la app.
+## 2. Para qué los usamos
 
-## 3. Datos en tu dispositivo
+Para que el juego funcione, mostrar los anuncios que lo mantienen gratis y entregarte las compras que hagas dentro de la app.
 
-Tu progreso y tus ajustes (idioma, volumen) se guardan solo en el almacenamiento privado de la app en tu dispositivo. Al desinstalar el juego se borran.
+## 3. Internet, anuncios y compras
 
-## 4. Niños
+Se necesita conexión a Internet para jugar a Mosslight. Los anuncios los sirve Google AdMob, que recibe datos técnicos como el tipo de dispositivo, la dirección IP y, si lo permites, tu identificador de publicidad ([política de privacidad de Google](https://policies.google.com/privacy)). Las compras dentro de la app las gestionan Apple (App Store) y Google (Google Play); tus datos de pago nunca llegan al juego.
 
-Mosslight es apto para todas las edades y no recopila datos de nadie, incluidos los niños.
+## 4. Tus opciones
 
-## 5. Cambios
+Puedes desactivar la personalización de anuncios en la pantalla de consentimiento del juego o en los ajustes del dispositivo (Android: Ajustes → Google → Anuncios; iPhone/iPad: Ajustes → Privacidad y seguridad → Rastreo). Seguirás viendo anuncios, pero no personalizados.
 
-Si esta política cambia en una versión futura (por ejemplo, si se añaden funciones en línea opcionales), la nueva política se publicará en esta página antes de que salga esa versión.
+## 5. Conservación y eliminación
 
-## 6. Contacto
+No vendemos tus datos. El progreso guardado en tu dispositivo se borra al desinstalar el juego. Si tienes preguntas sobre tus datos, escríbenos a la dirección de abajo.
+
+## 6. Niños
+
+Mosslight no está dirigido a menores de 13 años. Si tienes menos de la edad de consentimiento digital de tu país, los anuncios no se personalizan.
+
+## 7. Cambios
+
+Si esta política cambia, la nueva versión se publica en esta página antes de entrar en vigor.
+
+## 8. Contacto
 
 Preguntas sobre esta política: [support.tinylegionstudio@gmail.com](mailto:support.tinylegionstudio@gmail.com)

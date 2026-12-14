@@ -1,34 +1,44 @@
 ---
 title: "Mosslight gizlilik politikası"
-description: "Mosslight çevrimdışı bir oyundur ve hiçbir kişisel veri toplamaz. Sürüm 1.0."
+description: "Mosslight verilerini nasıl işler. Sürüm 1.1."
 updated: 2026-12-14
 ---
-**Mosslight — Gizlilik Politikası (Sürüm 1.0)**
+**Mosslight — Gizlilik Politikası (Sürüm 1.1)**
 
 Geliştirici: Eren Cicek, Tiny Legion Studio. İletişim: [support.tinylegionstudio@gmail.com](mailto:support.tinylegionstudio@gmail.com)
 
-Mosslight çevrimdışı bir oyundur. Hiçbir kişisel veri toplamaz, saklamaz, paylaşmaz veya satmaz.
-
 ## 1. Topladığımız veriler
 
-Hiçbiri. Hesap ya da giriş yoktur; oyun adını, e-postanı veya başka bir kişisel bilgini asla istemez.
+- Hesap ya da giriş yoktur. Oyun adını, e-postanı veya telefon numaranı asla istemez.
+- Oyun ilerlemesi ve ayarlar (seviye, eşyalar, kasaba, dil, ses seviyesi) cihazında saklanır.
+- İzin verirsen: reklam ortağımız Google AdMob kişiselleştirilmiş reklam göstermek için cihazının reklam kimliğini kullanabilir. iPhone ve iPad'de önce sana sorulur (App Tracking Transparency).
 
-## 2. İnternet, reklam ve takip
+Konum, rehber, fotoğraf, mikrofon gibi verilere erişmeyiz.
 
-Oyun internete bağlanmaz ve ağ izni istemez. Reklam, analitik veya takip kütüphanesi ve uygulama içi satın alma yoktur.
+## 2. Neden kullanıyoruz
 
-## 3. Cihazındaki veriler
+Oyunu çalıştırmak, oyunu ücretsiz tutan reklamları göstermek ve yaptığın uygulama içi satın almaları teslim etmek için.
 
-Oyun ilerlemen ve ayarların (dil, ses seviyesi) yalnızca cihazındaki uygulamaya özel alanda saklanır. Oyunu kaldırmak bunları siler.
+## 3. İnternet, reklamlar ve satın almalar
 
-## 4. Çocuklar
+Mosslight'ı oynamak için internet bağlantısı gerekir. Reklamlar Google AdMob tarafından gösterilir; AdMob cihaz türü, IP adresi ve izin verdiysen reklam kimliğin gibi teknik verileri alır ([Google gizlilik politikası](https://policies.google.com/privacy)). Uygulama içi satın almalar Apple (App Store) ve Google (Google Play) tarafından işlenir; ödeme bilgilerin oyuna asla ulaşmaz.
 
-Mosslight her yaşa uygundur ve çocuklar dahil hiç kimseden veri toplamaz.
+## 4. Seçimlerin
 
-## 5. Değişiklikler
+Reklam kişiselleştirmeyi oyundaki izin ekranından veya cihaz ayarlarından kapatabilirsin (Android: Ayarlar → Google → Reklamlar; iPhone/iPad: Ayarlar → Gizlilik ve Güvenlik → Takip). Reklam görmeye devam edersin ama kişiselleştirilmez.
 
-Bu politika ileride değişirse (örneğin isteğe bağlı çevrimiçi özellikler eklenirse), yeni politika o sürüm yayınlanmadan önce bu sayfada yayınlanır.
+## 5. Saklama ve silme
 
-## 6. İletişim
+Verilerini satmayız. Cihazındaki ilerleme oyunu kaldırdığında silinir. Verilerinle ilgili soruların için aşağıdaki adresten bize ulaş.
+
+## 6. Çocuklar
+
+Mosslight 13 yaş altı çocuklara yönelik değildir. Ülkendeki dijital rıza yaşının altındaysan reklamlar kişiselleştirilmez.
+
+## 7. Değişiklikler
+
+Bu politika değişirse, yeni sürüm yürürlüğe girmeden önce bu sayfada yayınlanır.
+
+## 8. İletişim
 
 Bu politika hakkında sorular için: [support.tinylegionstudio@gmail.com](mailto:support.tinylegionstudio@gmail.com)

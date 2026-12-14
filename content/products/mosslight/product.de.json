@@ -1,9 +1,9 @@
 {
   "type": "Handyspiel",
-  "statusText": "Bald für Android",
+  "statusText": "Bald für iPhone, iPad und Android",
   "tagline": "Bring das Licht nach Hollowmere zurück.",
   "summary": "Ein gemütliches Merge-Abenteuer. Kombiniere Moos, Holz und Laternen in der alten Werkstatt und erwecke ein schlafendes Dorf wieder zum Leben.",
-  "description": "Mosslight ist ein gemütliches Fantasy-Merge-Spiel für Android. Kombiniere Gegenstände in der alten Werkstatt, erfülle Aufträge, baue das Dorf Hollowmere wieder auf und folge der Geschichte mit Wisp, einer kleinen Motte. Offline, ohne Werbung, ohne Käufe.",
+  "description": "Mosslight ist ein gemütliches Fantasy-Merge-Spiel für Android. Kombiniere Gegenstände in der alten Werkstatt, erfülle Aufträge, baue das Dorf Hollowmere wieder auf und folge der Geschichte mit Wisp, einer kleinen Motte. Kostenlos spielbar.",
   "intro": "Die Laternen von Hollowmere sind längst erloschen, und Moos wächst über jedes Dach. Du kommst mit einem Messingschlüssel und einem Brief. Wisp, eine kleine Motte, zeigt dir die alte Werkstatt: Kombiniere zwei gleiche Dinge und du bekommst etwas Besseres. Erfülle die Aufträge der Dorfbewohner, baue den Ort Stück für Stück wieder auf und bring das Licht zurück, in deinem eigenen Tempo.",
   "hero": {
     "src": "img/mosslight/play-1",
@@ -71,22 +71,22 @@
       "text": "Eigene entspannende Musik, sanfte Atmosphäre und ein eigener Klang für jede Aktion."
     },
     {
-      "title": "Überall spielen",
-      "text": "Komplett offline. Keine Werbung, keine Käufe, kein Konto, keine Datenerhebung."
+      "title": "Kostenlos spielen",
+      "text": "Kostenlos herunterladen und spielen. Werbung und optionale In-App-Käufe halten die Lichter in Hollowmere am Leuchten."
     }
   ],
   "faq": [
     {
       "q": "Wann erscheint Mosslight?",
-      "a": "Bald bei Google Play. Diese Seite verlinkt am Starttag auf den Store."
+      "a": "Bald im App Store und bei Google Play. Diese Seite verlinkt am Starttag auf beide Stores."
     },
     {
       "q": "Ist es kostenlos?",
-      "a": "Ja. Es gibt keine Werbung und keine In-App-Käufe."
+      "a": "Ja, Mosslight ist kostenlos zum Herunterladen und Spielen. Es zeigt Werbung und bietet optionale In-App-Käufe."
     },
     {
       "q": "Brauche ich eine Internetverbindung?",
-      "a": "Nein. Mosslight funktioniert komplett offline, dein Fortschritt wird auf deinem Gerät gespeichert."
+      "a": "Ja. Zum Spielen von Mosslight ist eine Internetverbindung nötig."
     },
     {
       "q": "Welche Sprachen werden unterstützt?",

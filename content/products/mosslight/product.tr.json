@@ -1,9 +1,9 @@
 {
   "type": "Mobil oyun",
-  "statusText": "Android için çok yakında",
+  "statusText": "iPhone, iPad ve Android için çok yakında",
   "tagline": "Hollowmere'in ışıklarını yeniden yak.",
   "summary": "Sıcak, huzurlu bir birleştirme macerası. Eski atölyede yosun, odun ve fenerleri birleştir, uyuyan bir köyü yeniden hayata döndür.",
-  "description": "Mosslight, Android için sıcak bir fantastik birleştirme oyunu. Eski atölyede eşyaları birleştir, siparişleri tamamla, Hollowmere köyünü onar ve küçük güve Wisp ile hikâyeyi takip et. Çevrimdışı, reklamsız, satın alma yok.",
+  "description": "Mosslight, Android için sıcak bir fantastik birleştirme oyunu. Eski atölyede eşyaları birleştir, siparişleri tamamla, Hollowmere köyünü onar ve küçük güve Wisp ile hikâyeyi takip et. Ücretsiz oyna.",
   "intro": "Hollowmere'in fenerleri çoktan söndü, çatıları yosun bastı. Elinde pirinç bir anahtar ve bir mektupla geliyorsun. Küçük güve Wisp sana eski atölyeyi gösteriyor: aynı iki şeyi birleştir, daha iyisi olsun. Köylülerin siparişlerini tamamla, kasabayı köşe köşe onar ve ışıklarını yeniden yak, kendi hızında.",
   "hero": {
     "src": "img/mosslight/play-1",
@@ -71,22 +71,22 @@
       "text": "Özgün, rahatlatıcı müzik, yumuşak ortam sesleri ve her hareket için ayrı bir ses."
     },
     {
-      "title": "Her yerde oyna",
-      "text": "Tamamen çevrimdışı. Reklam, satın alma ve hesap yok, hiçbir veri toplanmaz."
+      "title": "Ücretsiz oyna",
+      "text": "İndirmesi ve oynaması ücretsiz. Reklamlar ve isteğe bağlı uygulama içi satın almalar Hollowmere'in ışıklarını yanık tutar."
     }
   ],
   "faq": [
     {
       "q": "Mosslight ne zaman çıkıyor?",
-      "a": "Yakında Google Play'de. Çıktığı gün bu sayfa mağazaya bağlantı verecek."
+      "a": "Yakında App Store ve Google Play'de. Çıktığı gün bu sayfa iki mağazaya da bağlantı verecek."
     },
     {
       "q": "Ücretsiz mi?",
-      "a": "Evet. Reklam ve uygulama içi satın alma yok."
+      "a": "Evet, Mosslight'ı indirmek ve oynamak ücretsiz. Oyunda reklamlar ve isteğe bağlı uygulama içi satın almalar var."
     },
     {
       "q": "İnternet bağlantısı gerekiyor mu?",
-      "a": "Hayır. Mosslight tamamen çevrimdışı çalışır, ilerlemen cihazında saklanır."
+      "a": "Evet. Mosslight'ı oynamak için internet bağlantısı gerekir."
     },
     {
       "q": "Hangi dilleri destekliyor?",
