@@ -1,0 +1,102 @@
+{
+  "type": "Jeu mobile",
+  "statusText": "Bientôt sur Android",
+  "tagline": "Entrechoque le verre, fais-le fondre, fais-le grandir.",
+  "summary": "Un jeu de fusion de perles de verre sur une table de marbre en mer Égée. Vise, joue la bande et fais fondre les perles identiques en perles plus grandes et plus belles.",
+  "description": "Camgöbeği est un jeu de fusion basé sur la physique pour Android. Fais glisser des perles de verre sur une table de marbre, fusionne les paires et passe d'une goutte de rosée à une galaxie. Gratuit.",
+  "intro": "Camgöbeği est le mot turc pour turquoise. Une table de marbre bordée de carreaux flotte sur une mer turquoise. Vise, laisse glisser une perle de verre et, quand deux perles identiques se touchent, elles fondent en une plus grande. La journée avance du matin à la nuit pendant que tu joues, et chaque moment apporte sa propre règle.",
+  "hero": {
+    "src": "img/camgobegi/play-1",
+    "alt": "Perles de verre sur la table de marbre au matin",
+    "w": 540,
+    "h": 1080
+  },
+  "logo": {
+    "src": "img/camgobegi/logo",
+    "alt": "Logo de Camgöbeği",
+    "w": 608,
+    "h": 159
+  },
+  "gallery": [
+    {
+      "src": "img/camgobegi/play-1",
+      "alt": "Perles de verre sur la table de marbre au matin",
+      "w": 540,
+      "h": 1080
+    },
+    {
+      "src": "img/camgobegi/play-2",
+      "alt": "Écran titre",
+      "w": 540,
+      "h": 1080
+    },
+    {
+      "src": "img/camgobegi/play-3",
+      "alt": "Une chaîne de trois fusions à midi",
+      "w": 540,
+      "h": 1080
+    },
+    {
+      "src": "img/camgobegi/play-4",
+      "alt": "Lumière du soir sur la table",
+      "w": 540,
+      "h": 1080
+    },
+    {
+      "src": "img/camgobegi/play-5",
+      "alt": "La table la nuit",
+      "w": 540,
+      "h": 1080
+    }
+  ],
+  "features": [
+    {
+      "title": "Vise, rebondis, fusionne",
+      "text": "Choisis ton angle et vois la trajectoire avant de tirer. Un rebond sur le bord double les points."
+    },
+    {
+      "title": "Dix sortes de verre",
+      "text": "De la goutte de rosée et de l'ambre à l'œil Nazar, au papier marbré Ebru, au carreau peint, au clair de lune et à la Voie lactée."
+    },
+    {
+      "title": "Le mauvais œil",
+      "text": "Des perles sombres tombent et ne fusionnent jamais. Fissure-les en fusionnant à côté, ou crée un Nazar pour toutes les briser."
+    },
+    {
+      "title": "Une journée en mer",
+      "text": "Matin, midi, après-midi, soir et nuit changent la lumière, la musique et les règles."
+    },
+    {
+      "title": "Du verre qui s'entend",
+      "text": "Chaque tintement est modelé sur du vrai verre, et les longues chaînes montent en harmonie avec la musique."
+    },
+    {
+      "title": "Gratuit",
+      "text": "Gratuit à télécharger et à jouer. Les publicités et des achats intégrés facultatifs soutiennent le jeu."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Quand sort Camgöbeği ?",
+      "a": "Bientôt sur Google Play. Cette page renverra vers le store le jour du lancement."
+    },
+    {
+      "q": "Est-ce gratuit ?",
+      "a": "Oui, il est gratuit à télécharger et à jouer. Il affiche des publicités et propose des achats intégrés facultatifs, dont un qui retire les publicités entre les parties."
+    },
+    {
+      "q": "Faut-il une connexion Internet ?",
+      "a": "Non, tu peux jouer hors ligne. Une connexion ne sert que pour les publicités et les achats."
+    },
+    {
+      "q": "Quelles langues sont prises en charge ?",
+      "a": "Le turc au lancement. Le jeu se comprend facilement sans lire."
+    }
+  ],
+  "legal": [
+    {
+      "slug": "privacy",
+      "title": "Politique de confidentialité"
+    }
+  ]
+}

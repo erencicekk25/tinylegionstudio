@@ -1,0 +1,102 @@
+{
+  "type": "Mobil oyun",
+  "statusText": "Android için çok yakında",
+  "tagline": "Camları çarpıştır, erit, büyüt.",
+  "summary": "Ege'de yüzen mermer bir tablada cam boncuk birleştirme oyunu. Nişan al, kenardan sektir, aynı camları eritip daha büyük ve güzellerine dönüştür.",
+  "description": "Camgöbeği, Android için fizik tabanlı bir birleştirme oyunu. Cam boncukları mermer tablada kaydır, eşleri erit ve bir çiy damlasından Samanyolu'na uzan. Ücretsiz oyna.",
+  "intro": "Turkuaz bir denizde, kenarları çinili mermer bir tabla yüzüyor. Nişan al, camı kaydır; aynı iki cam buluşunca eriyip daha büyüğüne dönüşür. Sen oynadıkça gün sabahtan geceye akar ve her vakit kendi kuralını getirir.",
+  "hero": {
+    "src": "img/camgobegi/play-1",
+    "alt": "Sabah ışığında mermer tabladaki camlar",
+    "w": 540,
+    "h": 1080
+  },
+  "logo": {
+    "src": "img/camgobegi/logo",
+    "alt": "Camgöbeği logosu",
+    "w": 608,
+    "h": 159
+  },
+  "gallery": [
+    {
+      "src": "img/camgobegi/play-1",
+      "alt": "Sabah ışığında mermer tabladaki camlar",
+      "w": 540,
+      "h": 1080
+    },
+    {
+      "src": "img/camgobegi/play-2",
+      "alt": "Başlık ekranı",
+      "w": 540,
+      "h": 1080
+    },
+    {
+      "src": "img/camgobegi/play-3",
+      "alt": "Öğle vakti üçlü zincir",
+      "w": 540,
+      "h": 1080
+    },
+    {
+      "src": "img/camgobegi/play-4",
+      "alt": "Tablada akşam ışığı",
+      "w": 540,
+      "h": 1080
+    },
+    {
+      "src": "img/camgobegi/play-5",
+      "alt": "Gece vakti tabla",
+      "w": 540,
+      "h": 1080
+    }
+  ],
+  "features": [
+    {
+      "title": "Nişan al, sektir, erit",
+      "text": "Açını seç, atmadan önce yolu gör. Kenardan sektirirsen puan ikiye katlanır."
+    },
+    {
+      "title": "On çeşit cam",
+      "text": "Çiy ve Kehribar'dan Nazar'a, Ebru'ya, Çini'ye, Ay Işığı'na ve Samanyolu'na."
+    },
+    {
+      "title": "Kem göz",
+      "text": "Tablaya düşen kara camlar birleşmez. Yanlarında birleştirerek çatlat ya da bir Nazar yapıp hepsini kır."
+    },
+    {
+      "title": "Denizde bir gün",
+      "text": "Sabah, öğle, ikindi, akşam ve gece; ışığı, müziği ve kuralları değiştirir."
+    },
+    {
+      "title": "Duyabildiğin cam",
+      "text": "Her tıkırtı ve çınlama gerçek camın titreşimine göre üretildi. Zincir uzadıkça notalar müzikle birlikte yükselir."
+    },
+    {
+      "title": "Ücretsiz oyna",
+      "text": "İndirmesi ve oynaması ücretsiz. Reklamlar ve isteğe bağlı uygulama içi satın almalar oyunu destekler."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Camgöbeği ne zaman çıkıyor?",
+      "a": "Yakında Google Play'de. Çıktığı gün bu sayfa mağazaya bağlantı verecek."
+    },
+    {
+      "q": "Ücretsiz mi?",
+      "a": "Evet, indirmek ve oynamak ücretsiz. Oyunda reklamlar ve isteğe bağlı satın almalar var; bunlardan biri oyun aralarındaki reklamları kaldırır."
+    },
+    {
+      "q": "İnternet bağlantısı gerekiyor mu?",
+      "a": "Hayır, çevrimdışı oynayabilirsin. Bağlantı yalnızca reklamlar ve satın almalar için gerekir."
+    },
+    {
+      "q": "Hangi dilleri destekliyor?",
+      "a": "Çıkışta Türkçe."
+    }
+  ],
+  "legal": [
+    {
+      "slug": "privacy",
+      "title": "Gizlilik politikası"
+    }
+  ]
+}

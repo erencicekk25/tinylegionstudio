@@ -5,7 +5,7 @@ heading: Petite équipe. Petits outils. Grand soin.
 ---
 Tiny Legion Studio est un studio indépendant. Nous créons des logiciels qui font bien une seule chose : des extensions de navigateur qui rendent le web que tu utilises déjà un peu plus calme, et des jeux qui se jouent avec un pouce.
 
-Le nom résume l'idée. Chaque produit est petit exprès, mais ensemble ils forment une légion : [Cubby](cubby/) garde tes conversations IA bien rangées, [FreshList](freshlist/) montre aux vendeurs Vinted ce qu'ils gagnent vraiment, et [AntFront: Flag Wars](antfront/) met une armée de fourmis sous ton pouce. [Mosslight](mosslight/) est un jeu de fusion douillet où tu rallumes les lumières d'un village endormi.
+Le nom résume l'idée. Chaque produit est petit exprès, mais ensemble ils forment une légion : [Cubby](cubby/) garde tes conversations IA bien rangées, [FreshList](freshlist/) montre aux vendeurs Vinted ce qu'ils gagnent vraiment, et [AntFront: Flag Wars](antfront/) met une armée de fourmis sous ton pouce. [Mosslight](mosslight/) est un jeu de fusion douillet où tu rallumes les lumières d'un village endormi. [Camgöbeği](camgobegi/) est un jeu de fusion où tu fais fondre des perles de verre sur une table en mer Égée.
 
 ## Notre façon de faire
 

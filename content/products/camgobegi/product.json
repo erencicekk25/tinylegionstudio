@@ -1,0 +1,129 @@
+{
+  "slug": "camgobegi",
+  "name": "Camgöbeği",
+  "shortName": "Camgöbeği",
+  "fullName": "Camgöbeği – a glass merge game",
+  "color": "#0AA3B0",
+  "colorSoft": "#DDF4F3",
+  "icon": "img/camgobegi/badge-128.webp",
+  "status": "soon",
+  "type": "Mobile game",
+  "statusText": "Coming soon to Android",
+  "tagline": "Clash the glass, melt it, watch it grow.",
+  "summary": "A glass-bead merge game on a marble table in the Aegean. Aim, bank off the edge and melt matching beads into bigger, more beautiful ones.",
+  "description": "Camgöbeği is a physics merge game for Android. Aim and slide glass beads across a marble table, melt matching pairs and work your way from a dewdrop to a whole galaxy. Free to play.",
+  "intro": "Camgöbeği is the Turkish word for turquoise; literally, “glass navel”. A marble table edged with tiles floats on a turquoise sea. Take aim, let a glass bead slide, and when two of a kind meet they melt together into something bigger. The day moves from morning to night as you play, and each part of it brings its own rule.",
+  "hero": {
+    "src": "img/camgobegi/play-1",
+    "alt": "Glass beads on the marble table in the morning light",
+    "w": 540,
+    "h": 1080
+  },
+  "logo": {
+    "src": "img/camgobegi/logo",
+    "alt": "Camgöbeği logo",
+    "w": 608,
+    "h": 159
+  },
+  "gallery": [
+    {
+      "src": "img/camgobegi/play-1",
+      "alt": "Glass beads on the marble table in the morning light",
+      "w": 540,
+      "h": 1080
+    },
+    {
+      "src": "img/camgobegi/play-2",
+      "alt": "Title screen",
+      "w": 540,
+      "h": 1080
+    },
+    {
+      "src": "img/camgobegi/play-3",
+      "alt": "A chain of three merges at noon",
+      "w": 540,
+      "h": 1080
+    },
+    {
+      "src": "img/camgobegi/play-4",
+      "alt": "Evening light on the table",
+      "w": 540,
+      "h": 1080
+    },
+    {
+      "src": "img/camgobegi/play-5",
+      "alt": "The table at night",
+      "w": 540,
+      "h": 1080
+    }
+  ],
+  "features": [
+    {
+      "title": "Aim, bank, melt",
+      "text": "Choose your angle and see the path before you shoot. Bank off the edge for double points."
+    },
+    {
+      "title": "Ten kinds of glass",
+      "text": "From dewdrop and amber to the evil eye bead, marbled Ebru, painted tile, moonlight and the Milky Way."
+    },
+    {
+      "title": "The evil eye",
+      "text": "Dark beads drop in and never merge. Crack them with merges next to them, or make a Nazar bead and break them all."
+    },
+    {
+      "title": "A day on the sea",
+      "text": "Morning, noon, afternoon, evening and night each change the light, the music and the rules."
+    },
+    {
+      "title": "Glass you can hear",
+      "text": "Every clink and chime is modelled on real glass, and long chains climb in tune with the music."
+    },
+    {
+      "title": "Free to play",
+      "text": "Free to download and play. Ads and optional in-app purchases support the game."
+    }
+  ],
+  "faq": [
+    {
+      "q": "When does Camgöbeği come out?",
+      "a": "Soon, on Google Play. This page will link to the store the day it launches."
+    },
+    {
+      "q": "Is it free?",
+      "a": "Yes, it is free to download and play. It shows ads and offers optional in-app purchases, including one that removes the ads between games."
+    },
+    {
+      "q": "Does it need an internet connection?",
+      "a": "No. You can play offline; a connection is only needed for ads and purchases."
+    },
+    {
+      "q": "Which languages does it support?",
+      "a": "Turkish at launch. The game is easy to follow without reading."
+    }
+  ],
+  "legal": [
+    {
+      "slug": "privacy",
+      "title": "Privacy policy"
+    }
+  ],
+  "platforms": [
+    "Android"
+  ],
+  "stores": [
+    {
+      "label": "Google Play",
+      "url": ""
+    }
+  ],
+  "storeBadges": true,
+  "frame": "phone",
+  "extraPages": [],
+  "schema": {
+    "@type": "VideoGame",
+    "applicationCategory": "GameApplication",
+    "operatingSystem": "Android",
+    "genre": "Puzzle"
+  },
+  "disclaimer": ""
+}
