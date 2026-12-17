@@ -1,9 +1,9 @@
 ---
 title: Glasstide privacy policy
-description: How Glasstide handles your data. Version 1.1.
-updated: 2026-12-17
+description: How Glasstide handles your data. Version 1.2.
+updated: 2026-12-18
 ---
-**Glasstide — Privacy Policy (Version 1.1)**
+**Glasstide — Privacy Policy (Version 1.2)**
 
 Developer: Eren Cicek, Tiny Legion Studio. Contact: [support.tinylegionstudio@gmail.com](mailto:support.tinylegionstudio@gmail.com)
 
@@ -23,7 +23,7 @@ To run the game, show ads that keep it free and deliver the in-app purchases you
 
 ## 3. Internet, ads and purchases
 
-Glasstide can be played offline. A connection is only used for ads and purchases. Ads are served by Google AdMob, which receives technical data such as your device type, IP address and, if you allow it, your advertising ID ([Google's privacy policy](https://policies.google.com/privacy)). In-app purchases are handled by Apple (App Store) and Google (Google Play); your payment details never reach the game.
+Glasstide needs an internet connection to play. Ads are served by Google AdMob, which receives technical data such as your device type, IP address and, if you allow it, your advertising ID ([Google's privacy policy](https://policies.google.com/privacy)). In-app purchases are handled by Apple (App Store) and Google (Google Play); your payment details never reach the game.
 
 ## 4. Your choices
 

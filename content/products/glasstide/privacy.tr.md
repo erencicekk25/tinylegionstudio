@@ -1,9 +1,9 @@
 ---
 title: "Glasstide gizlilik politikası"
-description: "Glasstide verilerini nasıl işler. Sürüm 1.1."
-updated: 2026-12-17
+description: "Glasstide verilerini nasıl işler. Sürüm 1.2."
+updated: 2026-12-18
 ---
-**Glasstide — Gizlilik Politikası (Sürüm 1.1)**
+**Glasstide — Gizlilik Politikası (Sürüm 1.2)**
 
 Geliştirici: Eren Cicek, Tiny Legion Studio. İletişim: [support.tinylegionstudio@gmail.com](mailto:support.tinylegionstudio@gmail.com)
 
@@ -23,7 +23,7 @@ Oyunu çalıştırmak, oyunu ücretsiz tutan reklamları göstermek ve yaptığ�
 
 ## 3. İnternet, reklamlar ve satın almalar
 
-Glasstide çevrimdışı oynanabilir. Bağlantı yalnızca reklamlar ve satın almalar için kullanılır. Reklamlar Google AdMob tarafından gösterilir; AdMob cihaz türü, IP adresi ve izin verdiysen reklam kimliğin gibi teknik verileri alır ([Google gizlilik politikası](https://policies.google.com/privacy)). Uygulama içi satın almalar Apple (App Store) ve Google (Google Play) tarafından işlenir; ödeme bilgilerin oyuna asla ulaşmaz.
+Glasstide'ı oynamak için internet bağlantısı gerekir. Reklamlar Google AdMob tarafından gösterilir; AdMob cihaz türü, IP adresi ve izin verdiysen reklam kimliğin gibi teknik verileri alır ([Google gizlilik politikası](https://policies.google.com/privacy)). Uygulama içi satın almalar Apple (App Store) ve Google (Google Play) tarafından işlenir; ödeme bilgilerin oyuna asla ulaşmaz.
 
 ## 4. Seçimlerin
 

@@ -86,11 +86,11 @@
     },
     {
       "q": "Braucht es eine Internetverbindung?",
-      "a": "Nein, du kannst offline spielen. Eine Verbindung ist nur für Werbung und Käufe nötig."
+      "a": "Ja. Zum Spielen von Glasstide ist eine Internetverbindung nötig."
     },
     {
       "q": "Welche Sprachen werden unterstützt?",
-      "a": "English und Türkçe."
+      "a": "English, Türkçe, Deutsch, Français und Español."
     }
   ],
   "legal": [

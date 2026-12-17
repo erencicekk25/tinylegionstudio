@@ -94,11 +94,11 @@
     },
     {
       "q": "Does it need an internet connection?",
-      "a": "No. You can play offline; a connection is only needed for ads and purchases."
+      "a": "Yes. Glasstide needs an internet connection to play."
     },
     {
       "q": "Which languages does it support?",
-      "a": "English and Türkçe."
+      "a": "English, Türkçe, Deutsch, Français and Español."
     }
   ],
   "legal": [

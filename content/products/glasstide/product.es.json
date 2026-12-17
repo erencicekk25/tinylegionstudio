@@ -86,11 +86,11 @@
     },
     {
       "q": "¿Necesita conexión a Internet?",
-      "a": "No, puedes jugar sin conexión. Solo hace falta para los anuncios y las compras."
+      "a": "Sí. Se necesita conexión a Internet para jugar a Glasstide."
     },
     {
       "q": "¿Qué idiomas admite?",
-      "a": "English y Türkçe."
+      "a": "English, Türkçe, Deutsch, Français y Español."
     }
   ],
   "legal": [

@@ -86,11 +86,11 @@
     },
     {
       "q": "İnternet bağlantısı gerekiyor mu?",
-      "a": "Hayır, çevrimdışı oynayabilirsin. Bağlantı yalnızca reklamlar ve satın almalar için gerekir."
+      "a": "Evet. Glasstide'ı oynamak için internet bağlantısı gerekir."
     },
     {
       "q": "Hangi dilleri destekliyor?",
-      "a": "English ve Türkçe."
+      "a": "English, Türkçe, Deutsch, Français ve Español."
     }
   ],
   "legal": [

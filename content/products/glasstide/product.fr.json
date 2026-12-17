@@ -86,11 +86,11 @@
     },
     {
       "q": "Faut-il une connexion Internet ?",
-      "a": "Non, tu peux jouer hors ligne. Une connexion ne sert que pour les publicités et les achats."
+      "a": "Oui. Une connexion Internet est nécessaire pour jouer à Glasstide."
     },
     {
       "q": "Quelles langues sont prises en charge ?",
-      "a": "English et Türkçe."
+      "a": "English, Türkçe, Deutsch, Français et Español."
     }
   ],
   "legal": [
