@@ -15,11 +15,9 @@
   "comingSoon": "Bald verfügbar",
   "availableNow": "Jetzt verfügbar",
   "explore": "{name} entdecken",
-  "heroEyebrow": "Unabhängiges Software-Studio",
-  "heroTitleA": "Eine kleine Legion",
-  "heroTitleB": "nützlicher Dinge.",
-  "heroLede": "Wir machen kleine, fokussierte Browser-Erweiterungen und Spiele. Jedes erledigt eine Aufgabe gut, respektiert deine Privatsphäre und steht dir nie im Weg.",
-  "heroCta": "Lerne die Legion kennen",
+  "heroTitleA": "Kleine Spiele und Browser-Tools, mit Sorgfalt gemacht.",
+  "heroLede": "Tiny Legion Studio macht Handyspiele und Browser-Erweiterungen. Jedes Produkt ist klein, macht eine Sache gut und ist kostenlos zum Start.",
+  "heroCta": "Zu den Produkten",
   "heroCtaBlog": "Zum Blog",
   "productsTitle": "Bewusst klein. Jeden Tag nützlich.",
   "productsIntro": "Eine klare Aufgabe, eine kostenlose Version, die wirklich etwas taugt, und ein optionales Upgrade für alle, die viel damit arbeiten.",
@@ -27,11 +25,26 @@
   "rulesEyebrow": "So arbeiten wir",
   "rulesTitle": "Regeln, die wir nicht biegen.",
   "rules": [
-    { "t": "Deine Daten bleiben deine", "d": "Unsere Erweiterungen speichern deine Daten in deinem Browser. Kein Konto, außer eine Funktion braucht es wirklich." },
-    { "t": "Keine Werbung, kein Tracking in unseren Erweiterungen", "d": "Keine Analysen, keine Tracking-Pixel, kein Datenverkauf. Niemals." },
-    { "t": "Minimale Berechtigungen", "d": "Wir fragen nur nach dem, was eine Funktion braucht, und erklären verständlich, warum." },
-    { "t": "Ehrliche Preise", "d": "Kostenlose Versionen, die funktionieren, und Upgrades, die klar sagen, was drin ist." },
-    { "t": "Assistenten, keine Bots", "d": "Unsere Tools posten, kaufen und senden nie etwas für dich. Den Knopf drückst du." }
+    {
+      "t": "Deine Daten bleiben deine",
+      "d": "Unsere Erweiterungen speichern deine Daten in deinem Browser. Kein Konto, außer eine Funktion braucht es wirklich."
+    },
+    {
+      "t": "Keine Werbung, kein Tracking in unseren Erweiterungen",
+      "d": "Keine Analysen, keine Tracking-Pixel, kein Datenverkauf. Niemals."
+    },
+    {
+      "t": "Minimale Berechtigungen",
+      "d": "Wir fragen nur nach dem, was eine Funktion braucht, und erklären verständlich, warum."
+    },
+    {
+      "t": "Ehrliche Preise",
+      "d": "Kostenlose Versionen, die funktionieren, und Upgrades, die klar sagen, was drin ist."
+    },
+    {
+      "t": "Assistenten, keine Bots",
+      "d": "Unsere Tools posten, kaufen und senden nie etwas für dich. Den Knopf drückst du."
+    }
   ],
   "blogEyebrow": "Aus dem Blog",
   "blogTitle": "Anleitungen und Notizen",

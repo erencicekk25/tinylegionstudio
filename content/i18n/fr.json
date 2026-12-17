@@ -15,11 +15,9 @@
   "comingSoon": "Bientôt",
   "availableNow": "Disponible",
   "explore": "Découvrir {name}",
-  "heroEyebrow": "Studio logiciel indépendant",
-  "heroTitleA": "Une petite légion de",
-  "heroTitleB": "choses utiles.",
-  "heroLede": "Nous créons de petites extensions de navigateur et des jeux ciblés. Chacun fait bien une seule chose, respecte ta vie privée et ne te gêne jamais.",
-  "heroCta": "Découvrir la légion",
+  "heroTitleA": "Des petits jeux et outils de navigateur, faits avec soin.",
+  "heroLede": "Tiny Legion Studio crée des jeux mobiles et des extensions de navigateur. Chacun est petit, fait une chose bien et se lance gratuitement.",
+  "heroCta": "Voir les produits",
   "heroCtaBlog": "Lire le blog",
   "productsTitle": "Petits exprès. Utiles chaque jour.",
   "productsIntro": "Une mission claire, une version gratuite vraiment utile et une option payante pour ceux qui s'en servent beaucoup.",
@@ -27,11 +25,26 @@
   "rulesEyebrow": "Notre façon de faire",
   "rulesTitle": "Des règles sur lesquelles on ne transige pas.",
   "rules": [
-    { "t": "Tes données restent à toi", "d": "Nos extensions gardent tes données dans ton navigateur. Pas de compte, sauf si une fonction en a vraiment besoin." },
-    { "t": "Ni pub ni pistage dans nos extensions", "d": "Pas d'analytics, pas de pixels de suivi, pas de revente de données. Jamais." },
-    { "t": "Permissions minimales", "d": "On ne demande que ce qu'une fonction utilise, et on explique pourquoi simplement." },
-    { "t": "Des prix honnêtes", "d": "Des versions gratuites qui fonctionnent et des options payantes claires sur ce qu'elles incluent." },
-    { "t": "Des assistants, pas des bots", "d": "Nos outils ne publient, n'achètent et n'envoient jamais rien à ta place. C'est toi qui appuies sur le bouton." }
+    {
+      "t": "Tes données restent à toi",
+      "d": "Nos extensions gardent tes données dans ton navigateur. Pas de compte, sauf si une fonction en a vraiment besoin."
+    },
+    {
+      "t": "Ni pub ni pistage dans nos extensions",
+      "d": "Pas d'analytics, pas de pixels de suivi, pas de revente de données. Jamais."
+    },
+    {
+      "t": "Permissions minimales",
+      "d": "On ne demande que ce qu'une fonction utilise, et on explique pourquoi simplement."
+    },
+    {
+      "t": "Des prix honnêtes",
+      "d": "Des versions gratuites qui fonctionnent et des options payantes claires sur ce qu'elles incluent."
+    },
+    {
+      "t": "Des assistants, pas des bots",
+      "d": "Nos outils ne publient, n'achètent et n'envoient jamais rien à ta place. C'est toi qui appuies sur le bouton."
+    }
   ],
   "blogEyebrow": "Sur le blog",
   "blogTitle": "Guides et notes",

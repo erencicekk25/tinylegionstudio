@@ -15,11 +15,9 @@
   "comingSoon": "Coming soon",
   "availableNow": "Available now",
   "explore": "Explore {name}",
-  "heroEyebrow": "Independent software studio",
-  "heroTitleA": "A tiny legion of",
-  "heroTitleB": "useful things.",
-  "heroLede": "We make small, focused browser extensions and games. Each one does one job well, respects your privacy and never gets in your way.",
-  "heroCta": "Meet the legion",
+  "heroTitleA": "Small games and browser tools, made with care.",
+  "heroLede": "Tiny Legion Studio makes mobile games and browser extensions. Each one is small, does one job well and is free to start.",
+  "heroCta": "See the products",
   "heroCtaBlog": "Read the blog",
   "productsTitle": "Small on purpose. Useful every day.",
   "productsIntro": "A clear job, a free version that's genuinely useful and an optional upgrade for people who use it a lot.",
@@ -27,11 +25,26 @@
   "rulesEyebrow": "How we build",
   "rulesTitle": "Rules we don't bend.",
   "rules": [
-    { "t": "Your data stays yours", "d": "Our extensions keep your data in your browser. No account unless a feature truly needs one." },
-    { "t": "No ads or tracking in our extensions", "d": "No analytics, no tracking pixels, no selling data. Ever." },
-    { "t": "Minimal permissions", "d": "We only ask for what a feature uses, and explain why in plain language." },
-    { "t": "Honest pricing", "d": "Free versions that work, and upgrades that are clear about what they include." },
-    { "t": "Assistants, not bots", "d": "Our tools never post, buy or send messages for you. You press the button." }
+    {
+      "t": "Your data stays yours",
+      "d": "Our extensions keep your data in your browser. No account unless a feature truly needs one."
+    },
+    {
+      "t": "No ads or tracking in our extensions",
+      "d": "No analytics, no tracking pixels, no selling data. Ever."
+    },
+    {
+      "t": "Minimal permissions",
+      "d": "We only ask for what a feature uses, and explain why in plain language."
+    },
+    {
+      "t": "Honest pricing",
+      "d": "Free versions that work, and upgrades that are clear about what they include."
+    },
+    {
+      "t": "Assistants, not bots",
+      "d": "Our tools never post, buy or send messages for you. You press the button."
+    }
   ],
   "blogEyebrow": "From the blog",
   "blogTitle": "Guides and notes",

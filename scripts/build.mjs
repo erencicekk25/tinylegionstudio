@@ -354,14 +354,13 @@ const organization = {
 function homePage(lang) {
   const pre = prefix(lang);
   const products = productsIn(lang);
-  const figures = products
-    .map(
-      (p, i) => `<a class="legion-member m${i}" href="${url(pathFor(`product:${p.slug}`, lang))}" style="--c:${p.color}">
-        <span class="legion-body" aria-hidden="true"><b></b><i></i></span>
-        <span class="legion-label">${esc(p.short)}</span>
-      </a>`,
-    )
-    .join('');
+  // Ana sayfa vitrini: ürünlerin gerçek ekranları, sabit yerleşim (yüklenirken kayma olmaz)
+  const show = (p, cls) => `<a class="shot ${cls}" href="${url(pathFor(`product:${p.slug}`, lang))}" style="--c:${p.color}">
+        <span class="shot-frame">${p.frame === 'phone' ? '' : '<span class="shot-bar" aria-hidden="true"><i></i><i></i><i></i></span>'}${picture(p.frame === 'phone' ? p.gallery[0].src : p.hero.src, p.hero.alt, { w: p.hero.w, h: p.hero.h, sizes: p.frame === 'phone' ? '(min-width: 900px) 170px, 28vw' : '(min-width: 900px) 420px, 66vw' })}</span>
+        <span class="shot-name">${productIcon(p, 'shot-icon')}${esc(p.short)}</span>
+      </a>`;
+  const desks = products.filter((p) => p.frame !== 'phone'), phones = products.filter((p) => p.frame === 'phone');
+  const showcase = [...desks.map((p, i) => show(p, `desk d${i}`)), ...phones.map((p, i) => show(p, `phone-shot p${i}`))].join('');
   const bands = products
     .map(
       (p, i) => `<section class="band band-${p.slug} theme theme-${p.slug}" aria-labelledby="band-${p.slug}">
@@ -390,15 +389,13 @@ function homePage(lang) {
   const rules = strings[lang].rules ?? strings[DEFAULT].rules;
   const body = `
 <section class="hero">
-  <div class="hero-glow" aria-hidden="true"></div>
   <div class="wrap hero-grid">
     <div class="hero-copy">
-      <p class="eyebrow">${esc(tr(lang, 'heroEyebrow'))}</p>
-      <h1>${esc(tr(lang, 'heroTitleA'))} <span class="grad">${esc(tr(lang, 'heroTitleB'))}</span></h1>
+      <h1>${esc(tr(lang, 'heroTitleA'))}</h1>
       <p class="lede">${esc(tr(lang, 'heroLede'))}</p>
       <div class="actions"><a class="btn btn-light btn-lg" href="#products">${esc(tr(lang, 'heroCta'))}</a><a class="btn btn-outline-light btn-lg" href="${url('blog/')}">${esc(tr(lang, 'heroCtaBlog'))}</a></div>
     </div>
-    <div class="legion" aria-label="${esc(tr(lang, 'navProducts'))}">${figures}</div>
+    <div class="showcase" aria-label="${esc(tr(lang, 'navProducts'))}">${showcase}</div>
   </div>
 </section>
 

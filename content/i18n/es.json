@@ -15,11 +15,9 @@
   "comingSoon": "Próximamente",
   "availableNow": "Disponible",
   "explore": "Descubre {name}",
-  "heroEyebrow": "Estudio de software independiente",
-  "heroTitleA": "Una pequeña legión de",
-  "heroTitleB": "cosas útiles.",
-  "heroLede": "Creamos extensiones de navegador y juegos pequeños y enfocados. Cada uno hace bien una sola cosa, respeta tu privacidad y nunca te estorba.",
-  "heroCta": "Conoce a la legión",
+  "heroTitleA": "Pequeños juegos y herramientas para el navegador, hechos con cuidado.",
+  "heroLede": "Tiny Legion Studio crea juegos para móviles y extensiones de navegador. Cada uno es pequeño, hace bien una sola cosa y se empieza gratis.",
+  "heroCta": "Ver los productos",
   "heroCtaBlog": "Leer el blog",
   "productsTitle": "Pequeños a propósito. Útiles cada día.",
   "productsIntro": "Una tarea clara, una versión gratuita realmente útil y una mejora opcional para quien lo usa mucho.",
@@ -27,11 +25,26 @@
   "rulesEyebrow": "Cómo trabajamos",
   "rulesTitle": "Reglas que no doblamos.",
   "rules": [
-    { "t": "Tus datos son tuyos", "d": "Nuestras extensiones guardan tus datos en tu navegador. Sin cuenta, salvo que una función de verdad la necesite." },
-    { "t": "Sin anuncios ni rastreo en nuestras extensiones", "d": "Sin analítica, sin píxeles de seguimiento, sin vender datos. Nunca." },
-    { "t": "Permisos mínimos", "d": "Solo pedimos lo que usa cada función, y explicamos el porqué con palabras claras." },
-    { "t": "Precios honestos", "d": "Versiones gratuitas que funcionan y mejoras que dejan claro qué incluyen." },
-    { "t": "Asistentes, no bots", "d": "Nuestras herramientas nunca publican, compran ni envían mensajes por ti. El botón lo pulsas tú." }
+    {
+      "t": "Tus datos son tuyos",
+      "d": "Nuestras extensiones guardan tus datos en tu navegador. Sin cuenta, salvo que una función de verdad la necesite."
+    },
+    {
+      "t": "Sin anuncios ni rastreo en nuestras extensiones",
+      "d": "Sin analítica, sin píxeles de seguimiento, sin vender datos. Nunca."
+    },
+    {
+      "t": "Permisos mínimos",
+      "d": "Solo pedimos lo que usa cada función, y explicamos el porqué con palabras claras."
+    },
+    {
+      "t": "Precios honestos",
+      "d": "Versiones gratuitas que funcionan y mejoras que dejan claro qué incluyen."
+    },
+    {
+      "t": "Asistentes, no bots",
+      "d": "Nuestras herramientas nunca publican, compran ni envían mensajes por ti. El botón lo pulsas tú."
+    }
   ],
   "blogEyebrow": "Del blog",
   "blogTitle": "Guías y notas",

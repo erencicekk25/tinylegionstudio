@@ -15,23 +15,36 @@
   "comingSoon": "Çok yakında",
   "availableNow": "Şimdi mevcut",
   "explore": "{name} sayfası",
-  "heroEyebrow": "Bağımsız yazılım stüdyosu",
-  "heroTitleA": "Küçük ama",
-  "heroTitleB": "işe yarar şeyler.",
-  "heroLede": "Küçük, odaklı tarayıcı eklentileri ve oyunlar yapıyoruz. Her biri tek bir işi iyi yapar, gizliliğine saygı duyar ve yoluna çıkmaz.",
-  "heroCta": "Orduyla tanış",
-  "heroCtaBlog": "Blogu oku",
+  "heroTitleA": "Özenle yapılmış küçük oyunlar ve tarayıcı araçları.",
+  "heroLede": "Tiny Legion Studio mobil oyunlar ve tarayıcı eklentileri yapar. Her biri küçük, tek bir işi iyi yapar ve ücretsiz başlar.",
+  "heroCta": "Ürünlere bak",
+  "heroCtaBlog": "Bloga göz at",
   "productsTitle": "Bilerek küçük. Her gün işe yarar.",
   "productsIntro": "Net bir iş, gerçekten kullanışlı ücretsiz bir sürüm ve çok kullananlar için isteğe bağlı bir yükseltme.",
   "productsLede": "Tiny Legion Studio'nun tarayıcı eklentileri ve oyunları.",
   "rulesEyebrow": "Nasıl çalışıyoruz",
   "rulesTitle": "Taviz vermediğimiz kurallar.",
   "rules": [
-    { "t": "Verilerin sende kalır", "d": "Eklentilerimiz verilerini tarayıcında tutar. Bir özellik gerçekten gerektirmedikçe hesap yok." },
-    { "t": "Eklentilerimizde reklam ve takip yok", "d": "Analitik yok, takip pikseli yok, veri satışı yok. Asla." },
-    { "t": "En az izin", "d": "Sadece bir özelliğin kullandığı izni isteriz ve nedenini açık bir dille anlatırız." },
-    { "t": "Dürüst fiyatlandırma", "d": "Gerçekten çalışan ücretsiz sürümler ve neyi içerdiği net olan yükseltmeler." },
-    { "t": "Asistan, bot değil", "d": "Araçlarımız senin yerine paylaşım yapmaz, satın almaz, mesaj göndermez. Butona sen basarsın." }
+    {
+      "t": "Verilerin sende kalır",
+      "d": "Eklentilerimiz verilerini tarayıcında tutar. Bir özellik gerçekten gerektirmedikçe hesap yok."
+    },
+    {
+      "t": "Eklentilerimizde reklam ve takip yok",
+      "d": "Analitik yok, takip pikseli yok, veri satışı yok. Asla."
+    },
+    {
+      "t": "En az izin",
+      "d": "Sadece bir özelliğin kullandığı izni isteriz ve nedenini açık bir dille anlatırız."
+    },
+    {
+      "t": "Dürüst fiyatlandırma",
+      "d": "Gerçekten çalışan ücretsiz sürümler ve neyi içerdiği net olan yükseltmeler."
+    },
+    {
+      "t": "Asistan, bot değil",
+      "d": "Araçlarımız senin yerine paylaşım yapmaz, satın almaz, mesaj göndermez. Butona sen basarsın."
+    }
   ],
   "blogEyebrow": "Blogdan",
   "blogTitle": "Rehberler ve notlar",

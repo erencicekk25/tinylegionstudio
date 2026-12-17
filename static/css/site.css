@@ -140,32 +140,28 @@ p { margin: 0 0 1em; }
 @media (prefers-color-scheme: dark) { .tag { background: color-mix(in srgb, var(--accent) 22%, transparent); color: color-mix(in srgb, var(--accent) 40%, #fff); } }
 
 /* ================================================================ home hero */
-.hero { position: relative; overflow: hidden; background: var(--ink); color: #fff; padding: 104px 0 128px; isolation: isolate; }
-.hero::before { content: ""; position: absolute; inset: 0; background-image: radial-gradient(rgba(255, 255, 255, 0.09) 1px, transparent 1.2px); background-size: 26px 26px; mask-image: linear-gradient(180deg, #000 30%, transparent 95%); z-index: -1; }
-.hero-glow { position: absolute; inset: -20% -10% auto; height: 140%; z-index: -2; background: radial-gradient(520px 380px at 78% 38%, rgba(249, 115, 22, 0.34), transparent 70%), radial-gradient(460px 360px at 94% 70%, rgba(116, 112, 242, 0.38), transparent 70%), radial-gradient(420px 340px at 60% 80%, rgba(16, 185, 129, 0.3), transparent 70%); filter: blur(10px); }
+.hero { position: relative; overflow: hidden; background: var(--ink); color: #fff; padding: 88px 0 96px; }
 .hero-grid { display: grid; grid-template-columns: 1.15fr 1fr; gap: 48px; align-items: center; }
-.hero h1 { font-size: clamp(44px, 7vw, 88px); font-weight: 800; letter-spacing: -0.045em; margin: 0 0 24px; }
-.grad { background: linear-gradient(95deg, #fbbf24 0%, #fb923c 35%, #f472b6 65%, #a5b4fc 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.hero h1 { font-size: clamp(38px, 5.2vw, 64px); font-weight: 800; letter-spacing: -0.03em; line-height: 1.06; margin: 0 0 22px; max-width: 15ch; }
 .hero .lede { color: rgba(255, 255, 255, 0.78); font-size: 20px; max-width: 34ch; margin-bottom: 34px; }
-.hero .eyebrow { color: var(--gold); }
-.legion { display: flex; align-items: flex-end; justify-content: center; gap: clamp(14px, 3vw, 34px); min-height: 360px; }
-.legion-member { display: flex; flex-direction: column; align-items: center; gap: 18px; text-decoration: none; color: #fff; animation: march 2.6s ease-in-out infinite; }
-.legion-member.m1 { animation-delay: -0.85s; }
-.legion-member.m2 { animation-delay: -1.7s; }
-.legion-body { display: flex; flex-direction: column; align-items: center; gap: 12px; transition: transform 0.25s; }
-.legion-body b { width: 76px; height: 76px; border-radius: 50%; background: var(--c); box-shadow: inset -8px -10px 0 rgba(0, 0, 0, 0.12); }
-.legion-body i { width: 100px; height: 132px; border-radius: 44px; background: var(--c); box-shadow: inset -10px -14px 0 rgba(0, 0, 0, 0.12); }
-.legion-member.m1 .legion-body b { width: 96px; height: 96px; }
-.legion-member.m1 .legion-body i { width: 124px; height: 176px; border-radius: 54px; }
-.legion-member.m1::before { content: ""; width: 34px; height: 18px; border: 7px solid var(--gold); border-bottom: 0; border-right: 0; transform: rotate(45deg); margin-bottom: -6px; border-radius: 4px 0 0 0; }
-.legion-label { font-size: 14px; font-weight: 700; padding: 6px 14px; border-radius: 999px; background: rgba(255, 255, 255, 0.08); border: 1px solid rgba(255, 255, 255, 0.16); backdrop-filter: blur(6px); transition: background 0.2s; }
-.legion-member:hover .legion-body { transform: translateY(-10px) scale(1.03); }
-.legion-member:hover .legion-label { background: var(--c); border-color: transparent; }
-@keyframes march { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-9px); } }
+.showcase { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 22px 16px; width: 100%; max-width: 580px; justify-self: end; align-items: start; }
+.shot { grid-column: span 2; display: grid; gap: 10px; text-decoration: none; color: #fff; transition: transform 0.2s ease; }
+.shot.desk { grid-column: span 3; }
+.shot:hover, .shot:focus-visible { transform: translateY(-4px); }
+.shot-frame { display: block; overflow: hidden; background: #0d1117; border-radius: 10px; box-shadow: 0 18px 36px -18px rgba(0, 0, 0, 0.8), 0 0 0 1px rgba(255, 255, 255, 0.12); }
+.shot-frame img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: top; }
+.desk .shot-frame { aspect-ratio: 16 / 11.2; }
+.desk .shot-frame img { height: calc(100% - 24px); }
+.shot-bar { display: flex; gap: 5px; height: 24px; align-items: center; padding: 0 9px; background: #1d2330; }
+.shot-bar i { width: 7px; height: 7px; border-radius: 50%; background: rgba(255, 255, 255, 0.25); }
+.phone-shot .shot-frame { aspect-ratio: 9 / 14; border-radius: 18px; border: 4px solid #1d2330; }
+.shot-name { display: flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 700; line-height: 1.2; }
+.shot-icon { width: 22px; height: 22px; border-radius: 6px; flex: none; }
+@media (prefers-reduced-motion: reduce) { .shot { transition: none; } }
 @media (max-width: 900px) {
   .hero { padding: 64px 0 72px; }
   .hero-grid { grid-template-columns: 1fr; }
-  .legion { min-height: 0; transform: scale(0.78); transform-origin: center bottom; margin-top: -10px; }
+  .showcase { justify-self: center; margin-top: 8px; }
 }
 
 /* ================================================================ sections */
@@ -470,7 +466,6 @@ table { border-collapse: collapse; width: 100%; }
 .band-mosslight .ticks li::before { background-color: #8fbf6a; }
 .band-mosslight .soon-note { color: #f2c063; font-weight: 700; }
 .tint-mosslight { --accent: #b7791f; --accent-soft: #fbf1dc; }
-.legion-member.m3 { animation-delay: -2.2s; }
 .theme-mosslight .site-header { --line: #29423c; }
 @media (max-width: 920px) { .theme-mosslight { --hero-bg: linear-gradient(180deg, rgba(10, 24, 21, 0.9) 0%, rgba(10, 24, 21, 0.82) 100%), url("../img/mosslight/scene-1280.webp") center / cover no-repeat, #0f201d; } .band-mosslight { background: linear-gradient(180deg, rgba(10, 24, 21, 0.9), rgba(10, 24, 21, 0.85)), url("../img/mosslight/scene-1280.webp") center / cover no-repeat, #0f201d; } }
 
@@ -508,7 +503,6 @@ table { border-collapse: collapse; width: 100%; }
 .band-glasstide .ticks li::before { background-color: #1fc0c9; }
 .band-glasstide .soon-note { color: #ffd95a; font-weight: 700; }
 .tint-glasstide { --accent: #078493; --accent-soft: #ddf4f3; }
-.legion-member.m4 { animation-delay: -0.4s; }
 @media (max-width: 920px) { .theme-glasstide { --hero-bg: linear-gradient(180deg, rgba(5, 44, 74, 0.88) 0%, rgba(5, 60, 88, 0.76) 45%, rgba(5, 70, 96, 0.7) 100%), url("../img/glasstide/scene-1280.webp") center / cover no-repeat, #0a6f86; } }
 
 /* ================================================================ docs + prose */
