@@ -14,6 +14,6 @@ Jedes unserer Produkte hat eine eigene Datenschutzerklärung:
 - [FreshList Datenschutzerklärung](freshlist/privacy/)
 - [AntFront: Flag Wars Datenschutzerklärung](antfront/privacy/)
 - [Mosslight Datenschutzerklärung](mosslight/privacy/)
-- [Camgöbeği Datenschutzerklärung](camgobegi/privacy/)
+- [Glasstide Datenschutzerklärung](glasstide/privacy/)
 
 Fragen: [support.tinylegionstudio@gmail.com](mailto:support.tinylegionstudio@gmail.com)

@@ -1,57 +1,57 @@
 {
-  "slug": "camgobegi",
-  "name": "Camgöbeği",
-  "shortName": "Camgöbeği",
-  "fullName": "Camgöbeği – a glass merge game",
+  "slug": "glasstide",
+  "name": "Glasstide",
+  "shortName": "Glasstide",
+  "fullName": "Glasstide – a glass merge game",
   "color": "#0AA3B0",
   "colorSoft": "#DDF4F3",
-  "icon": "img/camgobegi/badge-128.webp",
+  "icon": "img/glasstide/badge-128.webp",
   "status": "soon",
   "type": "Mobile game",
-  "statusText": "Coming soon to Android",
-  "tagline": "Clash the glass, melt it, watch it grow.",
+  "statusText": "Coming soon to iPhone, iPad and Android",
+  "tagline": "Clash the glass. Melt it. Grow it.",
   "summary": "A glass-bead merge game on a marble table in the Aegean. Aim, bank off the edge and melt matching beads into bigger, more beautiful ones.",
-  "description": "Camgöbeği is a physics merge game for Android. Aim and slide glass beads across a marble table, melt matching pairs and work your way from a dewdrop to a whole galaxy. Free to play.",
-  "intro": "Camgöbeği is the Turkish word for turquoise; literally, “glass navel”. A marble table edged with tiles floats on a turquoise sea. Take aim, let a glass bead slide, and when two of a kind meet they melt together into something bigger. The day moves from morning to night as you play, and each part of it brings its own rule.",
+  "description": "Glasstide is a physics merge game for iPhone, iPad and Android. Aim and slide glass beads across a marble table, melt matching pairs and work your way from a dewdrop to the Milky Way. Free to play.",
+  "intro": "A marble table edged with tiles floats on a turquoise sea. Take aim, let a glass bead slide, and when two of a kind meet they melt together into something bigger. The day moves from morning to night as you play, and each part of it brings its own rule.",
   "hero": {
-    "src": "img/camgobegi/play-1",
+    "src": "img/glasstide/play-1",
     "alt": "Glass beads on the marble table in the morning light",
     "w": 540,
     "h": 1080
   },
   "logo": {
-    "src": "img/camgobegi/logo",
-    "alt": "Camgöbeği logo",
-    "w": 608,
-    "h": 159
+    "src": "img/glasstide/logo",
+    "alt": "Glasstide logo",
+    "w": 510,
+    "h": 156
   },
   "gallery": [
     {
-      "src": "img/camgobegi/play-1",
+      "src": "img/glasstide/play-1",
       "alt": "Glass beads on the marble table in the morning light",
       "w": 540,
       "h": 1080
     },
     {
-      "src": "img/camgobegi/play-2",
+      "src": "img/glasstide/play-2",
       "alt": "Title screen",
       "w": 540,
       "h": 1080
     },
     {
-      "src": "img/camgobegi/play-3",
+      "src": "img/glasstide/play-3",
       "alt": "A chain of three merges at noon",
       "w": 540,
       "h": 1080
     },
     {
-      "src": "img/camgobegi/play-4",
+      "src": "img/glasstide/play-4",
       "alt": "Evening light on the table",
       "w": 540,
       "h": 1080
     },
     {
-      "src": "img/camgobegi/play-5",
+      "src": "img/glasstide/play-5",
       "alt": "The table at night",
       "w": 540,
       "h": 1080
@@ -75,8 +75,8 @@
       "text": "Morning, noon, afternoon, evening and night each change the light, the music and the rules."
     },
     {
-      "title": "Glass you can hear",
-      "text": "Every clink and chime is modelled on real glass, and long chains climb in tune with the music."
+      "title": "Daily gifts and goals",
+      "text": "A gift every day and three fresh goals earn pearls for new tables and glass styles. Looks never change the odds."
     },
     {
       "title": "Free to play",
@@ -85,12 +85,12 @@
   ],
   "faq": [
     {
-      "q": "When does Camgöbeği come out?",
-      "a": "Soon, on Google Play. This page will link to the store the day it launches."
+      "q": "When does Glasstide come out?",
+      "a": "Soon, on the App Store and Google Play. This page will link to both stores the day it launches."
     },
     {
       "q": "Is it free?",
-      "a": "Yes, it is free to download and play. It shows ads and offers optional in-app purchases, including one that removes the ads between games."
+      "a": "Yes, it is free to download and play. It shows ads and offers optional in-app purchases, including one that removes the banner and the ads between games."
     },
     {
       "q": "Does it need an internet connection?",
@@ -98,7 +98,7 @@
     },
     {
       "q": "Which languages does it support?",
-      "a": "Turkish at launch. The game is easy to follow without reading."
+      "a": "English and Türkçe."
     }
   ],
   "legal": [
@@ -108,9 +108,15 @@
     }
   ],
   "platforms": [
+    "iPhone",
+    "iPad",
     "Android"
   ],
   "stores": [
+    {
+      "label": "App Store",
+      "url": ""
+    },
     {
       "label": "Google Play",
       "url": ""
@@ -122,7 +128,7 @@
   "schema": {
     "@type": "VideoGame",
     "applicationCategory": "GameApplication",
-    "operatingSystem": "Android",
+    "operatingSystem": "iOS, iPadOS, Android",
     "genre": "Puzzle"
   },
   "disclaimer": ""

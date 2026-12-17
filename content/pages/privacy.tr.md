@@ -14,6 +14,6 @@ Her ürünümüzün kendi gizlilik politikası var:
 - [FreshList gizlilik politikası](freshlist/privacy/)
 - [AntFront: Flag Wars gizlilik politikası](antfront/privacy/)
 - [Mosslight gizlilik politikası](mosslight/privacy/)
-- [Camgöbeği gizlilik politikası](camgobegi/privacy/)
+- [Glasstide gizlilik politikası](glasstide/privacy/)
 
 Sorular: [support.tinylegionstudio@gmail.com](mailto:support.tinylegionstudio@gmail.com)

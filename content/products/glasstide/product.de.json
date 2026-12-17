@@ -1,49 +1,49 @@
 {
   "type": "Handyspiel",
-  "statusText": "Bald für Android",
+  "statusText": "Bald für iPhone, iPad und Android",
   "tagline": "Glas anstoßen, schmelzen, wachsen lassen.",
   "summary": "Ein Merge-Spiel mit Glasperlen auf einem Marmortisch in der Ägäis. Ziele, spiele über die Bande und verschmelze gleiche Perlen zu größeren und schöneren.",
-  "description": "Camgöbeği ist ein physikbasiertes Merge-Spiel für Android. Schiebe Glasperlen über einen Marmortisch, verschmelze gleiche Paare und arbeite dich vom Tautropfen bis zur Galaxie hoch. Kostenlos spielbar.",
-  "intro": "Camgöbeği ist das türkische Wort für Türkis. Ein Marmortisch mit Fliesenrand treibt auf einem türkisfarbenen Meer. Ziele, lass eine Glasperle gleiten, und wenn sich zwei gleiche treffen, verschmelzen sie zu einer größeren. Während du spielst, wird aus dem Morgen Nacht, und jede Tageszeit bringt ihre eigene Regel mit.",
+  "description": "Glasstide ist ein physikbasiertes Merge-Spiel für iPhone, iPad und Android. Schiebe Glasperlen über einen Marmortisch, verschmelze gleiche Paare und arbeite dich vom Tautropfen bis zur Milchstraße hoch. Kostenlos spielbar.",
+  "intro": "Ein Marmortisch mit Fliesenrand treibt auf einem türkisfarbenen Meer. Ziele, lass eine Glasperle gleiten, und wenn sich zwei gleiche treffen, verschmelzen sie zu einer größeren. Während du spielst, wird aus dem Morgen Nacht, und jede Tageszeit bringt ihre eigene Regel mit.",
   "hero": {
-    "src": "img/camgobegi/play-1",
+    "src": "img/glasstide/play-1",
     "alt": "Glasperlen auf dem Marmortisch im Morgenlicht",
     "w": 540,
     "h": 1080
   },
   "logo": {
-    "src": "img/camgobegi/logo",
-    "alt": "Camgöbeği-Logo",
-    "w": 608,
-    "h": 159
+    "src": "img/glasstide/logo",
+    "alt": "Glasstide-Logo",
+    "w": 510,
+    "h": 156
   },
   "gallery": [
     {
-      "src": "img/camgobegi/play-1",
+      "src": "img/glasstide/play-1",
       "alt": "Glasperlen auf dem Marmortisch im Morgenlicht",
       "w": 540,
       "h": 1080
     },
     {
-      "src": "img/camgobegi/play-2",
+      "src": "img/glasstide/play-2",
       "alt": "Titelbildschirm",
       "w": 540,
       "h": 1080
     },
     {
-      "src": "img/camgobegi/play-3",
+      "src": "img/glasstide/play-3",
       "alt": "Eine Dreierkette am Mittag",
       "w": 540,
       "h": 1080
     },
     {
-      "src": "img/camgobegi/play-4",
+      "src": "img/glasstide/play-4",
       "alt": "Abendlicht auf dem Tisch",
       "w": 540,
       "h": 1080
     },
     {
-      "src": "img/camgobegi/play-5",
+      "src": "img/glasstide/play-5",
       "alt": "Der Tisch bei Nacht",
       "w": 540,
       "h": 1080
@@ -67,8 +67,8 @@
       "text": "Morgen, Mittag, Nachmittag, Abend und Nacht verändern Licht, Musik und Regeln."
     },
     {
-      "title": "Glas, das man hört",
-      "text": "Jedes Klirren ist echtem Glas nachempfunden, und lange Ketten steigen im Einklang mit der Musik auf."
+      "title": "Tägliche Geschenke und Ziele",
+      "text": "Jeden Tag ein Geschenk und drei neue Ziele bringen Perlen für neue Tische und Glasstile. Looks ändern nie die Chancen."
     },
     {
       "title": "Kostenlos spielen",
@@ -77,12 +77,12 @@
   ],
   "faq": [
     {
-      "q": "Wann erscheint Camgöbeği?",
-      "a": "Bald bei Google Play. Diese Seite verlinkt am Starttag auf den Store."
+      "q": "Wann erscheint Glasstide?",
+      "a": "Bald im App Store und bei Google Play. Diese Seite verlinkt am Starttag auf beide Stores."
     },
     {
       "q": "Ist es kostenlos?",
-      "a": "Ja, Herunterladen und Spielen sind kostenlos. Es zeigt Werbung und bietet optionale In-App-Käufe, darunter einen, der die Werbung zwischen den Spielen entfernt."
+      "a": "Ja, Herunterladen und Spielen sind kostenlos. Es zeigt Werbung und bietet optionale In-App-Käufe, darunter einen, der das Banner und die Werbung zwischen den Spielen entfernt."
     },
     {
       "q": "Braucht es eine Internetverbindung?",
@@ -90,7 +90,7 @@
     },
     {
       "q": "Welche Sprachen werden unterstützt?",
-      "a": "Zum Start Türkisch. Das Spiel ist auch ohne Lesen leicht verständlich."
+      "a": "English und Türkçe."
     }
   ],
   "legal": [

@@ -1,49 +1,49 @@
 {
   "type": "Mobil oyun",
-  "statusText": "Android için çok yakında",
+  "statusText": "iPhone, iPad ve Android için çok yakında",
   "tagline": "Camları çarpıştır, erit, büyüt.",
   "summary": "Ege'de yüzen mermer bir tablada cam boncuk birleştirme oyunu. Nişan al, kenardan sektir, aynı camları eritip daha büyük ve güzellerine dönüştür.",
-  "description": "Camgöbeği, Android için fizik tabanlı bir birleştirme oyunu. Cam boncukları mermer tablada kaydır, eşleri erit ve bir çiy damlasından Samanyolu'na uzan. Ücretsiz oyna.",
+  "description": "Glasstide, iPhone, iPad ve Android için fizik tabanlı bir birleştirme oyunu. Cam boncukları mermer tablada kaydır, eşleri erit ve bir çiy damlasından Samanyolu'na uzan. Ücretsiz oyna.",
   "intro": "Turkuaz bir denizde, kenarları çinili mermer bir tabla yüzüyor. Nişan al, camı kaydır; aynı iki cam buluşunca eriyip daha büyüğüne dönüşür. Sen oynadıkça gün sabahtan geceye akar ve her vakit kendi kuralını getirir.",
   "hero": {
-    "src": "img/camgobegi/play-1",
+    "src": "img/glasstide/play-1",
     "alt": "Sabah ışığında mermer tabladaki camlar",
     "w": 540,
     "h": 1080
   },
   "logo": {
-    "src": "img/camgobegi/logo",
-    "alt": "Camgöbeği logosu",
-    "w": 608,
-    "h": 159
+    "src": "img/glasstide/logo",
+    "alt": "Glasstide logosu",
+    "w": 510,
+    "h": 156
   },
   "gallery": [
     {
-      "src": "img/camgobegi/play-1",
+      "src": "img/glasstide/play-1",
       "alt": "Sabah ışığında mermer tabladaki camlar",
       "w": 540,
       "h": 1080
     },
     {
-      "src": "img/camgobegi/play-2",
+      "src": "img/glasstide/play-2",
       "alt": "Başlık ekranı",
       "w": 540,
       "h": 1080
     },
     {
-      "src": "img/camgobegi/play-3",
+      "src": "img/glasstide/play-3",
       "alt": "Öğle vakti üçlü zincir",
       "w": 540,
       "h": 1080
     },
     {
-      "src": "img/camgobegi/play-4",
+      "src": "img/glasstide/play-4",
       "alt": "Tablada akşam ışığı",
       "w": 540,
       "h": 1080
     },
     {
-      "src": "img/camgobegi/play-5",
+      "src": "img/glasstide/play-5",
       "alt": "Gece vakti tabla",
       "w": 540,
       "h": 1080
@@ -67,8 +67,8 @@
       "text": "Sabah, öğle, ikindi, akşam ve gece; ışığı, müziği ve kuralları değiştirir."
     },
     {
-      "title": "Duyabildiğin cam",
-      "text": "Her tıkırtı ve çınlama gerçek camın titreşimine göre üretildi. Zincir uzadıkça notalar müzikle birlikte yükselir."
+      "title": "Günlük hediye ve hedefler",
+      "text": "Her gün bir hediye ve üç yeni hedef, yeni tablalar ve cam stilleri için inci kazandırır. Görünümler şansı asla değiştirmez."
     },
     {
       "title": "Ücretsiz oyna",
@@ -77,12 +77,12 @@
   ],
   "faq": [
     {
-      "q": "Camgöbeği ne zaman çıkıyor?",
-      "a": "Yakında Google Play'de. Çıktığı gün bu sayfa mağazaya bağlantı verecek."
+      "q": "Glasstide ne zaman çıkıyor?",
+      "a": "Yakında App Store ve Google Play'de. Çıktığı gün bu sayfa iki mağazaya da bağlantı verecek."
     },
     {
       "q": "Ücretsiz mi?",
-      "a": "Evet, indirmek ve oynamak ücretsiz. Oyunda reklamlar ve isteğe bağlı satın almalar var; bunlardan biri oyun aralarındaki reklamları kaldırır."
+      "a": "Evet, indirmek ve oynamak ücretsiz. Oyunda reklamlar ve isteğe bağlı satın almalar var; bunlardan biri banner ve oyun arası reklamları kaldırır."
     },
     {
       "q": "İnternet bağlantısı gerekiyor mu?",
@@ -90,7 +90,7 @@
     },
     {
       "q": "Hangi dilleri destekliyor?",
-      "a": "Çıkışta Türkçe."
+      "a": "English ve Türkçe."
     }
   ],
   "legal": [

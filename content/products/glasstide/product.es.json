@@ -1,49 +1,49 @@
 {
   "type": "Juego para móviles",
-  "statusText": "Muy pronto en Android",
+  "statusText": "Muy pronto en iPhone, iPad y Android",
   "tagline": "Choca el cristal, fúndelo y hazlo crecer.",
   "summary": "Un juego de combinar cuentas de cristal sobre una mesa de mármol en el Egeo. Apunta, rebota en el borde y funde cuentas iguales en otras más grandes y bonitas.",
-  "description": "Camgöbeği es un juego de combinar con física para Android. Desliza cuentas de cristal por una mesa de mármol, funde las parejas y pasa de una gota de rocío a una galaxia entera. Gratis.",
-  "intro": "Camgöbeği significa turquesa en turco. Una mesa de mármol con borde de azulejos flota en un mar turquesa. Apunta, deja deslizar una cuenta de cristal y, cuando dos iguales se encuentran, se funden en una más grande. El día pasa de la mañana a la noche mientras juegas, y cada momento trae su propia regla.",
+  "description": "Glasstide es un juego de combinar con física para iPhone, iPad y Android. Desliza cuentas de cristal por una mesa de mármol, funde las parejas y pasa de una gota de rocío a la Vía Láctea. Gratis.",
+  "intro": "Una mesa de mármol con borde de azulejos flota en un mar turquesa. Apunta, deja deslizar una cuenta de cristal y, cuando dos iguales se encuentran, se funden en una más grande. El día pasa de la mañana a la noche mientras juegas, y cada momento trae su propia regla.",
   "hero": {
-    "src": "img/camgobegi/play-1",
+    "src": "img/glasstide/play-1",
     "alt": "Cuentas de cristal en la mesa de mármol por la mañana",
     "w": 540,
     "h": 1080
   },
   "logo": {
-    "src": "img/camgobegi/logo",
-    "alt": "Logo de Camgöbeği",
-    "w": 608,
-    "h": 159
+    "src": "img/glasstide/logo",
+    "alt": "Logo de Glasstide",
+    "w": 510,
+    "h": 156
   },
   "gallery": [
     {
-      "src": "img/camgobegi/play-1",
+      "src": "img/glasstide/play-1",
       "alt": "Cuentas de cristal en la mesa de mármol por la mañana",
       "w": 540,
       "h": 1080
     },
     {
-      "src": "img/camgobegi/play-2",
+      "src": "img/glasstide/play-2",
       "alt": "Pantalla de título",
       "w": 540,
       "h": 1080
     },
     {
-      "src": "img/camgobegi/play-3",
+      "src": "img/glasstide/play-3",
       "alt": "Una cadena de tres al mediodía",
       "w": 540,
       "h": 1080
     },
     {
-      "src": "img/camgobegi/play-4",
+      "src": "img/glasstide/play-4",
       "alt": "Luz de tarde sobre la mesa",
       "w": 540,
       "h": 1080
     },
     {
-      "src": "img/camgobegi/play-5",
+      "src": "img/glasstide/play-5",
       "alt": "La mesa de noche",
       "w": 540,
       "h": 1080
@@ -67,8 +67,8 @@
       "text": "Mañana, mediodía, tarde, atardecer y noche cambian la luz, la música y las reglas."
     },
     {
-      "title": "Cristal que se oye",
-      "text": "Cada tintineo imita el cristal real, y las cadenas largas suben en armonía con la música."
+      "title": "Regalos y metas diarias",
+      "text": "Un regalo cada día y tres metas nuevas dan perlas para nuevas mesas y estilos de cristal. Los aspectos nunca cambian las probabilidades."
     },
     {
       "title": "Gratis",
@@ -77,12 +77,12 @@
   ],
   "faq": [
     {
-      "q": "¿Cuándo sale Camgöbeği?",
-      "a": "Pronto, en Google Play. Esta página enlazará a la tienda el día del lanzamiento."
+      "q": "¿Cuándo sale Glasstide?",
+      "a": "Pronto, en App Store y Google Play. Esta página enlazará a ambas tiendas el día del lanzamiento."
     },
     {
       "q": "¿Es gratis?",
-      "a": "Sí, es gratis para descargar y jugar. Muestra anuncios y ofrece compras opcionales, entre ellas una que quita los anuncios entre partidas."
+      "a": "Sí, es gratis para descargar y jugar. Muestra anuncios y ofrece compras opcionales, entre ellas una que quita el banner y los anuncios entre partidas."
     },
     {
       "q": "¿Necesita conexión a Internet?",
@@ -90,7 +90,7 @@
     },
     {
       "q": "¿Qué idiomas admite?",
-      "a": "Turco en el lanzamiento. El juego se entiende fácilmente sin leer."
+      "a": "English y Türkçe."
     }
   ],
   "legal": [

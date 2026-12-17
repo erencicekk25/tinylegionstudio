@@ -5,7 +5,7 @@ heading: Small team. Small tools. Big care.
 ---
 Tiny Legion Studio is an independent studio. We build software that does one job well: browser extensions that make the web you already use a little calmer, and games you can pick up with one thumb.
 
-The name is the idea. Each product is small on purpose, but together they make a legion: [Cubby](cubby/) keeps your AI chats organized, [FreshList](freshlist/) shows Vinted sellers what they really earn, and [AntFront: Flag Wars](antfront/) puts an ant army under your thumb. [Mosslight](mosslight/) is a cozy merge game about lighting up a sleeping village again. [Camgöbeği](camgobegi/) is a merge game about melting glass beads together on an Aegean table.
+The name is the idea. Each product is small on purpose, but together they make a legion: [Cubby](cubby/) keeps your AI chats organized, [FreshList](freshlist/) shows Vinted sellers what they really earn, and [AntFront: Flag Wars](antfront/) puts an ant army under your thumb. [Mosslight](mosslight/) is a cozy merge game about lighting up a sleeping village again. [Glasstide](glasstide/) is a merge game about melting glass beads together on an Aegean table.
 
 ## How we build
 

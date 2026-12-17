@@ -14,6 +14,6 @@ Cada uno de nuestros productos tiene su propia política de privacidad:
 - [Política de privacidad de FreshList](freshlist/privacy/)
 - [Política de privacidad de AntFront: Flag Wars](antfront/privacy/)
 - [Política de privacidad de Mosslight](mosslight/privacy/)
-- [Política de privacidad de Camgöbeği](camgobegi/privacy/)
+- [Política de privacidad de Glasstide](glasstide/privacy/)
 
 Preguntas: [support.tinylegionstudio@gmail.com](mailto:support.tinylegionstudio@gmail.com)
