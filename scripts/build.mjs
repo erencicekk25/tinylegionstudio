@@ -141,7 +141,8 @@ for (const l of LANGS) {
 
 // ---------------------------------------------------------------- layout
 
-const logoSvg = read('static/img/studio-logo.svg').replace('<svg ', '<svg aria-hidden="true" focusable="false" ');
+// Stüdyo amblemi: üst bant ve alt bilgi koyu zeminli, krem kenarlı sürüm
+const mark = () => `<img class="mark" src="${url('img/studio-mark.png')}" alt="" width="40" height="36">`;
 const globe = '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 12h18M12 3c2.6 2.7 3.9 5.7 3.9 9s-1.3 6.3-3.9 9c-2.6-2.7-3.9-5.7-3.9-9S9.4 5.7 12 3z" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>';
 
 function layout({ lang, id, title, description, body, image, jsonLd = [], noindex = false, theme = '', bodyClass = '' }) {
@@ -197,7 +198,7 @@ function header(lang, id) {
   const inProducts = id === 'products' || site.productOrder.some((s) => id === `product:${s}` || id.startsWith(`doc:${s}:`));
   return `<header class="site-header">
   <div class="wrap header-row">
-    <a class="brand" href="${url(pre)}">${logoSvg}<span>Tiny Legion <em>Studio</em></span></a>
+    <a class="brand" href="${url(pre)}">${mark()}<span>Tiny Legion <em>Studio</em></span></a>
     <nav class="nav" aria-label="${esc(tr(lang, 'navMain'))}">
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-list"><span class="sr">${esc(tr(lang, 'menu'))}</span><i></i><i></i></button>
       <ul id="nav-list">
@@ -238,7 +239,7 @@ function footer(lang) {
   <div class="wrap">
     <div class="footer-grid">
       <div class="footer-brand">
-        <a class="brand" href="${url(pre)}">${logoSvg}<span>Tiny Legion <em>Studio</em></span></a>
+        <a class="brand" href="${url(pre)}">${mark()}<span>Tiny Legion <em>Studio</em></span></a>
         <p>${esc(tr(lang, 'footerTagline'))}</p>
         <a class="footer-mail" href="mailto:${site.email}">${site.email}</a>
       </div>
